@@ -482,7 +482,7 @@ export default function FoodMapApp() {
   const handleRemoveWaypoint = (id: string) => {
     const next = waypoints.filter((w) => w.id !== id);
     setWaypoints(next);
-    if (activeOriginPoint && navMode !== "transit") {
+    if (activeOriginPoint && navDest && navMode !== "transit") {
       computeAndSetRoute(activeOriginPoint, navDest, navMode, next, includeFutureTransit);
     }
   };
