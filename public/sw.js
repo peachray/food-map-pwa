@@ -3,12 +3,12 @@ const CACHE_NAME = "food-map-v18-shell-v1";
 const DATA_CACHE = "food-map-v18-data-v1";
 
 const PRECACHE_URLS = [
-  "/",
-  "/manifest.json",
-  "/data/restaurants.json",
-  "/icons/icon-192.png",
-  "/icons/icon-512.png",
-  "/icons/icon.svg",
+  "./",
+  "manifest.json",
+  "data/restaurants.json",
+  "icons/icon-192.png",
+  "icons/icon-512.png",
+  "icons/icon.svg",
 ];
 
 self.addEventListener("install", (event) => {
@@ -49,7 +49,7 @@ self.addEventListener("fetch", (event) => {
   }
 
   // 餐廳資料庫採 Stale-While-Revalidate，支援離線與快速讀取
-  if (url.pathname === "/data/restaurants.json") {
+  if (url.pathname.endsWith("/data/restaurants.json")) {
     event.respondWith(
       caches.open(DATA_CACHE).then(async (cache) => {
         const cached = await cache.match(req);
@@ -78,8 +78,9 @@ self.addEventListener("fetch", (event) => {
         })
         .catch(async () => {
           const cached = await caches.match(req);
-          return cached || caches.match("/");
+          return cached || caches.match("./");
         })
     );
   }
 });
+

@@ -158,7 +158,7 @@ export default function FoodMapApp() {
     });
 
     if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("/sw.js").catch(() => {
+      navigator.serviceWorker.register(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/sw.js`).catch(() => {
         // 離線或受限環境安全略過
       });
     }
@@ -171,7 +171,7 @@ export default function FoodMapApp() {
 
     async function loadDataset() {
       try {
-        const res = await fetch("/data/restaurants.json");
+        const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/data/restaurants.json`, { cache: "no-cache" });
         if (!res.ok) throw new Error(`載入餐廳資料失敗 (HTTP ${res.status})`);
         const data = (await res.json()) as RestaurantDataset;
 
@@ -1362,3 +1362,4 @@ export default function FoodMapApp() {
     </div>
   );
 }
+

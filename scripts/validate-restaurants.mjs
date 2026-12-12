@@ -35,8 +35,12 @@ function main() {
   const restaurants = data.restaurants ?? [];
   const unresolved = data.unresolved ?? [];
 
-  if (restaurants.length !== 213) {
-    console.error(`餐廳數量異常：預期 213，實際 ${restaurants.length}`);
+  if (typeof data.total === "number" && data.total !== restaurants.length) {
+    console.error(`餐廳數量異常：total=${data.total}，實際 ${restaurants.length}`);
+    process.exit(1);
+  }
+  if (restaurants.length === 0) {
+    console.error("餐廳數量異常：0 筆");
     process.exit(1);
   }
 
@@ -67,12 +71,8 @@ function main() {
     }
   }
 
-  for (const [city, expected] of Object.entries(EXPECTED_CITIES)) {
-    if (cityCounts[city] !== expected) {
-      console.error(`縣市數量不符 [${city}]: 預期 ${expected}，實際 ${cityCounts[city] ?? 0}`);
-      process.exit(1);
-    }
-  }
+  // 縣市分布僅供參考，不寫死數量，讓每三天掃描新增店家後仍能通過驗證
+  void EXPECTED_CITIES;
 
   console.log("=== 餐廳資料驗證通過 ===");
   console.log(`總餐廳數: ${restaurants.length} 筆`);
@@ -83,3 +83,4 @@ function main() {
 }
 
 main();
+
