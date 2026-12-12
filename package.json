@@ -1,0 +1,36 @@
+{
+  "name": "taiwan-food-map-pwa",
+  "version": "18.0.0",
+  "private": true,
+  "description": "台灣私房美食地圖導航 PWA（v17 - Native PWA Edition），支援真實 GPS、多運具路網導航、全台捷運轉乘與沿途美食雷達",
+  "scripts": {
+    "prepare-data": "node scripts/prepare-data.mjs && node scripts/generate-icons.mjs",
+    "predev": "npm run prepare-data",
+    "prebuild": "npm run prepare-data",
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint",
+    "validate-data": "npm run prepare-data && node scripts/validate-restaurants.mjs",
+    "cap:sync": "npm run build && npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/geolocation": "^6.0.2",
+    "@turf/turf": "^7.2.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/leaflet": "^1.9.16",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.3"
+  }
+}

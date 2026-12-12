@@ -1,0 +1,6658 @@
+{
+  "version": "v17-native-pwa",
+  "total": 213,
+  "restaurants": [
+    {
+      "id": "r001",
+      "name": "京伙-西屯店",
+      "address": "407臺中市西屯區逢甲里西屯路二段282-3號",
+      "district": "西屯區",
+      "city": "台中市",
+      "lat": 24.17617,
+      "lng": 120.64399,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$90",
+      "ig_url": "https://www.instagram.com/reel/DguRJneTjYE/",
+      "post_type": "reel",
+      "summary": "90元炸雞蒸蛋滷肉飯，白飯、飲料和湯品皆可無限續，CP值很高的逢甲平價小吃。",
+      "top_reviews": [
+        "餐點沒青菜卻很對味",
+        "小份鹹酥雞加白飯要價90元"
+      ],
+      "likes": 9675,
+      "comments": 27,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DguRJneTjYE/",
+          "post_type": "reel",
+          "likes": 9675,
+          "comments": 27
+        }
+      ]
+    },
+    {
+      "id": "r002",
+      "name": "舜豆花",
+      "address": "桃園市桃園區延壽街136號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 24.99366,
+      "lng": 121.29115,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DgpfJYWBIoK/",
+      "post_type": "reel",
+      "summary": "主打全台唯一水泥麻糬豆花，可可和芝麻口味濃郁不死甜。",
+      "top_reviews": [
+        "有人直言不好吃、別再推薦",
+        "可可芝麻濃郁但不會太甜",
+        "手攪麻糬口感柔軟特別"
+      ],
+      "likes": 4109,
+      "comments": 23,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgpfJYWBIoK/",
+          "post_type": "reel",
+          "likes": 4109,
+          "comments": 23
+        }
+      ]
+    },
+    {
+      "id": "r003",
+      "name": "Mr.Moan 莫恩先生布丁店",
+      "address": "新竹市東區中央路229號（Big City遠東巨城購物中心4樓）",
+      "district": "東區",
+      "city": "新竹市",
+      "lat": 24.80967,
+      "lng": 120.97494,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$150-180",
+      "ig_url": "https://www.instagram.com/reel/DgeGhOvi25g/",
+      "post_type": "reel",
+      "summary": "板橋起家的布丁專賣快閃巨城，把焦糖布丁和杜拜巧克力包進麻糬大福裡。",
+      "top_reviews": [
+        "杜拜巧克力魔術秀很有創意"
+      ],
+      "likes": 2369,
+      "comments": 21,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgeGhOvi25g/",
+          "post_type": "reel",
+          "likes": 2369,
+          "comments": 21
+        }
+      ]
+    },
+    {
+      "id": "r004",
+      "name": "PIZZA MACHI",
+      "address": "臺中市南區信義南街81巷1號",
+      "district": "南區",
+      "city": "台中市",
+      "lat": 24.1277,
+      "lng": 120.6736,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Df6_soEqB-b/",
+      "post_type": "reel",
+      "summary": "自養酵母現做麵團的平價披薩店，餅皮酥脆鬆軟且起司給得毫不手軟。",
+      "top_reviews": [
+        "鹹甜口味都好吃"
+      ],
+      "likes": 3409,
+      "comments": 4,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Df6_soEqB-b/",
+          "post_type": "reel",
+          "likes": 3409,
+          "comments": 4
+        }
+      ]
+    },
+    {
+      "id": "r005",
+      "name": "CheeseCake1 精品乳酪蛋糕｜台中漢神洲際店",
+      "address": "台中市北屯區崇德路三段865號B1",
+      "district": "北屯區",
+      "city": "台中市",
+      "lat": 24.20004455,
+      "lng": 120.6862762,
+      "confidence": "medium",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$650-2280",
+      "ig_url": "https://www.instagram.com/reel/Df612jqIYJK/",
+      "post_type": "reel",
+      "summary": "丹麥乳酪經52小時熟成的精品乳酪蛋糕，整模鋪滿新鮮藍莓最吸睛。",
+      "top_reviews": [],
+      "likes": 478,
+      "comments": 10,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Df612jqIYJK/",
+          "post_type": "reel",
+          "likes": 478,
+          "comments": 10
+        }
+      ]
+    },
+    {
+      "id": "r006",
+      "name": "cookie886",
+      "address": "台北市中山區玉門街1號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.07035,
+      "lng": 121.52049,
+      "confidence": "medium",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Df4dw4lBj_N/",
+      "post_type": "reel",
+      "summary": "以濃郁入口即化的巧克力曲奇聞名的餅乾品牌，這次推出酸甜草莓口味聖誕鐵盒。",
+      "top_reviews": [
+        "巧克力好吃到一晚能嗑一盒",
+        "草莓口味也很受好評"
+      ],
+      "likes": 1144,
+      "comments": 11,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Df4dw4lBj_N/",
+          "post_type": "reel",
+          "likes": 1144,
+          "comments": 11
+        }
+      ]
+    },
+    {
+      "id": "r007",
+      "name": "御私藏 台北車站誠品門市",
+      "address": "臺北市中正區忠孝西路一段49號",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.04677,
+      "lng": 121.51617,
+      "confidence": "high",
+      "types": [
+        "手搖飲/飲料"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Df4Q5jLgRFX/",
+      "post_type": "reel",
+      "summary": "北車爆紅手搖飲，全台唯一蜜奶粿配皇家厚乳鮮奶茶是隱藏版必點組合。",
+      "top_reviews": [
+        "品質不穩，後期變差還吃到酸料",
+        "配料受到喜歡"
+      ],
+      "likes": 3504,
+      "comments": 46,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Df4Q5jLgRFX/",
+          "post_type": "reel",
+          "likes": 3504,
+          "comments": 46
+        }
+      ]
+    },
+    {
+      "id": "r008",
+      "name": "libreadry巢屋",
+      "address": "台北市大安區仁愛路四段345巷4弄28號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.03888,
+      "lng": 121.55217,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Df4Kw3EsTDq/",
+      "post_type": "reel",
+      "summary": "每人限購六個的明太子麵包一出爐就被搶光，作者一週內回購三次。",
+      "top_reviews": [],
+      "likes": 0,
+      "comments": 21,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Df4Kw3EsTDq/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 21
+        }
+      ]
+    },
+    {
+      "id": "r009",
+      "name": "Tart Club 蛋塔俱樂部",
+      "address": "台北市承德路二段53巷13號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05536,
+      "lng": 121.51895,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/p/Df3h9i-ohf6/",
+      "post_type": "post",
+      "summary": "蛋塔專賣店推出快閃新品芝芝奶蓋蜂蜜麻吉蛋塔，並提供外送與當日預留服務。",
+      "top_reviews": [],
+      "likes": 2856,
+      "comments": 3,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/Df3h9i-ohf6/",
+          "post_type": "post",
+          "likes": 2856,
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "id": "r010",
+      "name": "Terra 土然巧克力專門店",
+      "address": null,
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.025931832498,
+      "lng": 121.53360624178,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡",
+        "手搖飲/飲料"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfcOW-rymzi/",
+      "post_type": "reel",
+      "summary": "提供15種產區巧克力的專門店，氮氣冰巧克力綿密滑順、風味明顯。",
+      "top_reviews": [],
+      "likes": 13951,
+      "comments": 28,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfcOW-rymzi/",
+          "post_type": "reel",
+          "likes": 13951,
+          "comments": 28
+        }
+      ]
+    },
+    {
+      "id": "r011",
+      "name": "白露麵包店",
+      "address": "彰化市三民路418巷1號",
+      "district": "陽明里",
+      "city": "彰化縣",
+      "lat": 24.08636,
+      "lng": 120.54841,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfY5LZTTpLz/",
+      "post_type": "reel",
+      "summary": "彰化巷弄新開文青麵包店，明太子馬鈴薯法棍外酥內餡飽滿，建議先預訂。",
+      "top_reviews": [],
+      "likes": 1822,
+      "comments": 63,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfY5LZTTpLz/",
+          "post_type": "reel",
+          "likes": 1822,
+          "comments": 63
+        }
+      ]
+    },
+    {
+      "id": "r012",
+      "name": "阿倫手工蛋糕",
+      "address": "桃園市桃園區宏昌五街7號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 24.98804,
+      "lng": 121.29404,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$260-1800",
+      "ig_url": "https://www.instagram.com/reel/Deb8exHJxD4/",
+      "post_type": "reel",
+      "summary": "以布丁蜂巢蛋糕聞名的蛋糕店，麝香葡萄系列葡萄又大又甜，品項選擇很多。",
+      "top_reviews": [],
+      "likes": 6627,
+      "comments": 32,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Deb8exHJxD4/",
+          "post_type": "reel",
+          "likes": 6627,
+          "comments": 32
+        }
+      ]
+    },
+    {
+      "id": "r013",
+      "name": "Shaunifay Diner 尚尼菲餐館",
+      "address": "臺北市大同區斯文里承德路三段143巷22號1樓",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.06762,
+      "lng": 121.51932,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡",
+        "義式/西式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DeN6qqSt-ar/",
+      "post_type": "reel",
+      "summary": "圓山站附近的人氣餐館，開心果起司蛋糕堅果香濃郁，巨型Taco和漢堡也很受歡迎。",
+      "top_reviews": [
+        "起司濃郁好吃",
+        "每日口味少，不一定有想吃的"
+      ],
+      "likes": 16883,
+      "comments": 31,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DeN6qqSt-ar/",
+          "post_type": "reel",
+          "likes": 16883,
+          "comments": 31
+        }
+      ]
+    },
+    {
+      "id": "r014",
+      "name": "歐告卷壽司",
+      "address": "桃園市平鎮區游泳路120巷14弄3號",
+      "district": "平鎮區",
+      "city": "桃園市",
+      "lat": 24.92997,
+      "lng": 121.23287,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DeI_b0KTqM_/",
+      "post_type": "reel",
+      "summary": "隱密的外帶壽司店，滿額就送焦糖鮭魚，建議先加LINE點餐再取餐。",
+      "top_reviews": [
+        "有人批評很爛、廣告太多"
+      ],
+      "likes": 29984,
+      "comments": 43,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DeI_b0KTqM_/",
+          "post_type": "reel",
+          "likes": 29984,
+          "comments": 43
+        }
+      ]
+    },
+    {
+      "id": "r015",
+      "name": "二旭鍋桃園青埔店",
+      "address": "桃園市中壢區青埔里高鐵站前東路一段1號",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 25.0138,
+      "lng": 121.21729,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$389-899",
+      "ig_url": "https://www.instagram.com/reel/Dd_GNNgJTS-/",
+      "post_type": "reel",
+      "summary": "三百多元起就有豐富自助吧的平價火鍋，熟食、滷肉飯DIY和冰品都很用心。",
+      "top_reviews": [
+        "好吃但座位很少",
+        "炸雞翅搶手但補貨很慢",
+        "菇飯黏爛難吃，不想再回訪"
+      ],
+      "likes": 4940,
+      "comments": 41,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dd_GNNgJTS-/",
+          "post_type": "reel",
+          "likes": 4940,
+          "comments": 41
+        }
+      ]
+    },
+    {
+      "id": "r016",
+      "name": "六松今苑",
+      "address": "台北市信義區松壽路22號3樓",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.0357,
+      "lng": 121.56799,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$759-1680",
+      "ig_url": "https://www.instagram.com/reel/Dd37NsWN7Tj/",
+      "post_type": "reel",
+      "summary": "信義區A19的和牛壽喜燒吃到飽，牛奶鍋濃郁不膩，還有可頌甜甜圈和漢堡排自由。",
+      "top_reviews": [
+        "甜點被批評不好吃",
+        "可頌甜甜圈隔天有油耗味"
+      ],
+      "likes": 4008,
+      "comments": 45,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dd37NsWN7Tj/",
+          "post_type": "reel",
+          "likes": 4008,
+          "comments": 45
+        }
+      ]
+    },
+    {
+      "id": "r017",
+      "name": "炙り庵牛排（桃園 Att 店）",
+      "address": "桃園市桃園區中正路47號3樓",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 24.990715,
+      "lng": 121.312731,
+      "confidence": "high",
+      "types": [
+        "燒肉/牛排"
+      ],
+      "price": "$298起",
+      "ig_url": "https://www.instagram.com/reel/DYw4OZAJXkF/",
+      "post_type": "reel",
+      "summary": "桃園 ATT 3 樓平價牛排，$298 起含牛滷飯、薯條、海帶味噌湯、多種飲料、Hershey's 冰沙與冰淇淋吃到飽，免 10% 服務費；牛肉筋太多可免費換一塊。其他分店：台北師大、台北民權、林口、桃園 ATT、龜山長庚。",
+      "top_reviews": [
+        "別騙 難吃",
+        "115.9.10來店內用，無棉花糖、薯條補很慢店內品項不多，主餐表現亦普通",
+        "吃過最難吃的牛排，超難吃，CP值超低"
+      ],
+      "likes": 20103,
+      "comments": 110,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DYw4OZAJXkF/",
+          "post_type": "reel",
+          "likes": 20103,
+          "comments": 110
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DdqtjZRPgec/",
+          "post_type": "reel",
+          "likes": 2679,
+          "comments": 25
+        }
+      ]
+    },
+    {
+      "id": "r018",
+      "name": "鹿邊紅豆餅",
+      "address": "台北市中正區忠孝西路一段66號 新光三越台北站前店B1",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.04622,
+      "lng": 121.5153,
+      "confidence": "medium",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$35-85",
+      "ig_url": "https://www.instagram.com/reel/DdeAdT9vpeF/",
+      "post_type": "reel",
+      "summary": "北車爆紅的車輪餅聖代，香濃牛奶霜淇淋配酥脆車輪餅，冰火交融很有層次。",
+      "top_reviews": [
+        "霜淇淋加車輪餅應不超過40元",
+        "外觀高級但價位親民"
+      ],
+      "likes": 6176,
+      "comments": 22,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DdeAdT9vpeF/",
+          "post_type": "reel",
+          "likes": 6176,
+          "comments": 22
+        }
+      ]
+    },
+    {
+      "id": "r019",
+      "name": "今日魚市-南京店",
+      "address": "臺北市中山區朱園里南京東路二段140號B1",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.05182,
+      "lng": 121.53385,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$500以內",
+      "ig_url": "https://www.instagram.com/reel/DbK4QHexJTq/",
+      "post_type": "reel",
+      "summary": "人均500元內就能吃飽的平價日料，鮭魚刺身船和松露鮭魚親子丼是招牌。",
+      "top_reviews": [
+        "有人吃完拉肚子，還覺得超貴",
+        "與影片落差大，食物湯品不新鮮",
+        "被質疑是業配推薦"
+      ],
+      "likes": 11918,
+      "comments": 92,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DbK4QHexJTq/",
+          "post_type": "reel",
+          "likes": 11918,
+          "comments": 92
+        }
+      ]
+    },
+    {
+      "id": "r020",
+      "name": "必勝客",
+      "address": null,
+      "district": null,
+      "city": null,
+      "lat": null,
+      "lng": null,
+      "confidence": "low",
+      "types": [
+        "義式/西式"
+      ],
+      "price": "$199",
+      "ig_url": "https://www.instagram.com/p/DbIAqugE_pb/",
+      "post_type": "post",
+      "summary": "必勝客限時優惠，大比薩特價199元，加價69元可升級芝心餅皮。",
+      "top_reviews": [],
+      "likes": 284,
+      "comments": 0,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/DbIAqugE_pb/",
+          "post_type": "post",
+          "likes": 284,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "id": "r021",
+      "name": "糧倉一號麻辣鴛鴦鍋 松江店",
+      "address": "臺北市中山區松江路185號2樓",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.05646,
+      "lng": 121.53332,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$688-1138",
+      "ig_url": "https://www.instagram.com/reel/DbGgQewvPsl/",
+      "post_type": "reel",
+      "summary": "688元起的火鍋吃到飽，自助吧、哈根達斯冰品和多種肉品海鮮選擇豐富。",
+      "top_reviews": [],
+      "likes": 16207,
+      "comments": 19,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DbGgQewvPsl/",
+          "post_type": "reel",
+          "likes": 16207,
+          "comments": 19
+        }
+      ]
+    },
+    {
+      "id": "r022",
+      "name": "Café Del Mar 智利三明治",
+      "address": "新北市永和區秀林里永元路112號",
+      "district": "永和區",
+      "city": "新北市",
+      "lat": 25.0023,
+      "lng": 121.5227,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DbGRBSTTH31/",
+      "post_type": "reel",
+      "summary": "智利父女經營的三明治店，手工麵包配牛肉火腿起司太陽蛋，起司炸餃也很受歡迎。",
+      "top_reviews": [],
+      "likes": 0,
+      "comments": 57,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DbGRBSTTH31/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 57
+        }
+      ]
+    },
+    {
+      "id": "r023",
+      "name": "阿布潘水產",
+      "address": "臺中市北屯區和平里環中東路二段125之3號",
+      "district": "北屯區",
+      "city": "台中市",
+      "lat": 24.179,
+      "lng": 120.72165,
+      "confidence": "high",
+      "types": [
+        "其他"
+      ],
+      "price": "$278-468",
+      "ig_url": "https://www.instagram.com/reel/Da2NMuryECb/",
+      "post_type": "reel",
+      "summary": "台中最狂的海鮮市場，活體海鮮、生魚片熟食和代客料理一應俱全，週末還有市集。",
+      "top_reviews": [
+        "有人批評收費昂貴",
+        "海鮮看起來很新鮮"
+      ],
+      "likes": 11571,
+      "comments": 20,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Da2NMuryECb/",
+          "post_type": "reel",
+          "likes": 11571,
+          "comments": 20
+        }
+      ]
+    },
+    {
+      "id": "r024",
+      "name": "金洹苑",
+      "address": "台北市大安區延吉街131巷31號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.04291,
+      "lng": 121.55547,
+      "confidence": "high",
+      "types": [
+        "燒肉/牛排",
+        "火鍋"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Dauji-hp5Wc/",
+      "post_type": "reel",
+      "summary": "鮭魚生魚片、干貝和A5和牛都能無限吃的火烤兩吃吃到飽，厚切牛舌最受推崇。",
+      "top_reviews": [],
+      "likes": 4487,
+      "comments": 29,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dauji-hp5Wc/",
+          "post_type": "reel",
+          "likes": 4487,
+          "comments": 29
+        }
+      ]
+    },
+    {
+      "id": "r025",
+      "name": "COMEME",
+      "address": "台北市中山區南京西路15號 新光三越南西店三館B1",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.05275,
+      "lng": 121.52068,
+      "confidence": "medium",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DZU2-czysVm/",
+      "post_type": "reel",
+      "summary": "中山新開幕的甜點櫃，千層半熟巴斯克蛋塔是南西店限定，焦糖泡芙也常大排長龍。",
+      "top_reviews": [
+        "小泡芙受歡迎"
+      ],
+      "likes": 5590,
+      "comments": 27,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DZU2-czysVm/",
+          "post_type": "reel",
+          "likes": 5590,
+          "comments": 27
+        }
+      ]
+    },
+    {
+      "id": "r026",
+      "name": "馬的關東煮專賣店",
+      "address": "台北市南港區中研里研究院路二段9-2號",
+      "district": "南港區",
+      "city": "台北市",
+      "lat": 25.04669,
+      "lng": 121.61548,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DYypxwhTVFX/",
+      "post_type": "reel",
+      "summary": "台北市便宜的鮭魚關東煮專賣店，內用關東煮湯可以無限續。",
+      "top_reviews": [
+        "價格不便宜",
+        "Google評價很差，被疑互相吹捧"
+      ],
+      "likes": 9797,
+      "comments": 55,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DYypxwhTVFX/",
+          "post_type": "reel",
+          "likes": 9797,
+          "comments": 55
+        }
+      ]
+    },
+    {
+      "id": "r027",
+      "name": "獅子餐桌 LION'S TABLE",
+      "address": "臺北市中山區中山北路二段115巷3弄23號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.06127,
+      "lng": 121.52418,
+      "confidence": "high",
+      "types": [
+        "義式/西式",
+        "甜點/咖啡"
+      ],
+      "price": "$290-450",
+      "ig_url": "https://www.instagram.com/reel/DYwrpq8prXl/",
+      "post_type": "reel",
+      "summary": "比利時老闆開的平價義大利麵小店，惡魔鮮蝦義大利麵夠味，開心果草莓鬆餅聖代最受推。",
+      "top_reviews": [
+        "鹹甜餐點一次都能吃到"
+      ],
+      "likes": 1682,
+      "comments": 26,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DYwrpq8prXl/",
+          "post_type": "reel",
+          "likes": 1682,
+          "comments": 26
+        }
+      ]
+    },
+    {
+      "id": "r028",
+      "name": "半糖少冰-信義永吉店",
+      "address": null,
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.04415,
+      "lng": 121.56863,
+      "confidence": "high",
+      "types": [
+        "手搖飲/飲料"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DWG89sgk3w_/",
+      "post_type": "reel",
+      "summary": "以手搖飲老闆都點什麼為主題介紹的飲料店，店名取自 location 欄位。",
+      "top_reviews": [
+        "觀音拿鐵配琥珀珍珠很受推",
+        "坎蒂拿鐵搭粉角也很百搭"
+      ],
+      "likes": 71081,
+      "comments": 282,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DWG89sgk3w_/",
+          "post_type": "reel",
+          "likes": 71081,
+          "comments": 282
+        }
+      ]
+    },
+    {
+      "id": "r029",
+      "name": "涼糧甜品",
+      "address": "台中市南屯區大進街436號",
+      "district": "南屯區",
+      "city": "台中市",
+      "lat": 24.1504,
+      "lng": 120.65155,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DWBM82dE6P4/",
+      "post_type": "reel",
+      "summary": "主打份量紮實的冰磚雪花冰甜品店，提拉米蘇口味也受注目。",
+      "top_reviews": [],
+      "likes": 68776,
+      "comments": 170,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DWBM82dE6P4/",
+          "post_type": "reel",
+          "likes": 68776,
+          "comments": 170
+        }
+      ]
+    },
+    {
+      "id": "r030",
+      "name": "新東羊 羊肉料理專賣店",
+      "address": "台北市中山區龍江路356巷11號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.06609,
+      "lng": 121.54044,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$100",
+      "ig_url": "https://www.instagram.com/reel/DVcr3NuEjzn/",
+      "post_type": "reel",
+      "summary": "月底救星小店，堆成小山的巨無霸炒麵只要一百元，一份份量可吃多餐。",
+      "top_reviews": [
+        "只有內用才是影片份量，外帶不同",
+        "有人說肉沒那麼完整"
+      ],
+      "likes": 6717,
+      "comments": 53,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DVcr3NuEjzn/",
+          "post_type": "reel",
+          "likes": 6717,
+          "comments": 53
+        }
+      ]
+    },
+    {
+      "id": "r031",
+      "name": "艾佳牛排館",
+      "address": "桃園市桃園區大興西路二段137號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 25.0106,
+      "lng": 121.29719,
+      "confidence": "high",
+      "types": [
+        "燒肉/牛排"
+      ],
+      "price": "$320-539",
+      "ig_url": "https://www.instagram.com/reel/DVVs312E_Rt/",
+      "post_type": "reel",
+      "summary": "桃園藝文特區的牛排吃到飽，比臉大牛排配近七十道自助吧，月底想吃肉的划算選擇。",
+      "top_reviews": [
+        "自助餐台常空空的，東西很少"
+      ],
+      "likes": 1347,
+      "comments": 52,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DVVs312E_Rt/",
+          "post_type": "reel",
+          "likes": 1347,
+          "comments": 52
+        }
+      ]
+    },
+    {
+      "id": "r032",
+      "name": "茶自點 青埔環球A19店",
+      "address": "桃園市中壢區高鐵南路二段352號（環球百貨三F）",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 25.00256,
+      "lng": 121.20306,
+      "confidence": "high",
+      "types": [
+        "台式/小吃",
+        "手搖飲/飲料"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/p/DVMDXkTDEz8/",
+      "post_type": "post",
+      "summary": "英式裝潢的中式新茶館，招牌現炒三杯雞搭配茶飲，適合聚餐或商務用餐。",
+      "top_reviews": [
+        "餐點好吃、價格合理",
+        "店內可以充電很方便"
+      ],
+      "likes": 31116,
+      "comments": 31,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/DVMDXkTDEz8/",
+          "post_type": "post",
+          "likes": 31116,
+          "comments": 31
+        }
+      ]
+    },
+    {
+      "id": "r033",
+      "name": "美好年代 Belle Epoque",
+      "address": "臺北市大安區大安路一段52巷23號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.04323,
+      "lng": 121.54505,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡",
+        "義式/西式"
+      ],
+      "price": "$180-360",
+      "ig_url": "https://www.instagram.com/p/DUqGfaOlHGr/",
+      "post_type": "post",
+      "summary": "忠孝復興附近的咖啡廳，草莓季推出包麻糬的舒芙蕾鬆餅和粉紅醬起士義大利麵，適合姊妹聚餐。",
+      "top_reviews": [
+        "草莓大餐很受喜歡"
+      ],
+      "likes": 8069,
+      "comments": 53,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/DUqGfaOlHGr/",
+          "post_type": "post",
+          "likes": 1235,
+          "comments": 53
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DBTh8HZhiF4/",
+          "post_type": "reel",
+          "likes": 8069,
+          "comments": 102
+        }
+      ]
+    },
+    {
+      "id": "r034",
+      "name": "97火鍋城",
+      "address": "桃園市桃園區中正路751號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 25.00779,
+      "lng": 121.30262,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/p/DUIXPaIDOUM/",
+      "post_type": "post",
+      "summary": "整棟三層樓的網美火鍋城，主打電動圓桌加個人專屬爐，還有帝王蟹、龍蝦與A5和牛。",
+      "top_reviews": [],
+      "likes": 6157,
+      "comments": 3,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/DUIXPaIDOUM/",
+          "post_type": "post",
+          "likes": 6157,
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "id": "r035",
+      "name": "青蛙來了 Frogcoming 永和店",
+      "address": "新北市永和區中和路613號",
+      "district": "永和區",
+      "city": "新北市",
+      "lat": 25.00463,
+      "lng": 121.51261,
+      "confidence": "high",
+      "types": [
+        "手搖飲/飲料"
+      ],
+      "price": "$70-85",
+      "ig_url": "https://www.instagram.com/reel/DTNdeOoE8C2/",
+      "post_type": "reel",
+      "summary": "用料實在的手搖飲店，三顆布丁打成的布丁冰沙是招牌，芋泥與桑椹愛玉也很有料。",
+      "top_reviews": [
+        "飲料偏甜，被笑說會得糖尿病",
+        "店員態度被嫌很兇"
+      ],
+      "likes": 42406,
+      "comments": 91,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DTNdeOoE8C2/",
+          "post_type": "reel",
+          "likes": 42406,
+          "comments": 91
+        }
+      ]
+    },
+    {
+      "id": "r036",
+      "name": "阿諾可麗餅",
+      "address": "台北市大同區寧夏路058攤位",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05664,
+      "lng": 121.51535,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡",
+        "夜市/街邊"
+      ],
+      "price": "$130",
+      "ig_url": "https://www.instagram.com/reel/DS4eV4pkyVg/",
+      "post_type": "reel",
+      "summary": "寧夏夜市裡有七十種口味的可麗餅攤，滿滿草莓的幸福草莓聖代餅皮薄脆、配料豐富。",
+      "top_reviews": [
+        "草莓份量十足，給得很多",
+        "草莓外觀漂亮，很吸睛"
+      ],
+      "likes": 3596,
+      "comments": 16,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DS4eV4pkyVg/",
+          "post_type": "reel",
+          "likes": 3596,
+          "comments": 16
+        }
+      ]
+    },
+    {
+      "id": "r037",
+      "name": "叢林開始酒鬼超市",
+      "address": "台北市信義區松壽路12號 ATT 4 FUN",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.0357,
+      "lng": 121.566,
+      "confidence": "medium",
+      "types": [
+        "其他"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/p/DSR1ESyjDyD/",
+      "post_type": "post",
+      "summary": "信義ATT裡不用門票低消的酒吧，遊戲桌好玩、調酒不雷，適合小資族揪朋友同樂。",
+      "top_reviews": [],
+      "likes": 20050,
+      "comments": 5,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/DSR1ESyjDyD/",
+          "post_type": "post",
+          "likes": 20050,
+          "comments": 5
+        }
+      ]
+    },
+    {
+      "id": "r038",
+      "name": "大叔食事 unclefoodday",
+      "address": "臺北市大同區哈密街89號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.07303,
+      "lng": 121.51466,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$200-250",
+      "ig_url": "https://www.instagram.com/reel/DR9pcUcj4mj/",
+      "post_type": "reel",
+      "summary": "圓山站附近的日式咖哩店，內用免費續飯續醬，漢堡排咖哩多汁、每日限量韓式辣湯麵也很驚豔。",
+      "top_reviews": [
+        "漢堡排多汁，咖哩很受歡迎",
+        "可續飯續醬，份量很滿足"
+      ],
+      "likes": 1999,
+      "comments": 17,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DR9pcUcj4mj/",
+          "post_type": "reel",
+          "likes": 1999,
+          "comments": 17
+        }
+      ]
+    },
+    {
+      "id": "r039",
+      "name": "77炸雞",
+      "address": "高雄市左營區富國路196號",
+      "district": "左營區",
+      "city": "高雄市",
+      "lat": 22.66154,
+      "lng": 120.3066,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$49-149",
+      "ig_url": "https://www.instagram.com/reel/DRgV89ZE1sy/",
+      "post_type": "reel",
+      "summary": "高雄最狂炸雞專賣店，現點現炸外皮超酥，招牌雞腿堡肉厚多汁，還有少見的麵線焿套餐。",
+      "top_reviews": [
+        "炸雞好吃，評價不錯",
+        "也有人覺得普通，輸三商炸雞"
+      ],
+      "likes": 34541,
+      "comments": 161,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DRgV89ZE1sy/",
+          "post_type": "reel",
+          "likes": 34541,
+          "comments": 161
+        }
+      ]
+    },
+    {
+      "id": "r040",
+      "name": "七號韓食-西湖",
+      "address": "台北市內湖區內湖路一段437巷4弄6號",
+      "district": "內湖區",
+      "city": "台北市",
+      "lat": 25.08181,
+      "lng": 121.57192,
+      "confidence": "high",
+      "types": [
+        "韓式"
+      ],
+      "price": "$150-245",
+      "ig_url": "https://www.instagram.com/reel/DOGZkDMDJ0I/",
+      "post_type": "reel",
+      "summary": "內湖韓式小店主打爆漿芝心胖胖年糕與起司豆腐鍋、泡菜鍋，紫米飯小菜可續、不收服務費。",
+      "top_reviews": [],
+      "likes": 25765,
+      "comments": 55,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DOGZkDMDJ0I/",
+          "post_type": "reel",
+          "likes": 25765,
+          "comments": 55
+        }
+      ]
+    },
+    {
+      "id": "r041",
+      "name": "拾汣茶屋",
+      "address": "台北市信義區永吉路30巷112號",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.04327,
+      "lng": 121.56869,
+      "confidence": "high",
+      "types": [
+        "手搖飲/飲料"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DNpHFcihzgH/",
+      "post_type": "reel",
+      "summary": "主打五種配料一次吸到的咀嚼系手搖飲，另有厚奶茶、抹茶生乳與蜜桃果茶。",
+      "top_reviews": [
+        "配料滿滿，咀嚼控會喜歡"
+      ],
+      "likes": 4318,
+      "comments": 79,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DNpHFcihzgH/",
+          "post_type": "reel",
+          "likes": 4318,
+          "comments": 79
+        }
+      ]
+    },
+    {
+      "id": "r042",
+      "name": "純真豆花",
+      "address": "台北市大同區民樂街43號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05469,
+      "lng": 121.51103,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$180",
+      "ig_url": "https://www.instagram.com/reel/DNM2AMKTc6s/",
+      "post_type": "reel",
+      "summary": "大稻埕人氣豆花冰店，芋泥瀑布刨冰藏芋圓與奶酪，另有手炒黑糖豆花。",
+      "top_reviews": [
+        "配料給得很多"
+      ],
+      "likes": 187,
+      "comments": 26,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DNM2AMKTc6s/",
+          "post_type": "reel",
+          "likes": 187,
+          "comments": 11
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/C_dO-nbPNvW/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 26
+        }
+      ]
+    },
+    {
+      "id": "r043",
+      "name": "烏魯木其創意甜品",
+      "address": "新北市泰山區明志路一段369號",
+      "district": "泰山區",
+      "city": "新北市",
+      "lat": 25.05804,
+      "lng": 121.43091,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DKYnFS4zoBa/",
+      "post_type": "reel",
+      "summary": "泰山開業25年的古早味冰店，手工配料逾40種，主打黃梔子粉粿、刨冰與豆花仙草。",
+      "top_reviews": [
+        "價格偏貴，CP值被嫌低"
+      ],
+      "likes": 27827,
+      "comments": 132,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DKYnFS4zoBa/",
+          "post_type": "reel",
+          "likes": 27827,
+          "comments": 132
+        }
+      ]
+    },
+    {
+      "id": "r044",
+      "name": "海邊灶咖 Ocean Kitchen & Cafe Shop",
+      "address": "新北市三芝區北勢子19之1號",
+      "district": "三芝區",
+      "city": "新北市",
+      "lat": 25.25435,
+      "lng": 121.47371,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DIWP38rzYlr/",
+      "post_type": "reel",
+      "summary": "海景咖啡廳合輯首間，三芝海邊咖啡店，適合看海發呆。",
+      "top_reviews": [
+        "海景漂亮，環境很有質感"
+      ],
+      "likes": 7308,
+      "comments": 43,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DIWP38rzYlr/",
+          "post_type": "reel",
+          "likes": 7308,
+          "comments": 43
+        }
+      ]
+    },
+    {
+      "id": "r045",
+      "name": "路力草莓大福",
+      "address": "台北市大同區迪化街一段19號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.0543,
+      "lng": 121.51018,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$40",
+      "ig_url": "https://www.instagram.com/reel/DFsWd0-TBXj/",
+      "post_type": "reel",
+      "summary": "大稻埕爆紅草莓大福店，薄糖衣草莓糖葫蘆一串40元，大顆新鮮不死甜。",
+      "top_reviews": [
+        "草莓糖葫蘆偏甜，與夜市不同"
+      ],
+      "likes": 10691,
+      "comments": 37,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DFsWd0-TBXj/",
+          "post_type": "reel",
+          "likes": 10691,
+          "comments": 37
+        }
+      ]
+    },
+    {
+      "id": "r046",
+      "name": "昭和浪漫洗濯屋_霜淇淋專賣店",
+      "address": "台北市大同區安西街3號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05921,
+      "lng": 121.51015,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DFsPI0OhoTH/",
+      "post_type": "reel",
+      "summary": "大稻埕日式昭和風霜淇淋店，復古裝潢好拍，草莓起司冰淇淋與糰子受推薦。",
+      "top_reviews": [
+        "店面可愛好拍",
+        "霜淇淋味道很受歡迎"
+      ],
+      "likes": 29782,
+      "comments": 124,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DFsPI0OhoTH/",
+          "post_type": "reel",
+          "likes": 29782,
+          "comments": 124
+        }
+      ]
+    },
+    {
+      "id": "r047",
+      "name": "江牛樓",
+      "address": "台北市大同區民樂街6號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05575,
+      "lng": 121.51082,
+      "confidence": "high",
+      "types": [
+        "日式",
+        "台式/小吃"
+      ],
+      "price": "$290",
+      "ig_url": "https://www.instagram.com/reel/C6OsvyGPLi-/",
+      "post_type": "reel",
+      "summary": "迪化街日本人開的牛肉麵店，去中藥味的紅燒湯頭配煙燻小菜，牛肉一夾即化。",
+      "top_reviews": [
+        "牛肉麵是極品",
+        "常提早排隊，入選米其林更難等"
+      ],
+      "likes": 1717,
+      "comments": 375,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/C6OsvyGPLi-/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 375
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DEoU_3pzfhi/",
+          "post_type": "reel",
+          "likes": 1717,
+          "comments": 6
+        }
+      ]
+    },
+    {
+      "id": "r048",
+      "name": "MISS SHIBA Café",
+      "address": "台北市大同區迪化街一段72巷9號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05563,
+      "lng": 121.50959,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$185",
+      "ig_url": "https://www.instagram.com/p/DB254oRT5o4/",
+      "post_type": "post",
+      "summary": "大稻埕新開日式刨冰咖啡店，蜜柑夫人刨冰柑橘香濃，店內黑柴總柴小姐是亮點。",
+      "top_reviews": [
+        "建議下午去，柴犬中午愛睡覺"
+      ],
+      "likes": 0,
+      "comments": 48,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/DB254oRT5o4/",
+          "post_type": "post",
+          "likes": null,
+          "comments": 48
+        }
+      ]
+    },
+    {
+      "id": "r049",
+      "name": "阿洋義式冰淇淋 GELATO ARJAN",
+      "address": "台北市大同區延平北路一段66巷17號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05158,
+      "lng": 121.51118,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$120",
+      "ig_url": "https://www.instagram.com/reel/DBJbdEepCRd/",
+      "post_type": "reel",
+      "summary": "大稻埕阿爾巴尼亞老闆開的義式冰淇淋店，每日12種口味，兩大球120元。",
+      "top_reviews": [
+        "開心果口味很受歡迎"
+      ],
+      "likes": 148,
+      "comments": 8,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DBJbdEepCRd/",
+          "post_type": "reel",
+          "likes": 148,
+          "comments": 8
+        }
+      ]
+    },
+    {
+      "id": "r050",
+      "name": "北門蝦仁飯·煲湯",
+      "address": "台北市大同區天水路2-4號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05328,
+      "lng": 121.5139,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DAaq_usvYb5/",
+      "post_type": "reel",
+      "summary": "北門站附近的蝦仁飯專賣店，搭配煲湯，是作者常回訪的日常小吃。",
+      "top_reviews": [
+        "蝦仁口感被嫌不像火燒蝦",
+        "味道偏重，趁熱吃才好吃"
+      ],
+      "likes": 8266,
+      "comments": 86,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DAaq_usvYb5/",
+          "post_type": "reel",
+          "likes": 8266,
+          "comments": 86
+        }
+      ]
+    },
+    {
+      "id": "r051",
+      "name": "王子神谷日式厚鬆餅-台北店",
+      "address": "台北市大同區民權西路237號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.06307,
+      "lng": 121.51184,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/C6u0xRrBhpO/",
+      "post_type": "reel",
+      "summary": "全台首家蚊香火烤舒芙蕾店，焦糖烙印療癒，另有爆餡香草泡芙與梅酒氣泡飲。",
+      "top_reviews": [
+        "店面小又明亮，氣氛不如影片",
+        "餐點普通，份量偏小適合女生",
+        "也有人覺得其他分店不好吃"
+      ],
+      "likes": 4403,
+      "comments": 121,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/C6u0xRrBhpO/",
+          "post_type": "reel",
+          "likes": 4403,
+          "comments": 121
+        }
+      ]
+    },
+    {
+      "id": "r052",
+      "name": "福沺韓國雪冰",
+      "address": "新北市板橋區光武街50巷1號",
+      "district": "板橋區",
+      "city": "新北市",
+      "lat": 25.02701,
+      "lng": 121.46696,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/p/DNQQI_NzWGy/",
+      "post_type": "post",
+      "summary": "板橋韓式雪花冰店，老闆親切，波士頓芋泥雪冰與紅豆雪冰搭黃豆粉受推薦。",
+      "top_reviews": [
+        "雪冰堆得高高的很可愛",
+        "黃豆粉雪冰很受歡迎"
+      ],
+      "likes": 1740,
+      "comments": 37,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/DNQQI_NzWGy/",
+          "post_type": "post",
+          "likes": 1740,
+          "comments": 37
+        }
+      ]
+    },
+    {
+      "id": "r053",
+      "name": "好螺嗦螺螄粉-台北西門店",
+      "address": "台北市萬華區中華路一段124號",
+      "district": "萬華區",
+      "city": "台北市",
+      "lat": 25.04363,
+      "lng": 121.5083,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$260",
+      "ig_url": "https://www.instagram.com/reel/DNNXKjXx2oA/",
+      "post_type": "reel",
+      "summary": "西門町新開柳州風味螺螄粉，石螺花蛤豬骨湯濃郁，虎皮豬腳與三品皇是主推。",
+      "top_reviews": [
+        "虎皮豬腳是必點招牌",
+        "豬腳Q彈，雞爪也很受歡迎"
+      ],
+      "likes": 7089,
+      "comments": 53,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DNNXKjXx2oA/",
+          "post_type": "reel",
+          "likes": 7089,
+          "comments": 53
+        }
+      ]
+    },
+    {
+      "id": "r054",
+      "name": "三角冰冰品專賣店",
+      "address": "台北市文山區羅斯福路五段170巷10號",
+      "district": "文山區",
+      "city": "台北市",
+      "lat": 25.00471,
+      "lng": 121.53783,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DNIwoyUTXMT/",
+      "post_type": "reel",
+      "summary": "萬隆站附近冰店，首創珍奶剉冰以鐵觀音加奶茶醬，另有抹茶牛奶口味，茶味濃甜度低。",
+      "top_reviews": [
+        "有人覺得只是糖漿冰不特別"
+      ],
+      "likes": 2711,
+      "comments": 36,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DNIwoyUTXMT/",
+          "post_type": "reel",
+          "likes": 2711,
+          "comments": 36
+        }
+      ]
+    },
+    {
+      "id": "r055",
+      "name": "Lady Kelly",
+      "address": "台北市中正區北平西路3號1樓",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.04758,
+      "lng": 121.51565,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DM7uYBhSpJx/",
+      "post_type": "reel",
+      "summary": "台北質感蛋糕店，碧玉葡萄鮮奶油蛋糕夾滿葡萄，配百香果與紅心芭樂庫利酸甜有層次。",
+      "top_reviews": [
+        "蛋糕可愛，水果給得很多"
+      ],
+      "likes": 1630,
+      "comments": 19,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DM7uYBhSpJx/",
+          "post_type": "reel",
+          "likes": 1630,
+          "comments": 19
+        }
+      ]
+    },
+    {
+      "id": "r056",
+      "name": "方人也鮮奶麻糬mochi lab(江翠店)",
+      "address": "新北市板橋區雙十路三段20號",
+      "district": "板橋區",
+      "city": "新北市",
+      "lat": 25.03075,
+      "lng": 121.47139,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DM5TiZ_zyEw/",
+      "post_type": "reel",
+      "summary": "板橋人氣麻糬刨冰店，期間限定茶韻雪糯與芒種雪糯，茶味冰淇淋與3號飲品受推薦。",
+      "top_reviews": [],
+      "likes": 10731,
+      "comments": 18,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DM5TiZ_zyEw/",
+          "post_type": "reel",
+          "likes": 10731,
+          "comments": 18
+        }
+      ]
+    },
+    {
+      "id": "r057",
+      "name": "Seafood & Meat 波波海鮮市集",
+      "address": "台北市內湖區民權東路六段184-1號",
+      "district": "內湖區",
+      "city": "台北市",
+      "lat": 25.06815,
+      "lng": 121.59144,
+      "confidence": "high",
+      "types": [
+        "其他",
+        "義式/西式"
+      ],
+      "price": "$280-1990",
+      "ig_url": "https://www.instagram.com/reel/DM2rpv1zwNY/",
+      "post_type": "reel",
+      "summary": "內湖海鮮市集餐廳，生蠔、泰國蝦、波士頓龍蝦與蟹粉拌麵都新鮮，適合多人分食。",
+      "top_reviews": [],
+      "likes": 48207,
+      "comments": 118,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DM2rpv1zwNY/",
+          "post_type": "reel",
+          "likes": 48207,
+          "comments": 118
+        }
+      ]
+    },
+    {
+      "id": "r058",
+      "name": "湯包洪",
+      "address": "台北市中山區合江街18號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.05509,
+      "lng": 121.53901,
+      "confidence": "medium",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DM135xYBK2x/",
+      "post_type": "reel",
+      "summary": "中山站私藏愛店合輯首間湯包店，捷運中山站周邊吃飽逛好的四間小吃之一。",
+      "top_reviews": [],
+      "likes": 16173,
+      "comments": 87,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DM135xYBK2x/",
+          "post_type": "reel",
+          "likes": 16173,
+          "comments": 87
+        }
+      ]
+    },
+    {
+      "id": "r059",
+      "name": "熊越岳",
+      "address": "新北市新莊區幸福路736號",
+      "district": "新莊區",
+      "city": "新北市",
+      "lat": 25.04926,
+      "lng": 121.44864,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DMzpl86Ruti/",
+      "post_type": "reel",
+      "summary": "新莊濃蝦拉麵店，限定濃蝦味噌拉麵以三種蝦打醬混雞濃湯，加蛋黃九層塔更有層次。",
+      "top_reviews": [
+        "空間變大，排隊速度變快",
+        "約一小時內可排到"
+      ],
+      "likes": 12038,
+      "comments": 48,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMzpl86Ruti/",
+          "post_type": "reel",
+          "likes": 12038,
+          "comments": 48
+        }
+      ]
+    },
+    {
+      "id": "r060",
+      "name": "卜卜商店",
+      "address": null,
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.055679906988,
+      "lng": 121.51970364914,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡",
+        "日式"
+      ],
+      "price": "$240",
+      "ig_url": "https://www.instagram.com/reel/DMzn3R2zOxr/",
+      "post_type": "reel",
+      "summary": "中山站人氣咖啡廳，炙燒明太子小飯糰附濃湯與黑糖優格，布丁與戚風甜點也受推。",
+      "top_reviews": [],
+      "likes": 18472,
+      "comments": 29,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMzn3R2zOxr/",
+          "post_type": "reel",
+          "likes": 18472,
+          "comments": 29
+        }
+      ]
+    },
+    {
+      "id": "r061",
+      "name": "Lazy Pasta 慵懶義式廚房-大安國館店",
+      "address": "台北市大安區光復南路346巷22號1樓",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.03849,
+      "lng": 121.55682,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": "$168-350",
+      "ig_url": "https://www.instagram.com/reel/DMzEz4mh6VL/",
+      "post_type": "reel",
+      "summary": "國父紀念館站義式餐廳，畢斯馬克披薩、牛骰子菌菇燉飯與酸菜魚義大利麵都優秀且免服務費。",
+      "top_reviews": [
+        "甜點冰淇淋看起來不錯"
+      ],
+      "likes": 3269,
+      "comments": 38,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMzEz4mh6VL/",
+          "post_type": "reel",
+          "likes": 3269,
+          "comments": 38
+        }
+      ]
+    },
+    {
+      "id": "r062",
+      "name": "芋芋甜點舖",
+      "address": "台北市大安區新生南路三段76巷5號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.01912,
+      "lng": 121.53339,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DMuZUowTHAG/",
+      "post_type": "reel",
+      "summary": "公館人氣甜品店新推炙燒焦糖麻糬冰，芋頭、芝麻、紅豆口味搭配鮮奶麻糬奶酪。",
+      "top_reviews": [
+        "炙燒焦糖麻糬冰很吸引人",
+        "紅豆配抹茶冰淇淋組合受期待"
+      ],
+      "likes": 87023,
+      "comments": 226,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMuZUowTHAG/",
+          "post_type": "reel",
+          "likes": 23892,
+          "comments": 49
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DMNVRTABlxj/",
+          "post_type": "reel",
+          "likes": 28956,
+          "comments": 115
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DL4t1Ftzehl/",
+          "post_type": "reel",
+          "likes": 87023,
+          "comments": 226
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DHH5IE4yanG/",
+          "post_type": "reel",
+          "likes": 36103,
+          "comments": 32
+        }
+      ]
+    },
+    {
+      "id": "r063",
+      "name": "Dayne's TEXAS BARBECUE",
+      "address": "台北市南港區忠孝東路七段369號C棟8樓",
+      "district": "南港區",
+      "city": "台北市",
+      "lat": 25.05268,
+      "lng": 121.60723,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DMvNueqT6OB/",
+      "post_type": "reel",
+      "summary": "美國德州BBQ名店海外首店插旗南港，18小時煙燻牛胸肉豬肋排拼盤，另有牛胸炒飯與香蕉布丁。",
+      "top_reviews": [
+        "份量偏少，兩人餐不夠兩人吃",
+        "性價比不高，口味還不錯",
+        "訂位要等三天，被嫌飢餓行銷"
+      ],
+      "likes": 1136,
+      "comments": 12,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMvNueqT6OB/",
+          "post_type": "reel",
+          "likes": 1136,
+          "comments": 12
+        }
+      ]
+    },
+    {
+      "id": "r064",
+      "name": "GLÖ FROYO",
+      "address": "台北市中正區中山南路21-1號國家音樂廳",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.03468,
+      "lng": 121.52163,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DMr2u7MTD_I/",
+      "post_type": "reel",
+      "summary": "藏在國家音樂廳的台北唯一自助優格冰，30多種配料DIY，開心果淋醬與蜂巢是亮點。",
+      "top_reviews": [
+        "價格偏貴"
+      ],
+      "likes": 14218,
+      "comments": 45,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMr2u7MTD_I/",
+          "post_type": "reel",
+          "likes": 14218,
+          "comments": 45
+        }
+      ]
+    },
+    {
+      "id": "r065",
+      "name": "Choco 17",
+      "address": "台北市中正區北平西路3號 台北車站B1",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.04758,
+      "lng": 121.51565,
+      "confidence": "medium",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DMpqPs8TeNe/",
+      "post_type": "reel",
+      "summary": "台北車站B1的泡芙加霜淇淋小吃，在泡芙裡擠霜淇淋的創意吃法。",
+      "top_reviews": [
+        "生巧克力大受好評，不愛巧克力也喜歡",
+        "馬卡龍繽紛不甜膩",
+        "有無糖款，適合送長輩小孩"
+      ],
+      "likes": 5898,
+      "comments": 20,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMpqPs8TeNe/",
+          "post_type": "reel",
+          "likes": 5898,
+          "comments": 20
+        }
+      ]
+    },
+    {
+      "id": "r066",
+      "name": "之藍じらん 抹茶販売店",
+      "address": "新北市淡水區中正路233-2號1樓",
+      "district": "淡水區",
+      "city": "新北市",
+      "lat": 25.17312,
+      "lng": 121.43562,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/p/DMo2pPNO4pi/",
+      "post_type": "post",
+      "summary": "淡水療癒美食合輯首間，河景抹茶甜點店，可手刷抹茶配河景。",
+      "top_reviews": [
+        "路邊烤肉很受歡迎"
+      ],
+      "likes": 1923,
+      "comments": 39,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/DMo2pPNO4pi/",
+          "post_type": "post",
+          "likes": 1923,
+          "comments": 39
+        }
+      ]
+    },
+    {
+      "id": "r067",
+      "name": "王子神谷日式厚鬆餅 中壢店",
+      "address": "桃園市中壢區新生路98號",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 24.95927,
+      "lng": 121.22282,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DMfR8NZhFyP/",
+      "post_type": "reel",
+      "summary": "中壢舒芙蕾專賣店，季節限定芒果與炙燒焦糖口味甜度不高、不膩口。",
+      "top_reviews": [
+        "口味偏死甜，吃起來很甜膩",
+        "外帶口感變差，珍珠偏硬出餐慢"
+      ],
+      "likes": 13620,
+      "comments": 32,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMfR8NZhFyP/",
+          "post_type": "reel",
+          "likes": 13620,
+          "comments": 32
+        }
+      ]
+    },
+    {
+      "id": "r068",
+      "name": "淪陷串酒社",
+      "address": "台北市大安區敦化南路一段160巷34-4號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.04347,
+      "lng": 121.54732,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$25-230",
+      "ig_url": "https://www.instagram.com/reel/DMfBae5TJMj/",
+      "post_type": "reel",
+      "summary": "東區新開懷舊串酒社，菜單做成國文作業簿，炸蘋果麵包、炸紅龜粿與麻辣大雞腳是招牌。",
+      "top_reviews": [],
+      "likes": 6377,
+      "comments": 68,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMfBae5TJMj/",
+          "post_type": "reel",
+          "likes": 6377,
+          "comments": 68
+        }
+      ]
+    },
+    {
+      "id": "r069",
+      "name": "FLIPPER'S Dream Plaza店",
+      "address": "台北市信義區松高路11號2樓",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.03936,
+      "lng": 121.56586,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DMcwdcuS6-I/",
+      "post_type": "reel",
+      "summary": "信義區Dream Plaza新開舒芙蕾店，舒芙蕾疊得高大浮誇如101。",
+      "top_reviews": [
+        "份量浮誇，適合多人一起分食"
+      ],
+      "likes": 1899,
+      "comments": 36,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMcwdcuS6-I/",
+          "post_type": "reel",
+          "likes": 1899,
+          "comments": 36
+        }
+      ]
+    },
+    {
+      "id": "r070",
+      "name": "OPA GELATO 手作義式冰淇淋",
+      "address": "台北市松山區寧安街6-2號",
+      "district": "松山區",
+      "city": "台北市",
+      "lat": 25.04888,
+      "lng": 121.55418,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/p/DMcyyaizu1e/",
+      "post_type": "post",
+      "summary": "松山區巷弄手工義式冰淇淋店，天然食材口味多樣，樂榛聯名榛果油海鹽口味清爽有層次。",
+      "top_reviews": [],
+      "likes": 157,
+      "comments": 33,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/DMcyyaizu1e/",
+          "post_type": "post",
+          "likes": 157,
+          "comments": 33
+        }
+      ]
+    },
+    {
+      "id": "r071",
+      "name": "JAI宅 義大利麵",
+      "address": "台北市萬華區武昌街二段50巷10號2樓",
+      "district": "萬華區",
+      "city": "台北市",
+      "lat": 25.04434,
+      "lng": 121.50688,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": "$130-380",
+      "ig_url": "https://www.instagram.com/reel/DMcvszhzRbc/",
+      "post_type": "reel",
+      "summary": "西門町巷弄三訪義大利麵店，醬汁濃郁，Cheese奶油蛤蜊筆管麵與麻辣奶油烤雞腿麵可免費加麵。",
+      "top_reviews": [
+        "可自由加料，選擇彈性較大",
+        "整體評價普通，價格偏貴"
+      ],
+      "likes": 15798,
+      "comments": 81,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMcvszhzRbc/",
+          "post_type": "reel",
+          "likes": 15798,
+          "comments": 81
+        }
+      ]
+    },
+    {
+      "id": "r072",
+      "name": "靜壽司",
+      "address": "台北市中正區羅斯福路三段316巷7-1號",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.01561,
+      "lng": 121.53224,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$200",
+      "ig_url": "https://www.instagram.com/p/DMZtghuBx9F/",
+      "post_type": "post",
+      "summary": "公館高CP值生魚片丼店，厚切鮭魚腹鋪滿整碗，丼飯加鮮果蔬菜，每日限定小資丼200元。",
+      "top_reviews": [],
+      "likes": 359,
+      "comments": 1,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/DMZtghuBx9F/",
+          "post_type": "post",
+          "likes": 359,
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "id": "r073",
+      "name": "法朋烘焙甜點坊",
+      "address": "台北市大安區仁愛路四段300巷20弄11號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.03633,
+      "lng": 121.55377,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DMZWlRYxYBr/",
+      "post_type": "reel",
+      "summary": "信義安和站法式甜點名店，水蜜桃季甜點大受好評，作者初訪印象極好。",
+      "top_reviews": [
+        "水蜜桃蛋糕體偏乾，奶油表現普通",
+        "服務態度不佳，水蜜桃品質也不好"
+      ],
+      "likes": 2314,
+      "comments": 31,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMZWlRYxYBr/",
+          "post_type": "reel",
+          "likes": 2314,
+          "comments": 31
+        }
+      ]
+    },
+    {
+      "id": "r074",
+      "name": "來來冰室 ComeCome Benz",
+      "address": "台北市萬華區民和街82號",
+      "district": "萬華區",
+      "city": "台北市",
+      "lat": 25.02559,
+      "lng": 121.49786,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$50",
+      "ig_url": "https://www.instagram.com/reel/DMX-kkBBoh0/",
+      "post_type": "reel",
+      "summary": "萬華巷弄文藝復古冰室，綿綿冰一杯可選兩種口味，鳳梨與花生牛奶最受推。",
+      "top_reviews": [
+        "好吃又便宜，CP值不錯"
+      ],
+      "likes": 0,
+      "comments": 15,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMX-kkBBoh0/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 15
+        }
+      ]
+    },
+    {
+      "id": "r075",
+      "name": "沐子李 冰品飲料店",
+      "address": "台北市大同區重慶北路一段49巷18號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05091,
+      "lng": 121.51443,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡",
+        "手搖飲/飲料"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DMUjOzYuf6Q/",
+      "post_type": "reel",
+      "summary": "北車附近冰品飲料店，椰奶配芒果的組合被大推為絕配。",
+      "top_reviews": [
+        "椰奶受到不少人喜愛"
+      ],
+      "likes": 3218,
+      "comments": 28,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMUjOzYuf6Q/",
+          "post_type": "reel",
+          "likes": 3218,
+          "comments": 28
+        }
+      ]
+    },
+    {
+      "id": "r076",
+      "name": "金雞母 Jingimoo",
+      "address": "台北市大安區麗水街7巷11號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.03095,
+      "lng": 121.52929,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$280-300",
+      "ig_url": "https://www.instagram.com/reel/DMSz2Z4BwoS/",
+      "post_type": "reel",
+      "summary": "東門人氣刨冰店，芒果燒冰加藍莓醬與黃金桃層次豐富，抹茶燒冰則苦甜清爽。",
+      "top_reviews": [
+        "抹茶看起來十分濃郁",
+        "份量很大一碗"
+      ],
+      "likes": 3716,
+      "comments": 15,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMSz2Z4BwoS/",
+          "post_type": "reel",
+          "likes": 2129,
+          "comments": 13
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DJrX7RkBf3T/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 15
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DK1dl1QzZzi/",
+          "post_type": "reel",
+          "likes": 3716,
+          "comments": 61
+        }
+      ]
+    },
+    {
+      "id": "r077",
+      "name": "旁邊納涼 日式刨冰",
+      "address": "台北市大安區延吉街131巷1弄20號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.04322,
+      "lng": 121.55442,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DMKpQ6_BGgt/",
+      "post_type": "reel",
+      "summary": "延吉街日式刨冰店，芒果季限定品項夾芒果果肉，薰衣草口味顏值高又好拍。",
+      "top_reviews": [
+        "價格偏高，性價比低建議避開"
+      ],
+      "likes": 7033,
+      "comments": 49,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMKpQ6_BGgt/",
+          "post_type": "reel",
+          "likes": 7033,
+          "comments": 49
+        }
+      ]
+    },
+    {
+      "id": "r078",
+      "name": "金魚日本料理",
+      "address": "台北市大安區延吉街233巷18號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.03688,
+      "lng": 121.55641,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$520",
+      "ig_url": "https://www.instagram.com/reel/DMHyFalSixt/",
+      "post_type": "reel",
+      "summary": "日料店的散壽司定食份量驚人，魚塊厚實，吃到後段很有飽足感。",
+      "top_reviews": [
+        "餐點用到油魚，令人意外"
+      ],
+      "likes": 0,
+      "comments": 64,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DMHyFalSixt/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 64
+        }
+      ]
+    },
+    {
+      "id": "r079",
+      "name": "湮鯱",
+      "address": "台北市大安區市民大道三段302號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.04457,
+      "lng": 121.54313,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DL41oj2TPnj/",
+      "post_type": "reel",
+      "summary": "晚餐限定的濃郁蟹魂拉麵店，湯頭海味濃厚，沾麵吃法像在喝螃蟹粥。",
+      "top_reviews": [
+        "濃湯與沾麵表現出色"
+      ],
+      "likes": 6869,
+      "comments": 53,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DL41oj2TPnj/",
+          "post_type": "reel",
+          "likes": 6869,
+          "comments": 53
+        }
+      ]
+    },
+    {
+      "id": "r080",
+      "name": "白狐院華夫餅",
+      "address": "台北市信義區虎林街119之17號",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.04125,
+      "lng": 121.57689,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$105-385",
+      "ig_url": "https://www.instagram.com/reel/DLw7LNAT5CY/",
+      "post_type": "reel",
+      "summary": "永春站旁韓式爆餡鬆餅店，巨峰葡萄奶霜清爽天然，也有迷你版小鬆餅。",
+      "top_reviews": [
+        "好吃但價格偏高",
+        "布丁好吃，鬆餅偏硬冰淇淋偏膩"
+      ],
+      "likes": 3285,
+      "comments": 57,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DLw7LNAT5CY/",
+          "post_type": "reel",
+          "likes": 3285,
+          "comments": 57
+        }
+      ]
+    },
+    {
+      "id": "r081",
+      "name": "goba自然湉",
+      "address": "台北市中山區中山北路三段25之3號1樓",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.06506,
+      "lng": 121.52246,
+      "confidence": "high",
+      "types": [
+        "手搖飲/飲料"
+      ],
+      "price": "$40-108",
+      "ig_url": "https://www.instagram.com/reel/DLpA5boqCXR/",
+      "post_type": "reel",
+      "summary": "民權西路隱藏版飲料店，麝香葡萄粉粿與花生系列飲品最受好評。",
+      "top_reviews": [],
+      "likes": 27856,
+      "comments": 115,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DLpA5boqCXR/",
+          "post_type": "reel",
+          "likes": 27856,
+          "comments": 115
+        }
+      ]
+    },
+    {
+      "id": "r082",
+      "name": "暮雪手作雪花冰",
+      "address": "新北市鶯歌區鳳五路122號",
+      "district": "鶯歌區",
+      "city": "新北市",
+      "lat": 24.97312,
+      "lng": 121.33009,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$150-180",
+      "ig_url": "https://www.instagram.com/reel/DLo8H-jxtED/",
+      "post_type": "reel",
+      "summary": "鶯歌濃郁系雪花冰專賣店，愛文芒果與小山園抹茶口味用料實在、香氣濃。",
+      "top_reviews": [
+        "雪花冰口感很受喜愛"
+      ],
+      "likes": 1686,
+      "comments": 45,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DLo8H-jxtED/",
+          "post_type": "reel",
+          "likes": 1686,
+          "comments": 45
+        }
+      ]
+    },
+    {
+      "id": "r083",
+      "name": "東京巴黎甜點",
+      "address": "台北市中山區南京東路二段25號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.05226,
+      "lng": 121.52892,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DLZe00OzPPG/",
+      "post_type": "reel",
+      "summary": "不用排隊就能吃到的爆餡生甜甜圈，生布蕾口味滑順不膩最受推。",
+      "top_reviews": [
+        "生甜甜圈偏軟，熟的酥脆蓬鬆",
+        "甜甜圈會爆漿，頗受喜愛"
+      ],
+      "likes": 9761,
+      "comments": 58,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DLZe00OzPPG/",
+          "post_type": "reel",
+          "likes": 9761,
+          "comments": 58
+        }
+      ]
+    },
+    {
+      "id": "r084",
+      "name": "稍甜 Syrup Less",
+      "address": "台北市松山區敦化北路145巷5號1樓",
+      "district": "松山區",
+      "city": "台北市",
+      "lat": 25.05371,
+      "lng": 121.54957,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DLRX2l5BnpY/",
+      "post_type": "reel",
+      "summary": "小巨蛋附近被譽為台版Harbs的千層蛋糕店，夏日芒果千層與內用限定烤布蕾口味受推。",
+      "top_reviews": [
+        "低消為一杯飲品，蛋糕不計入"
+      ],
+      "likes": 2602,
+      "comments": 71,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DLRX2l5BnpY/",
+          "post_type": "reel",
+          "likes": 2602,
+          "comments": 71
+        }
+      ]
+    },
+    {
+      "id": "r085",
+      "name": "蘇阿姨比薩屋",
+      "address": "台北市大安區光復南路300號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.03902,
+      "lng": 121.55744,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DLKAdDrS-PB/",
+      "post_type": "reel",
+      "summary": "國父紀念館附近老牌披薩店，起司給得豪邁會牽絲，炸雞皮脆多汁也很受推。",
+      "top_reviews": [
+        "口味普通，價格偏貴",
+        "人潮眾多，常常大排長龍"
+      ],
+      "likes": 7266,
+      "comments": 50,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DLKAdDrS-PB/",
+          "post_type": "reel",
+          "likes": 7266,
+          "comments": 50
+        }
+      ]
+    },
+    {
+      "id": "r086",
+      "name": "Here 砥鎵 鍋物",
+      "address": "台北市大安區敦化南路一段187巷59號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.04263,
+      "lng": 121.55226,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DK9RrUrTmaz/",
+      "post_type": "reel",
+      "summary": "東區火鍋店，海鮮由店家代為處理，爆蛋紅蟳雜炊必吃，焦糖布丁等甜點水準也很高。",
+      "top_reviews": [],
+      "likes": 5669,
+      "comments": 64,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DK9RrUrTmaz/",
+          "post_type": "reel",
+          "likes": 5669,
+          "comments": 64
+        }
+      ]
+    },
+    {
+      "id": "r087",
+      "name": "OH都給 어떡해 韓式料理",
+      "address": "新北市三重區龍濱路188號",
+      "district": "三重區",
+      "city": "新北市",
+      "lat": 25.0731,
+      "lng": 121.50113,
+      "confidence": "high",
+      "types": [
+        "韓式"
+      ],
+      "price": "$60-180",
+      "ig_url": "https://www.instagram.com/reel/DK4d_OuyXMK/",
+      "post_type": "reel",
+      "summary": "三重高CP值韓料店，起司拉麵、起司蒸蛋與銅盤炒豬肉都大受好評。",
+      "top_reviews": [],
+      "likes": 27718,
+      "comments": 92,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DK4d_OuyXMK/",
+          "post_type": "reel",
+          "likes": 27718,
+          "comments": 60
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DC1W2_mT447/",
+          "post_type": "reel",
+          "likes": 10372,
+          "comments": 92
+        }
+      ]
+    },
+    {
+      "id": "r088",
+      "name": "老串角居酒屋（江子翠店）",
+      "address": "新北市板橋區文化路二段182巷7弄15號",
+      "district": "板橋區",
+      "city": "新北市",
+      "lat": 25.02774,
+      "lng": 121.4724,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DKvt-LAB2Eh/",
+      "post_type": "reel",
+      "summary": "江子翠站旁平價居酒屋，白醬海鮮烏龍麵、串燒與焗烤起司地瓜都無雷。",
+      "top_reviews": [
+        "整體評價不佳，不好吃",
+        "水連這道菜很好吃"
+      ],
+      "likes": 7589,
+      "comments": 130,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DKvt-LAB2Eh/",
+          "post_type": "reel",
+          "likes": 7589,
+          "comments": 130
+        }
+      ]
+    },
+    {
+      "id": "r089",
+      "name": "爆汁老上海生煎（中山總店）",
+      "address": "台北市中山區中山北路一段105巷4-9號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.05075,
+      "lng": 121.52299,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DKt3g1KyPEL/",
+      "post_type": "reel",
+      "summary": "中山爆汁生煎包店，皮薄湯多、底部焦脆，惡魔牛肉與松露口味最受推。",
+      "top_reviews": [
+        "好吃但價格小貴"
+      ],
+      "likes": 14665,
+      "comments": 41,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DKt3g1KyPEL/",
+          "post_type": "reel",
+          "likes": 14665,
+          "comments": 41
+        }
+      ]
+    },
+    {
+      "id": "r090",
+      "name": "東京巴黎甜點大安店",
+      "address": "台北市大安區復興南路二段212號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.02642,
+      "lng": 121.5432,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DKjZZjWT8wq/",
+      "post_type": "reel",
+      "summary": "生甜甜圈比日本名店更受推，巧克力、萊姆牛奶與芋泥牛奶口味各有特色，蛋糕與蛋黃酥也好吃。",
+      "top_reviews": [
+        "甜甜圈表現普通，評價不佳",
+        "放隔天會變硬，口感不佳"
+      ],
+      "likes": 23608,
+      "comments": 109,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DKjZZjWT8wq/",
+          "post_type": "reel",
+          "likes": 23608,
+          "comments": 109
+        }
+      ]
+    },
+    {
+      "id": "r091",
+      "name": "丸隆日本料理",
+      "address": "台北市大同區迪化街一段21號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05487,
+      "lng": 121.5104,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$120-320",
+      "ig_url": "https://www.instagram.com/reel/DJwlIrtBLNq/",
+      "post_type": "reel",
+      "summary": "迪化街超人氣排隊日料，低消280元可享味噌湯喝到飽，生魚片與握壽司新鮮。",
+      "top_reviews": [
+        "食材不新鮮，服務態度差"
+      ],
+      "likes": 70533,
+      "comments": 335,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DJwlIrtBLNq/",
+          "post_type": "reel",
+          "likes": 70533,
+          "comments": 335
+        }
+      ]
+    },
+    {
+      "id": "r092",
+      "name": "雪系町 生ドーナツ",
+      "address": "台北市中正區北平西路3號",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.04758,
+      "lng": 121.51565,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DJmTPhfzTpf/",
+      "post_type": "reel",
+      "summary": "北車一樓日本生甜甜圈專賣店，共12種甜鹹口味，優格芒果內餡真材實料。",
+      "top_reviews": [
+        "芒果口味很好吃"
+      ],
+      "likes": 0,
+      "comments": 1,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DJmTPhfzTpf/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "id": "r093",
+      "name": "SOLA 日式棉花糖",
+      "address": "台北市萬華區西寧南路36-45號",
+      "district": "萬華區",
+      "city": "台北市",
+      "lat": 25.04534,
+      "lng": 121.50644,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$180",
+      "ig_url": "https://www.instagram.com/reel/DGiWoZ8zx0n/",
+      "post_type": "reel",
+      "summary": "西門町隱藏版日式棉花糖冰淇淋，用日本白双糖現做，搭配莓果凍乾酸甜不膩。",
+      "top_reviews": [
+        "整體偏甜，適合喜歡甜食的人",
+        "有人覺得很甜、不好吃"
+      ],
+      "likes": 98898,
+      "comments": 298,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DGiWoZ8zx0n/",
+          "post_type": "reel",
+          "likes": 98898,
+          "comments": 298
+        }
+      ]
+    },
+    {
+      "id": "r094",
+      "name": "赤丸糰子",
+      "address": "台北市大同區赤峰街49巷2號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05569,
+      "lng": 121.51972,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DL7GMhyydiR/",
+      "post_type": "reel",
+      "summary": "赤峰街日系木質烤糰子小店，經典醬油與艾草紅豆糰子現烤軟Q，夏天配冰茶正好。",
+      "top_reviews": [
+        "自製成本很低，味道與店家相近"
+      ],
+      "likes": 26360,
+      "comments": 75,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DL7GMhyydiR/",
+          "post_type": "reel",
+          "likes": 26360,
+          "comments": 75
+        }
+      ]
+    },
+    {
+      "id": "r095",
+      "name": "温咖哩 Wen Curry",
+      "address": "台北市中正區濟南路二段3之8號",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.04156,
+      "lng": 121.52652,
+      "confidence": "high",
+      "types": [
+        "其他"
+      ],
+      "price": "$398-480",
+      "ig_url": "https://www.instagram.com/reel/DLhshKUSUCV/",
+      "post_type": "reel",
+      "summary": "善導寺附近咖哩店，起司瀑布咖哩配和牛漢堡排與巧巴達麵包，鴨胸咖哩也受推。",
+      "top_reviews": [],
+      "likes": 4117,
+      "comments": 20,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DLhshKUSUCV/",
+          "post_type": "reel",
+          "likes": 4117,
+          "comments": 20
+        }
+      ]
+    },
+    {
+      "id": "r096",
+      "name": "輕輕水豆花",
+      "address": "台中市南屯區黎明路二段301號",
+      "district": "南屯區",
+      "city": "台中市",
+      "lat": 24.14907,
+      "lng": 120.63544,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$25-120",
+      "ig_url": "https://www.instagram.com/reel/DLUrjSCBwFy/",
+      "post_type": "reel",
+      "summary": "台中水豆花店，青葡白玉水豆花酸甜清爽，楊枝甘露奶豆腐滑嫩，黃油年糕與爆餡泡芙現烤現做。",
+      "top_reviews": [
+        "豆花很受喜愛，還推出新口味"
+      ],
+      "likes": 1949,
+      "comments": 57,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DLUrjSCBwFy/",
+          "post_type": "reel",
+          "likes": 1949,
+          "comments": 57
+        }
+      ]
+    },
+    {
+      "id": "r097",
+      "name": "After Rain Coffee and Dessert",
+      "address": "台北市松山區民權東路三段160巷19弄16號",
+      "district": "松山區",
+      "city": "台北市",
+      "lat": 25.06002,
+      "lng": 121.54794,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$220",
+      "ig_url": "https://www.instagram.com/reel/DLFAiSBvbB5/",
+      "post_type": "reel",
+      "summary": "中山國中站附近抹茶甜點咖啡廳，每月抹茶日更換品項，布丁抹茶生乳酪濃郁不苦。",
+      "top_reviews": [],
+      "likes": 9546,
+      "comments": 20,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DLFAiSBvbB5/",
+          "post_type": "reel",
+          "likes": 9546,
+          "comments": 20
+        }
+      ]
+    },
+    {
+      "id": "r098",
+      "name": "忠青商行",
+      "address": "台北市中正區青島東路6-1號",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.04376,
+      "lng": 121.5219,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DGS4AvZTPaj/",
+      "post_type": "reel",
+      "summary": "善導寺附近排隊名店，主打蝦仁飯與眷村菜，蝦頭熬醬、炸排骨與雞白湯都受推。",
+      "top_reviews": [
+        "味道普通，不會想再訪",
+        "台南人吃了會生氣，口味受質疑"
+      ],
+      "likes": 14681,
+      "comments": 164,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DGS4AvZTPaj/",
+          "post_type": "reel",
+          "likes": 14681,
+          "comments": 164
+        }
+      ]
+    },
+    {
+      "id": "r099",
+      "name": "Toast Chat",
+      "address": "台北市大安區光復南路290巷58號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.03946,
+      "lng": 121.55553,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡",
+        "早午餐"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DFkFH7BTJjN/",
+      "post_type": "reel",
+      "summary": "不限時療癒貓咖，草莓法式吐司與芥末明太子鮮蝦燉飯好吃又好拍，貓咪親人。",
+      "top_reviews": [],
+      "likes": 44103,
+      "comments": 86,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DFkFH7BTJjN/",
+          "post_type": "reel",
+          "likes": 44103,
+          "comments": 86
+        }
+      ]
+    },
+    {
+      "id": "r100",
+      "name": "金丼賞（公益店）",
+      "address": "台中市南屯區公益路二段653號1樓",
+      "district": "南屯區",
+      "city": "台中市",
+      "lat": 24.150693,
+      "lng": 120.632654,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$150",
+      "ig_url": "https://www.instagram.com/reel/DcizhWXSp1v/",
+      "post_type": "reel",
+      "summary": "150元加購壽司炸物茶碗蒸吃到飽",
+      "top_reviews": [
+        "也太划算了",
+        "品項好多樣",
+        "壽司炸物甜點無限續"
+      ],
+      "likes": 5083,
+      "comments": 68,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DcizhWXSp1v/",
+          "post_type": "reel",
+          "likes": 5083,
+          "comments": 68
+        }
+      ]
+    },
+    {
+      "id": "r101",
+      "name": "菜園炸蚵嗲",
+      "address": "台中市神岡區三社路241巷33號",
+      "district": "神岡區",
+      "city": "台中市",
+      "lat": 24.239348,
+      "lng": 120.68737,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$10",
+      "ig_url": "https://www.instagram.com/reel/DgZS22uBZyP/",
+      "post_type": "reel",
+      "summary": "炸蚵嗲配一片10元厚切綜合生魚片",
+      "top_reviews": [
+        "便宜又大份",
+        "生魚片好吃但熱炒普通",
+        "假日去沒什麼人，只剩生魚片好吃"
+      ],
+      "likes": 14807,
+      "comments": 95,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgZS22uBZyP/",
+          "post_type": "reel",
+          "likes": 14807,
+          "comments": 95
+        }
+      ]
+    },
+    {
+      "id": "r102",
+      "name": "鍋好日",
+      "address": "台中市東區復興路四段186號11樓",
+      "district": "東區",
+      "city": "台中市",
+      "lat": 24.135473,
+      "lng": 120.687674,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$698+10%",
+      "ig_url": "https://www.instagram.com/reel/DghSni-Slst/",
+      "post_type": "reel",
+      "summary": "澳洲和牛海陸吃到飽，整桌完食打9折",
+      "top_reviews": [
+        "這個價格在台中真的很划算",
+        "澳洲和牛698太犯規了",
+        "有人抱怨坐半小時肉都沒來"
+      ],
+      "likes": 3024,
+      "comments": 32,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DghSni-Slst/",
+          "post_type": "reel",
+          "likes": 3024,
+          "comments": 32
+        }
+      ]
+    },
+    {
+      "id": "r103",
+      "name": "墨妃家京品燒肉",
+      "address": "台中市南屯區黎明路二段212號",
+      "district": "南屯區",
+      "city": "台中市",
+      "lat": 24.147002,
+      "lng": 120.636285,
+      "confidence": "high",
+      "types": [
+        "燒肉/牛排"
+      ],
+      "price": "$296",
+      "ig_url": "https://www.threads.com/@mei613mei/post/DgaskzjgMec",
+      "post_type": "post",
+      "summary": "平日午296晚359燒肉吃到飽",
+      "top_reviews": [
+        "好便宜",
+        "要記得先訂位喔",
+        "蒜片配烤肉味道一絕"
+      ],
+      "likes": 219,
+      "comments": null,
+      "sources": [
+        {
+          "ig_url": "https://www.threads.com/@mei613mei/post/DgaskzjgMec",
+          "post_type": "post",
+          "likes": 219,
+          "comments": null
+        }
+      ]
+    },
+    {
+      "id": "r104",
+      "name": "伙夫炸雞-霧峰店",
+      "address": "台中市霧峰區樹仁路2號",
+      "district": "霧峰區",
+      "city": "台中市",
+      "lat": 24.06472,
+      "lng": 120.697095,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$65",
+      "ig_url": "https://www.instagram.com/reel/DfTkWq8Bk_F/",
+      "post_type": "reel",
+      "summary": "手臂雞排65元，皮脆爆汁炸雞",
+      "top_reviews": [
+        "雞排超大塊",
+        "看起來超過癮",
+        "好猛"
+      ],
+      "likes": 5830,
+      "comments": 24,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfTkWq8Bk_F/",
+          "post_type": "reel",
+          "likes": 5830,
+          "comments": 24
+        }
+      ]
+    },
+    {
+      "id": "r105",
+      "name": "覓·鍋物",
+      "address": "台中市沙鹿區東安街7號",
+      "district": "沙鹿區",
+      "city": "台中市",
+      "lat": 24.224539,
+      "lng": 120.57592,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Df66AIwoOPk/",
+      "post_type": "reel",
+      "summary": "自助吧熟食炸物甜點的火鍋吃到飽",
+      "top_reviews": [
+        "竟然有雞排",
+        "麻油鍋湯底薑香麻油香超濃",
+        "自助吧熟食甜點豐富"
+      ],
+      "likes": 7349,
+      "comments": 42,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Df66AIwoOPk/",
+          "post_type": "reel",
+          "likes": 7349,
+          "comments": 42
+        }
+      ]
+    },
+    {
+      "id": "r106",
+      "name": "Chili's Grill & Bar",
+      "address": "台中市西屯區河南路三段120號2樓",
+      "district": "西屯區",
+      "city": "台中市",
+      "lat": 24.164352,
+      "lng": 120.638443,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Ddip_NZSzZ8/",
+      "post_type": "reel",
+      "summary": "脆上超夯的辣蜂蜜炸起司",
+      "top_reviews": [
+        "有人覺得不好吃大落空",
+        "覺得蠻好吃，薯條跟牛排不錯",
+        "好想吃吃看"
+      ],
+      "likes": 13397,
+      "comments": 34,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Ddip_NZSzZ8/",
+          "post_type": "reel",
+          "likes": 13397,
+          "comments": 34
+        }
+      ]
+    },
+    {
+      "id": "r107",
+      "name": "圓豐羊肉爐吃到飽（大里店）",
+      "address": "台中市大里區文心南路1345號",
+      "district": "大里區",
+      "city": "台中市",
+      "lat": 24.102199,
+      "lng": 120.670972,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$590",
+      "ig_url": "https://www.instagram.com/reel/De9Q0lWNecU/",
+      "post_type": "reel",
+      "summary": "一人590羊肉爐吃到飽免服務費",
+      "top_reviews": [
+        "超佛",
+        "居然有雞佛好狂",
+        "甜點也很用心"
+      ],
+      "likes": 1295,
+      "comments": 26,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/De9Q0lWNecU/",
+          "post_type": "reel",
+          "likes": 1295,
+          "comments": 26
+        }
+      ]
+    },
+    {
+      "id": "r108",
+      "name": "七里香甕仔雞-台中崇德洲際店",
+      "address": "台中市北屯區崇德十七路17號",
+      "district": "北屯區",
+      "city": "台中市",
+      "lat": 24.195651,
+      "lng": 120.687271,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$10",
+      "ig_url": "https://www.instagram.com/reel/De6VhCeujrD/",
+      "post_type": "reel",
+      "summary": "新開幕甕仔雞一隻只要10元（開幕限時優惠）",
+      "top_reviews": [
+        "真的10元嗎",
+        "超扯太便宜了",
+        "真的假的啦"
+      ],
+      "likes": 9734,
+      "comments": 119,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/De6VhCeujrD/",
+          "post_type": "reel",
+          "likes": 9734,
+          "comments": 119
+        }
+      ]
+    },
+    {
+      "id": "r109",
+      "name": "榮之饌 DIY 海鮮丼飯",
+      "address": "台中市北區榮華街143號",
+      "district": "北區",
+      "city": "台中市",
+      "lat": 24.163986,
+      "lng": 120.686585,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Det7sHpygpi/",
+      "post_type": "reel",
+      "summary": "可DIY自選配料的海鮮丼飯",
+      "top_reviews": [
+        "完全實現海鮮自由",
+        "自己配全部都來一種",
+        "看起來很好吃"
+      ],
+      "likes": 31812,
+      "comments": 67,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Det7sHpygpi/",
+          "post_type": "reel",
+          "likes": 31812,
+          "comments": 67
+        }
+      ]
+    },
+    {
+      "id": "r110",
+      "name": "沼澤咖喱",
+      "address": "台中市南區瑞豐街19巷4弄7號",
+      "district": "南區",
+      "city": "台中市",
+      "lat": 24.12754,
+      "lng": 120.683501,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DcyO9LsyfmS/",
+      "post_type": "reel",
+      "summary": "老闆請客式咖喱，份量多到吃不完",
+      "top_reviews": [
+        "炸雞塊很好吃很酥脆",
+        "吃完老闆請的，主食吃不下",
+        "內用還便宜20塊"
+      ],
+      "likes": 89065,
+      "comments": 135,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DcyO9LsyfmS/",
+          "post_type": "reel",
+          "likes": 89065,
+          "comments": 135
+        }
+      ]
+    },
+    {
+      "id": "r111",
+      "name": "享吟玖",
+      "address": "台中市沙鹿區光華路279-9號",
+      "district": "沙鹿區",
+      "city": "台中市",
+      "lat": 24.240598,
+      "lng": 120.564615,
+      "confidence": "high",
+      "types": [
+        "其他"
+      ],
+      "price": "$668起",
+      "ig_url": "https://www.instagram.com/reel/DerOGJphcyx/",
+      "post_type": "reel",
+      "summary": "台中海線吃到飽668起，生魚片豐富",
+      "top_reviews": [
+        "大推去過很多次了",
+        "生魚片不錯，熱炒炸物普通",
+        "小美冰淇淋狂拿"
+      ],
+      "likes": 5942,
+      "comments": 66,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DerOGJphcyx/",
+          "post_type": "reel",
+          "likes": 5942,
+          "comments": 66
+        }
+      ]
+    },
+    {
+      "id": "r112",
+      "name": "iscam手工冰淇淋",
+      "address": "台中市北屯區崇德五路46號",
+      "district": "北屯區",
+      "city": "台中市",
+      "lat": 24.178941,
+      "lng": 120.689842,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DdgMXCNSChV/",
+      "post_type": "reel",
+      "summary": "手工冰淇淋，巧克力跟香菜口味受推",
+      "top_reviews": [
+        "那間冰店好多人推",
+        "收藏起來去朝聖",
+        "別爆了座位已經夠少了"
+      ],
+      "likes": 13441,
+      "comments": 30,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DdgMXCNSChV/",
+          "post_type": "reel",
+          "likes": 13441,
+          "comments": 30
+        }
+      ]
+    },
+    {
+      "id": "r113",
+      "name": "潤餅王",
+      "address": "台中市西區精誠路43-3號",
+      "district": "西區",
+      "city": "台中市",
+      "lat": 24.153037,
+      "lng": 120.655267,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DdgMXCNSChV/",
+      "post_type": "reel",
+      "summary": "阿姨怕你吃不飽，春捲餡料給超多",
+      "top_reviews": [
+        "收藏起來去朝聖",
+        "都超讚的啦",
+        "懶人包一次收藏5間"
+      ],
+      "likes": 13441,
+      "comments": 30,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DdgMXCNSChV/",
+          "post_type": "reel",
+          "likes": 13441,
+          "comments": 30
+        }
+      ]
+    },
+    {
+      "id": "r114",
+      "name": "森鄰鍋物",
+      "address": "台中市北區中清路一段238號",
+      "district": "北區",
+      "city": "台中市",
+      "lat": 24.157079,
+      "lng": 120.676739,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DdgMXCNSChV/",
+      "post_type": "reel",
+      "summary": "想吃溫體牛不用跑台南，脆牛胸口撈",
+      "top_reviews": [
+        "收藏起來去朝聖",
+        "都超讚的啦",
+        "看了好想去"
+      ],
+      "likes": 13441,
+      "comments": 30,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DdgMXCNSChV/",
+          "post_type": "reel",
+          "likes": 13441,
+          "comments": 30
+        }
+      ]
+    },
+    {
+      "id": "r115",
+      "name": "C'est Bon 十分樂載",
+      "address": "台中市北區育強街119號",
+      "district": "北區",
+      "city": "台中市",
+      "lat": 24.160655,
+      "lng": 120.693082,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DdgMXCNSChV/",
+      "post_type": "reel",
+      "summary": "泰奶豆花配鮮奶麻糬，料都是最愛",
+      "top_reviews": [
+        "收藏起來去朝聖",
+        "都超讚的啦",
+        "看了好想去"
+      ],
+      "likes": 13441,
+      "comments": 30,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DdgMXCNSChV/",
+          "post_type": "reel",
+          "likes": 13441,
+          "comments": 30
+        }
+      ]
+    },
+    {
+      "id": "r116",
+      "name": "蠻秋咖啡",
+      "address": "台中市西區精誠十五街8號",
+      "district": "西區",
+      "city": "台中市",
+      "lat": 24.151198,
+      "lng": 120.655549,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DdgMXCNSChV/",
+      "post_type": "reel",
+      "summary": "五間懶人包之一的咖啡店",
+      "top_reviews": [
+        "收藏起來去朝聖",
+        "都超讚的啦",
+        "看了好想去"
+      ],
+      "likes": 13441,
+      "comments": 30,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DdgMXCNSChV/",
+          "post_type": "reel",
+          "likes": 13441,
+          "comments": 30
+        }
+      ]
+    },
+    {
+      "id": "r117",
+      "name": "鐵將創意鐵板料理",
+      "address": "台中市梧棲區文化路二段63號",
+      "district": "梧棲區",
+      "city": "台中市",
+      "lat": 24.253516,
+      "lng": 120.529703,
+      "confidence": "high",
+      "types": [
+        "燒肉/牛排"
+      ],
+      "price": "$300+",
+      "ig_url": "https://www.instagram.com/reel/DedPik5piB7/",
+      "post_type": "reel",
+      "summary": "牛排吃到飽，300多元起自助吧豐富",
+      "top_reviews": [
+        "太佛心了吧",
+        "有人去了很失望",
+        "鐵板炒飯配牛排"
+      ],
+      "likes": 3949,
+      "comments": 15,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DedPik5piB7/",
+          "post_type": "reel",
+          "likes": 3949,
+          "comments": 15
+        }
+      ]
+    },
+    {
+      "id": "r118",
+      "name": "江家餛飩",
+      "address": "台中市西區華美街204號",
+      "district": "西區",
+      "city": "台中市",
+      "lat": 24.147058,
+      "lng": 120.658955,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$110",
+      "ig_url": "https://www.instagram.com/reel/DecFNeKS8Ky/",
+      "post_type": "reel",
+      "summary": "在地近30年，整隻鮮蝦紅油炒手麵",
+      "top_reviews": [
+        "這間好吃到炸",
+        "蝦子有夠大隻",
+        "真的很夯可是要等很久"
+      ],
+      "likes": 29689,
+      "comments": 120,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DecFNeKS8Ky/",
+          "post_type": "reel",
+          "likes": 29689,
+          "comments": 120
+        }
+      ]
+    },
+    {
+      "id": "r119",
+      "name": "激旨燒鳥",
+      "address": "台中市西屯區文華150巷18號",
+      "district": "西屯區",
+      "city": "台中市",
+      "lat": 24.181445,
+      "lng": 120.639884,
+      "confidence": "medium",
+      "types": [
+        "夜市/街邊"
+      ],
+      "price": "$99",
+      "ig_url": "https://www.instagram.com/reel/DddOxbHTGdw/",
+      "post_type": "reel",
+      "summary": "巨無霸炸物桶99元，逢甲限時優惠（會員價）",
+      "top_reviews": [
+        "會員價99非會員199",
+        "其實199這樣子也超級多",
+        "是一盒99嗎"
+      ],
+      "likes": 24777,
+      "comments": 121,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DddOxbHTGdw/",
+          "post_type": "reel",
+          "likes": 24777,
+          "comments": 121
+        }
+      ]
+    },
+    {
+      "id": "r120",
+      "name": "肉搏站-北屯門市",
+      "address": "台中市北屯區敦化路一段187號",
+      "district": "北屯區",
+      "city": "台中市",
+      "lat": 24.190531,
+      "lng": 120.674017,
+      "confidence": "high",
+      "types": [
+        "其他"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Db7Qyp3ys1J/",
+      "post_type": "reel",
+      "summary": "肉商直營，牛肉豬肉羊肉平價又新鮮",
+      "top_reviews": [
+        "比好市多便宜",
+        "在我家旁邊常來補貨",
+        "有人說品質不是很好"
+      ],
+      "likes": 25184,
+      "comments": 117,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Db7Qyp3ys1J/",
+          "post_type": "reel",
+          "likes": 25184,
+          "comments": 117
+        }
+      ]
+    },
+    {
+      "id": "r121",
+      "name": "肉搏站-南屯一站",
+      "address": "台中市南屯區工業十八路24號",
+      "district": "南屯區",
+      "city": "台中市",
+      "lat": 24.15714,
+      "lng": 120.609442,
+      "confidence": "high",
+      "types": [
+        "其他"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Db7Qyp3ys1J/",
+      "post_type": "reel",
+      "summary": "肉商直營，露營買肉好去處",
+      "top_reviews": [
+        "露營去這邊買肉",
+        "價格太香了",
+        "已購好幾次"
+      ],
+      "likes": 25184,
+      "comments": 117,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Db7Qyp3ys1J/",
+          "post_type": "reel",
+          "likes": 25184,
+          "comments": 117
+        }
+      ]
+    },
+    {
+      "id": "r122",
+      "name": "先吃肉-Meat First 漢堡 一中店",
+      "address": "台中市北區一中街112號2樓",
+      "district": "北區",
+      "city": "台中市",
+      "lat": 24.152723,
+      "lng": 120.686565,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": "$228",
+      "ig_url": "https://www.instagram.com/reel/DRjfyj5kvyn/",
+      "post_type": "reel",
+      "summary": "薯條飲料吃到飽的鐵板起司漢堡",
+      "top_reviews": [
+        "那個起司太誘人",
+        "看起來超讚",
+        "好想吃"
+      ],
+      "likes": 5453,
+      "comments": 71,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DRjfyj5kvyn/",
+          "post_type": "reel",
+          "likes": 5453,
+          "comments": 71
+        }
+      ]
+    },
+    {
+      "id": "r123",
+      "name": "丸南生魚片（河南店）零售部",
+      "address": "台中市西屯區河南路二段443-1號",
+      "district": "西屯區",
+      "city": "台中市",
+      "lat": 24.170046,
+      "lng": 120.643248,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$10",
+      "ig_url": "https://www.instagram.com/reel/DeRJX8DThlH/",
+      "post_type": "reel",
+      "summary": "深夜23-05一片10元生魚片",
+      "top_reviews": [
+        "太便宜了吧",
+        "凌晨吃這個也太酷",
+        "鮭魚真的受不了"
+      ],
+      "likes": 3899,
+      "comments": 25,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DeRJX8DThlH/",
+          "post_type": "reel",
+          "likes": 3899,
+          "comments": 25
+        }
+      ]
+    },
+    {
+      "id": "r124",
+      "name": "京厚+",
+      "address": "台中市西屯區西屯路三段149-1號",
+      "district": "西屯區",
+      "city": "台中市",
+      "lat": 24.185882,
+      "lng": 120.622621,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": "$258",
+      "ig_url": "https://www.instagram.com/reel/DeMb0_hBNqL/",
+      "post_type": "reel",
+      "summary": "258起吃到飽，手工披薩炸豬排唐揚雞",
+      "top_reviews": [
+        "這價格好扯",
+        "可以自己燙青菜",
+        "那個起司"
+      ],
+      "likes": 6171,
+      "comments": 31,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DeMb0_hBNqL/",
+          "post_type": "reel",
+          "likes": 6171,
+          "comments": 31
+        }
+      ]
+    },
+    {
+      "id": "r125",
+      "name": "嘉新麵包-沙鹿店",
+      "address": "台中市沙鹿區中山路497號",
+      "district": "沙鹿區",
+      "city": "台中市",
+      "lat": 24.247547,
+      "lng": 120.563142,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Dd3uFL4pv-8/",
+      "post_type": "reel",
+      "summary": "被麵包耽誤的炸雞，雞腿必點爆汁",
+      "top_reviews": [
+        "真的是炸雞必買",
+        "超多汁",
+        "有夠多汁"
+      ],
+      "likes": 3621,
+      "comments": 13,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dd3uFL4pv-8/",
+          "post_type": "reel",
+          "likes": 3621,
+          "comments": 13
+        }
+      ]
+    },
+    {
+      "id": "r126",
+      "name": "水赤床韓式烤肉餐廳",
+      "address": "台中市北屯區崇德十路一段300號",
+      "district": "北屯區",
+      "city": "台中市",
+      "lat": 24.188495,
+      "lng": 120.690112,
+      "confidence": "high",
+      "types": [
+        "韓式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DJ8VQQ8AqHy/",
+      "post_type": "reel",
+      "summary": "韓式烤肉，火燒起司牛排骨視覺饗宴",
+      "top_reviews": [
+        "看起來太好吃了"
+      ],
+      "likes": 35857,
+      "comments": 6,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DJ8VQQ8AqHy/",
+          "post_type": "reel",
+          "likes": 35857,
+          "comments": 6
+        }
+      ]
+    },
+    {
+      "id": "r127",
+      "name": "喬 e 歐爸爸手工披薩吃到飽",
+      "address": "台中市東區復興路四段186號10樓",
+      "district": "東區",
+      "city": "台中市",
+      "lat": 24.135473,
+      "lng": 120.687674,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": "$400+",
+      "ig_url": "https://www.instagram.com/reel/Ddn6VyUNWft/",
+      "post_type": "reel",
+      "summary": "披薩炸雞吃到飽，四百多元二三十種口味",
+      "top_reviews": [
+        "太划算了吧",
+        "等很久一次只能拿一塊",
+        "炸雞幾乎都不來"
+      ],
+      "likes": 29338,
+      "comments": 152,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Ddn6VyUNWft/",
+          "post_type": "reel",
+          "likes": 29338,
+          "comments": 152
+        }
+      ]
+    },
+    {
+      "id": "r128",
+      "name": "牛範生台式蒜香牛排",
+      "address": "台中市大里區國光路二段218號",
+      "district": "大里區",
+      "city": "台中市",
+      "lat": 24.105219,
+      "lng": 120.681284,
+      "confidence": "high",
+      "types": [
+        "燒肉/牛排"
+      ],
+      "price": "$190",
+      "ig_url": "https://www.instagram.com/reel/DeDyobwRAqt/",
+      "post_type": "reel",
+      "summary": "最低190自助吧吃到飽，蒜香牛排",
+      "top_reviews": [
+        "便宜又好吃",
+        "今天就衝了",
+        "酥皮濃湯也是無限吃嗎"
+      ],
+      "likes": 6951,
+      "comments": 77,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DeDyobwRAqt/",
+          "post_type": "reel",
+          "likes": 6951,
+          "comments": 77
+        }
+      ]
+    },
+    {
+      "id": "r129",
+      "name": "羽葉麻辣火鍋-台中都會館",
+      "address": "台中市南屯區文心路一段29號",
+      "district": "南屯區",
+      "city": "台中市",
+      "lat": 24.138919,
+      "lng": 120.646336,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$599",
+      "ig_url": "https://www.instagram.com/reel/DXykJtgvPrn/",
+      "post_type": "reel",
+      "summary": "火鍋吃到飽，平日599假日689哈根達斯",
+      "top_reviews": [
+        "好豐富",
+        "晚上熟食幾乎都冷的",
+        "竟然是杯裝的哈根達斯"
+      ],
+      "likes": 15818,
+      "comments": 82,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DXykJtgvPrn/",
+          "post_type": "reel",
+          "likes": 15818,
+          "comments": 82
+        }
+      ]
+    },
+    {
+      "id": "r130",
+      "name": "築塔 STUDIO",
+      "address": "新竹市東區南大路377號",
+      "district": "東區",
+      "city": "新竹市",
+      "lat": 24.796773998438,
+      "lng": 120.968515025903,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Dgrkd7hsO_2/",
+      "post_type": "reel",
+      "summary": "草莓塔需預訂；金萱草莓塔茶味濃、草莓爆量，另有抹茶草莓乳酪、草莓肉鬆與提拉米蘇塔。",
+      "top_reviews": [
+        "金萱草莓塔與抹茶草莓乳酪難選，茶香配草莓酸甜",
+        "多人問怎麼訂購、台北有無外送",
+        "草莓量多到吃到懷疑人生"
+      ],
+      "likes": 3334,
+      "comments": 21,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dgrkd7hsO_2/",
+          "post_type": "reel",
+          "likes": 3334,
+          "comments": 21
+        }
+      ]
+    },
+    {
+      "id": "r131",
+      "name": "Bagel&Bagels 貝與果",
+      "address": "新竹市東區中央路229號（Big City遠東巨城購物中心4F美食街）",
+      "district": "東區",
+      "city": "新竹市",
+      "lat": 24.809383985032,
+      "lng": 120.975508969731,
+      "confidence": "medium",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DgtgpBthUX7/",
+      "post_type": "reel",
+      "summary": "巨城4F快閃至2027/1/3；貝果偏柔韌不硬，蒜香厚奶酪、韭菜洋蔥乳酪、柚香檸檬必買，買七送一。",
+      "top_reviews": [
+        "蒜香厚奶酪好吃到發瘋",
+        "還沒出停車場就在車上嗑掉四顆",
+        "這間超好吃"
+      ],
+      "likes": 6492,
+      "comments": 31,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgtgpBthUX7/",
+          "post_type": "reel",
+          "likes": 6492,
+          "comments": 31
+        }
+      ]
+    },
+    {
+      "id": "r132",
+      "name": "沐楀",
+      "address": "台中市西區五權一街64號",
+      "district": "西區",
+      "city": "台中市",
+      "lat": 24.139375590784,
+      "lng": 120.663335714798,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$100",
+      "ig_url": "https://www.instagram.com/reel/DgpRNDATpbI/",
+      "post_type": "reel",
+      "summary": "全台唯一的抹茶巴斯克聖誕樹$100，原味巴斯克被濃濃抹茶乳霜環繞，搭草莓雪人，茶香濃、甜度剛好。",
+      "top_reviews": [
+        "造型可愛",
+        "抹茶乳霜一圈圈擠得很整齊"
+      ],
+      "likes": 6972,
+      "comments": 9,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgpRNDATpbI/",
+          "post_type": "reel",
+          "likes": 6972,
+          "comments": 9
+        }
+      ]
+    },
+    {
+      "id": "r133",
+      "name": "山豬蛋餅",
+      "address": "台北市中山區農安街2巷20之31號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.064584563982,
+      "lng": 121.523056794667,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$180-300",
+      "ig_url": "https://www.instagram.com/reel/Dgm1nRthmHp/",
+      "post_type": "reel",
+      "summary": "台北超巨大的脆皮蛋餅，招牌辣椒很辣；留言提及蛋餅價格落在180、200、250、300元。",
+      "top_reviews": [
+        "超大份，自己都吃不完",
+        "招牌辣椒很辣，別輕易嘗試",
+        "真的很巨大"
+      ],
+      "likes": 18997,
+      "comments": 95,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dgm1nRthmHp/",
+          "post_type": "reel",
+          "likes": 18997,
+          "comments": 95
+        }
+      ]
+    },
+    {
+      "id": "r134",
+      "name": "OHiN",
+      "address": "台北市中山區南京西路12號B2（新光三越台北南西店一館）",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.052361516428,
+      "lng": 121.521365644762,
+      "confidence": "medium",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DgmadN2qGsO/",
+      "post_type": "reel",
+      "summary": "新光南西一館B2快閃12/1–1/3；杜拜提拉米蘇、開心果生乳酪濃郁，草莓季焦糖乳酪敲敲杯，百香果達克瓦茲清爽不甜膩。",
+      "top_reviews": [
+        "開心果生乳酪很濃郁",
+        "百香果達克瓦茲是第一名",
+        "杜拜提拉米蘇很想吃"
+      ],
+      "likes": 3048,
+      "comments": 14,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgmadN2qGsO/",
+          "post_type": "reel",
+          "likes": 3048,
+          "comments": 14
+        }
+      ]
+    },
+    {
+      "id": "r135",
+      "name": "Mr.z 烘焙小棧",
+      "address": "台南市中西區尊王路60號",
+      "district": "中西區",
+      "city": "台南市",
+      "lat": 22.991628010288,
+      "lng": 120.196477035152,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$33",
+      "ig_url": "https://www.instagram.com/reel/DghcaaJS6Pt/",
+      "post_type": "reel",
+      "summary": "冬季限定草莓蛋塔均一價$33，每天當天現烤，初鹿鮮奶製作不加水，另有超酥脆珍珠蛋塔。",
+      "top_reviews": [
+        "草莓蛋塔太讚、好吃",
+        "草莓蛋塔看起來太邪惡，冬天就是要吃這個",
+        "蛋塔好吃"
+      ],
+      "likes": 5005,
+      "comments": 66,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DghcaaJS6Pt/",
+          "post_type": "reel",
+          "likes": 5005,
+          "comments": 66
+        }
+      ]
+    },
+    {
+      "id": "r136",
+      "name": "周家豆漿",
+      "address": "台北市中山區錦州街123號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.060463852743,
+      "lng": 121.528855562922,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DgkGmeJyZII/",
+      "post_type": "reel",
+      "summary": "在地超過20年的排隊宵夜，被豆漿店耽誤的蛋塔店；蛋塔、蛋餅受推，鄰近捷運中山國小站、行天宮站。",
+      "top_reviews": [
+        "蛋塔真的好給力",
+        "這家真的爆好吃",
+        "蛋餅也很好吃"
+      ],
+      "likes": 1931,
+      "comments": 21,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgkGmeJyZII/",
+          "post_type": "reel",
+          "likes": 1931,
+          "comments": 21
+        }
+      ]
+    },
+    {
+      "id": "r137",
+      "name": "Hana Hachi 花と八",
+      "address": "新竹市東區中央路229號（Big City遠東巨城購物中心7F）",
+      "district": "東區",
+      "city": "新竹市",
+      "lat": 24.809383985032,
+      "lng": 120.975508969731,
+      "confidence": "medium",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DgUZ6UTMoys/",
+      "post_type": "reel",
+      "summary": "巨城7F快閃11/30–12/15；焦糖生乳酪濃郁綿密，草莓生乳酪酸甜，杜拜甘那許巧克力濃、開心果酥皮絲脆口。",
+      "top_reviews": [
+        "杜拜甘那許好好吃",
+        "焦糖生乳酪超濃郁綿密",
+        "包裝很美，像日本買的"
+      ],
+      "likes": 541,
+      "comments": 8,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgUZ6UTMoys/",
+          "post_type": "reel",
+          "likes": 541,
+          "comments": 8
+        }
+      ]
+    },
+    {
+      "id": "r138",
+      "name": "任風咖哩",
+      "address": "新北市板橋區文聖街16號",
+      "district": "板橋區",
+      "city": "新北市",
+      "lat": 25.032039980885,
+      "lng": 121.475610025914,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$160起",
+      "ig_url": "https://www.instagram.com/reel/DaK9DlFJiQf/",
+      "post_type": "reel",
+      "summary": "咖哩飯$160起免費續飯續醬，附茶凍與柳橙；轟炸雞腿咖哩$240、豬肋排咖哩$260，店內也賣板橋布丁仙人布丁$80。",
+      "top_reviews": [
+        "160元就能免費續飯續醬，根本月底救星",
+        "這間好吃",
+        "鐵觀音布丁好像不錯"
+      ],
+      "likes": 18231,
+      "comments": 63,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DaK9DlFJiQf/",
+          "post_type": "reel",
+          "likes": 18231,
+          "comments": 63
+        }
+      ]
+    },
+    {
+      "id": "r139",
+      "name": "厚野雞排 桃園民生店",
+      "address": "桃園市桃園區民生路228號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 24.994723915586,
+      "lng": 121.312957686052,
+      "confidence": "high",
+      "types": [
+        "台式/小吃",
+        "手搖飲/飲料"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DgH63mozSbB/",
+      "post_type": "reel",
+      "summary": "超厚又多汁的脆皮雞排，加梅粉鹹甜好吃；甜不辣、雞翅、杏鮑菇也受推，是手搖複合店。",
+      "top_reviews": [
+        "雞排真的超厚又嫩",
+        "這家真的好吃，常買",
+        "加梅粉鹹鹹甜甜超好吃"
+      ],
+      "likes": 19341,
+      "comments": 137,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgH63mozSbB/",
+          "post_type": "reel",
+          "likes": 19341,
+          "comments": 137
+        }
+      ]
+    },
+    {
+      "id": "r140",
+      "name": "同心緣豆花",
+      "address": "桃園市八德區信義街21號",
+      "district": "八德區",
+      "city": "桃園市",
+      "lat": 24.959465984702,
+      "lng": 121.29716701866,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$25",
+      "ig_url": "https://www.instagram.com/reel/DgB7bBjB7SB/",
+      "post_type": "reel",
+      "summary": "大杯豆花$25、小杯$20，可選三種配料、可加薑汁；位於大湳市場，生意很好、常要排隊。",
+      "top_reviews": [
+        "CP值很高、好吃又便宜",
+        "生意超好，每次買都要排隊",
+        "這個性價比真的高"
+      ],
+      "likes": 2260,
+      "comments": 27,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgB7bBjB7SB/",
+          "post_type": "reel",
+          "likes": 2260,
+          "comments": 27
+        }
+      ]
+    },
+    {
+      "id": "r141",
+      "name": "糖印麵包",
+      "address": "台中市西區向上南路一段162-10號",
+      "district": "西區",
+      "city": "台中市",
+      "lat": 24.145076793686,
+      "lng": 120.65405460105,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$85",
+      "ig_url": "https://www.instagram.com/reel/Df8woSVRpuB/",
+      "post_type": "reel",
+      "summary": "韓國爆紅的爆漿巧克力麵包，72%流心巧克力加巧克力卡士達、海鹽點綴；法式海鹽生巧克力$85，出爐就秒殺。",
+      "top_reviews": [
+        "糖印超讚、很好吃",
+        "被燒到",
+        "法式海鹽生巧克力苦甜濃郁不膩口"
+      ],
+      "likes": 3662,
+      "comments": 16,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Df8woSVRpuB/",
+          "post_type": "reel",
+          "likes": 3662,
+          "comments": 16
+        }
+      ]
+    },
+    {
+      "id": "r142",
+      "name": "薇庭烘焙",
+      "address": "高雄市鳳山區文龍東路603號",
+      "district": "鳳山區",
+      "city": "高雄市",
+      "lat": 22.641529996247,
+      "lng": 120.35708502883,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Df8qJD0Mbxe/",
+      "post_type": "reel",
+      "summary": "鳳山人氣甜點店，草莓季草莓九宮格一盒吃到九種口味，另有草莓提拉派對、草莓聖誕樹與海洋幻境蛋糕。",
+      "top_reviews": [
+        "草莓九宮格一盒九種搭配",
+        "媽媽生日蛋糕佈滿草莓，超好吃",
+        "草莓季最期待"
+      ],
+      "likes": 10064,
+      "comments": 29,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Df8qJD0Mbxe/",
+          "post_type": "reel",
+          "likes": 10064,
+          "comments": 29
+        }
+      ]
+    },
+    {
+      "id": "r143",
+      "name": "LADY KELLY 桃園環球A8店",
+      "address": "桃園市龜山區復興一路8號2F（Global Mall環球桃園A8）",
+      "district": "龜山區",
+      "city": "桃園市",
+      "lat": 25.059565019356,
+      "lng": 121.368459966671,
+      "confidence": "medium",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Deg_dstzkss/",
+      "post_type": "reel",
+      "summary": "主打4吋小蛋糕與塔類（1-2人份），可免費試吃；綜合水果蛋糕、檸檬雪霜乳酪受推，甜點有減糖、鮮奶油輕盈。",
+      "top_reviews": [
+        "試吃給得很大方",
+        "這家蛋糕好吃",
+        "蛋糕很美、超好吃"
+      ],
+      "likes": 7771,
+      "comments": 51,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Deg_dstzkss/",
+          "post_type": "reel",
+          "likes": 7771,
+          "comments": 51
+        }
+      ]
+    },
+    {
+      "id": "r144",
+      "name": "士林布丁可麗餅",
+      "address": "台北市士林區大西路39號",
+      "district": "士林區",
+      "city": "台北市",
+      "lat": 25.090789243156,
+      "lng": 121.524432516435,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DcVqpKczCkf/",
+      "post_type": "reel",
+      "summary": "整顆手作布丁放進可麗餅、現場炙燒的奇跡焦糖布丁；小山園抹茶×水信玄餅，餅皮軟Q有彈性。",
+      "top_reviews": [
+        "布丁滑嫩、焦糖鹹甜酥脆",
+        "抹茶很療癒、喜歡小山園抹茶",
+        "看起來好好吃"
+      ],
+      "likes": 6885,
+      "comments": 63,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DcVqpKczCkf/",
+          "post_type": "reel",
+          "likes": 6885,
+          "comments": 63
+        }
+      ]
+    },
+    {
+      "id": "r145",
+      "name": "TTT 千味",
+      "address": "台中市北區育樂街11-2號",
+      "district": "北區",
+      "city": "台中市",
+      "lat": 24.157189984879,
+      "lng": 120.69165196302,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$880/4入",
+      "ig_url": "https://www.instagram.com/reel/Df6S2KbolTM/",
+      "post_type": "reel",
+      "summary": "杜拜巧克力蛋撻$880/4入，整顆杜拜巧克力Q餅放上、開心果香濃；千層原味布蕾蛋撻$699/4入、抹茶雲朵卷$800。",
+      "top_reviews": [
+        "杜拜巧克力蛋撻太酥了",
+        "開心果香氣濃到不行",
+        "880/4入＝220元，有人覺得吃不下去"
+      ],
+      "likes": 9188,
+      "comments": 24,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Df6S2KbolTM/",
+          "post_type": "reel",
+          "likes": 9188,
+          "comments": 24
+        }
+      ]
+    },
+    {
+      "id": "r146",
+      "name": "大無敵烤肉飯—中壢中原店",
+      "address": "桃園市中壢區中北路178號",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 24.956844,
+      "lng": 121.239752,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfjpZhsydjU/",
+      "post_type": "reel",
+      "summary": "中原商圈現烤烤肉飯，主打現烤香嫩烤五花與厚實雞腿、淋獨門醬汁，內用湯品飲料無限暢飲，高CP值飽足首選。",
+      "top_reviews": [
+        "中壢我也吃大無敵~另外一家排到天荒地老的真的不敢排~~",
+        "下次去看看",
+        "家附近也一家蠻常買的😍"
+      ],
+      "likes": 2527,
+      "comments": 56,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfjpZhsydjU/",
+          "post_type": "reel",
+          "likes": 2527,
+          "comments": 56
+        }
+      ]
+    },
+    {
+      "id": "r147",
+      "name": "車庫鹽酥雞（桃園店）",
+      "address": "桃園市桃園區民生路125號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 24.992757,
+      "lng": 121.31335,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$99",
+      "ig_url": "https://www.instagram.com/reel/DfvxjUrNKgV/",
+      "post_type": "reel",
+      "summary": "桃園火車站附近鹽酥雞店，鹽酥雞尬咖哩飯 $99，鹽酥雞大塊香嫩，特製辣粉帶花椒香，另有炸物、串燒與包手師傅炒公仔麵。",
+      "top_reviews": [
+        "內用要收清潔費",
+        "妳學生時期是多久以前，這家才開一年多",
+        "好便宜😍"
+      ],
+      "likes": 7764,
+      "comments": 43,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfvxjUrNKgV/",
+          "post_type": "reel",
+          "likes": 7764,
+          "comments": 43
+        }
+      ]
+    },
+    {
+      "id": "r148",
+      "name": "可可華克 KoKo Walker",
+      "address": "新北市新店區中華路22號",
+      "district": "新店區",
+      "city": "新北市",
+      "lat": 24.96776,
+      "lng": 121.540445,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfPFm3wy5HE/",
+      "post_type": "reel",
+      "summary": "新店區公所站附近低甜度甜點工作室，4～5 吋小尺寸蛋糕方便一次試多種口味，招牌巴斯克三重奏以三種乳酪製作、底部有酥脆餅乾底，隨季節推限定口味。",
+      "top_reviews": [
+        "愛店❤️",
+        "這家真的好吃",
+        "拜託好吃到不行！！！！"
+      ],
+      "likes": 5529,
+      "comments": 36,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfPFm3wy5HE/",
+          "post_type": "reel",
+          "likes": 5529,
+          "comments": 36
+        }
+      ]
+    },
+    {
+      "id": "r149",
+      "name": "六盛和菓屋",
+      "address": "高雄市三民區鼎中路268號",
+      "district": "三民區",
+      "city": "高雄市",
+      "lat": 22.664065,
+      "lng": 120.319502,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DftScnJTPf3/",
+      "post_type": "reel",
+      "summary": "文藻附近和菓子店，迷你舒芙蕾淋滿鹹奶油與 Oreo 碎片，銅鑼燒也受歡迎，最推紅豆麻糬口味。",
+      "top_reviews": [
+        "好可愛🥰",
+        "爆漿可可感覺超好吃⋯",
+        "想吃舒芙蕾了😍😍"
+      ],
+      "likes": null,
+      "comments": 7,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DftScnJTPf3/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 7
+        }
+      ]
+    },
+    {
+      "id": "r150",
+      "name": "無名車輪餅",
+      "address": "台北市中正區中華路二段327號1樓",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.027632,
+      "lng": 121.506458,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Df08KL6Jy_t/",
+      "post_type": "reel",
+      "summary": "餡料塞滿到邊邊都咬得到的車輪餅攤，老闆給料毫不手軟。",
+      "top_reviews": [
+        "一顆就會飽欸😍"
+      ],
+      "likes": 229,
+      "comments": 17,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Df08KL6Jy_t/",
+          "post_type": "reel",
+          "likes": 229,
+          "comments": 17
+        }
+      ]
+    },
+    {
+      "id": "r151",
+      "name": "ca_akie_house",
+      "address": "新北市蘆洲區中山一路124之2號2樓",
+      "district": "蘆洲區",
+      "city": "新北市",
+      "lat": 25.081779,
+      "lng": 121.476637,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$90-220",
+      "ig_url": "https://www.instagram.com/reel/DfzF1A_NiAP/",
+      "post_type": "reel",
+      "summary": "徐匯中學站附近可愛咖啡廳，蛋糕造型精緻又好吃，蜂蜜鹹奶油 $200、藍莓優格烤布蕾 $220、夾心餅 $90，另可客製生日蛋糕。",
+      "top_reviews": [
+        "ไสกยดนก很好吃"
+      ],
+      "likes": 5229,
+      "comments": 30,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfzF1A_NiAP/",
+          "post_type": "reel",
+          "likes": 5229,
+          "comments": 30
+        }
+      ]
+    },
+    {
+      "id": "r152",
+      "name": "愛莉兒手作烘焙坊",
+      "address": "台中市北屯區軍福十三路181之5號",
+      "district": "北屯區",
+      "city": "台中市",
+      "lat": 24.171578,
+      "lng": 120.727028,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfoyVLRBTRc/",
+      "post_type": "reel",
+      "summary": "被稱台中最強蛋塔的手作烘焙坊，原味蛋塔奶香濃郁、酥脆，巧克力蛋塔苦甜大人味、趁熱吃會爆漿，新口味海鹽焦糖麻糬蛋塔與雲朵蜜糖奶酥吐司也受推。",
+      "top_reviews": [
+        "巧克力好厲害",
+        "請問有價位表嗎？",
+        "巧克力的感覺好好吃🤤"
+      ],
+      "likes": 3609,
+      "comments": 49,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfoyVLRBTRc/",
+          "post_type": "reel",
+          "likes": 3609,
+          "comments": 49
+        }
+      ]
+    },
+    {
+      "id": "r153",
+      "name": "丰明殿 第一涮涮鍋殿堂—明德殿",
+      "address": "台北市北投區東華街一段362號",
+      "district": "北投區",
+      "city": "台北市",
+      "lat": 25.109714,
+      "lng": 121.519241,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$239起",
+      "ig_url": "https://www.instagram.com/reel/DfRukzpTsb0/",
+      "post_type": "reel",
+      "summary": "丰明殿第一涮涮鍋殿堂明德殿，火鍋最低 $239 起。（註：清單連結經 IG CLI 查詢回傳的是冷萃優格貼文內文，非本店貼文，故 likes/comments/media_id 留空，見回報。）",
+      "top_reviews": [],
+      "likes": null,
+      "comments": null,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfRukzpTsb0/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": null
+        }
+      ]
+    },
+    {
+      "id": "r154",
+      "name": "Greek Yogurt Day",
+      "address": "台北市大安區敦化南路一段161巷67號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.04355,
+      "lng": 121.552288,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DehFh7XBgR3/",
+      "post_type": "reel",
+      "summary": "超乾、超濃郁的冷萃優格三間之一，乾到嘴巴黏住才過癮。",
+      "top_reviews": [
+        "這種優格怎麼不在便利店，超商販售阿？",
+        "嗨嗨，有來台南歡迎來吃優格💕",
+        "大稻埕有一個是新疆冷萃優格！叫「玉門關以西」😌我的第一名☝️"
+      ],
+      "likes": 3393,
+      "comments": 11,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DehFh7XBgR3/",
+          "post_type": "reel",
+          "likes": 3393,
+          "comments": 11
+        }
+      ]
+    },
+    {
+      "id": "r155",
+      "name": "azure_creme",
+      "address": "台北市信義區永吉路30巷167弄30號",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.041843,
+      "lng": 121.569861,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DehFh7XBgR3/",
+      "post_type": "reel",
+      "summary": "超乾、超濃郁的冷萃優格三間之一，乾到嘴巴黏住才過癮。",
+      "top_reviews": [
+        "這種優格怎麼不在便利店，超商販售阿？",
+        "嗨嗨，有來台南歡迎來吃優格💕",
+        "大稻埕有一個是新疆冷萃優格！叫「玉門關以西」😌我的第一名☝️"
+      ],
+      "likes": 3393,
+      "comments": 11,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DehFh7XBgR3/",
+          "post_type": "reel",
+          "likes": 3393,
+          "comments": 11
+        }
+      ]
+    },
+    {
+      "id": "r156",
+      "name": "一杓冷萃優格",
+      "address": "台北市信義區松仁路207號1樓",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.026996,
+      "lng": 121.568509,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DehFh7XBgR3/",
+      "post_type": "reel",
+      "summary": "超乾、超濃郁的冷萃優格三間之一，乾到嘴巴黏住才過癮。",
+      "top_reviews": [
+        "這種優格怎麼不在便利店，超商販售阿？",
+        "嗨嗨，有來台南歡迎來吃優格💕",
+        "大稻埕有一個是新疆冷萃優格！叫「玉門關以西」😌我的第一名☝️"
+      ],
+      "likes": 3393,
+      "comments": 11,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DehFh7XBgR3/",
+          "post_type": "reel",
+          "likes": 3393,
+          "comments": 11
+        }
+      ]
+    },
+    {
+      "id": "r157",
+      "name": "LQT 採茶媽媽",
+      "address": "桃園市桃園區春日路245號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 24.998014,
+      "lng": 121.315052,
+      "confidence": "high",
+      "types": [
+        "手搖飲/飲料"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfPazmMh7WY/",
+      "post_type": "reel",
+      "summary": "桃園春日路飲料店，珍珠用茶做成，有抹茶／焙茶珍珠，口感 Q 越嚼越香；奶蓋輕抹烏龍、金萱茶加手作茶凍受推。",
+      "top_reviews": [
+        "茶好喝珍珠好吃",
+        "推爆這家 好茶好珍珠",
+        "微糖=無糖 半糖=微糖"
+      ],
+      "likes": null,
+      "comments": 16,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfPazmMh7WY/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 16
+        }
+      ]
+    },
+    {
+      "id": "r158",
+      "name": "Monsieur Long 隆先生",
+      "address": "台北市大同區貴德街59號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.055417,
+      "lng": 121.508394,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/p/De-9mmnpqnu/",
+      "post_type": "post",
+      "summary": "大稻埕隱藏版義式冰淇淋，主理人隆先生赴法國雷諾特進修、代表台灣拿下 2024 Gelato World Cup 世界第六名；牛奶基底經 8 小時熟成，選用日本四葉特選鮮乳與當季水果。（註：清單連結經 IG CLI 回傳三眼仔貼文，故改以內文相符的此則貼文數據為準，見回報。）",
+      "top_reviews": [
+        "⚠️店家11/5～11/7店休 因為他們又出國比賽了🇹🇼 大家注意一下日期不要撲空囉",
+        "Congrats!",
+        "😍看起來好好吃喔❤️"
+      ],
+      "likes": 1849,
+      "comments": 8,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/De-9mmnpqnu/",
+          "post_type": "post",
+          "likes": 1849,
+          "comments": 8
+        }
+      ]
+    },
+    {
+      "id": "r159",
+      "name": "真味上品",
+      "address": "台中市西屯區西屯路三段166-71號",
+      "district": "西屯區",
+      "city": "台中市",
+      "lat": 24.190358,
+      "lng": 120.612841,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfM20s4N7MX/",
+      "post_type": "reel",
+      "summary": "中科旗艦店，22 年老店、20 年老師傅手作蛋黃酥，酥皮層層化開不油不膩，冰過直接吃也酥，另有抹茶蛋黃酥與 6 種口味極嫩鮮奶酪（純牛奶、不加水與鮮奶油）。",
+      "top_reviews": [
+        "中科旗艦店 台中市西屯區西屯路三段166-71號",
+        "請問地址在哪裡？",
+        "很不錯ㄟ 🙌"
+      ],
+      "likes": 3353,
+      "comments": 24,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfM20s4N7MX/",
+          "post_type": "reel",
+          "likes": 3353,
+          "comments": 24
+        }
+      ]
+    },
+    {
+      "id": "r160",
+      "name": "兔子吃甜點",
+      "address": "台中市南區工學二街220號",
+      "district": "南區",
+      "city": "台中市",
+      "lat": 24.112832,
+      "lng": 120.663268,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Ddbo9D6SW0j/",
+      "post_type": "reel",
+      "summary": "巨無霸開心果甜點，老闆自打開心果醬、內餡再加開心果顆粒，巨大版需提前兩週預訂。",
+      "top_reviews": [
+        "CUKIPUKI SAYANGKUUU🤍🤍🥺🥺,I MISSS U CUKIPUKIIII",
+        "這間在哪裡",
+        "根本在亂賣"
+      ],
+      "likes": 56375,
+      "comments": 60,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Ddbo9D6SW0j/",
+          "post_type": "reel",
+          "likes": 56375,
+          "comments": 60
+        }
+      ]
+    },
+    {
+      "id": "r161",
+      "name": "CheeseCake1 精品乳酪蛋糕（台中歌劇店）",
+      "address": "台中市西屯區市政北二路57號1樓",
+      "district": "西屯區",
+      "city": "台中市",
+      "lat": 24.161183,
+      "lng": 120.640889,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$650-2280",
+      "ig_url": "https://www.instagram.com/reel/DfjfGxhM7VT/",
+      "post_type": "reel",
+      "summary": "精品乳酪蛋糕台中歌劇店（與已在地圖的漢神洲際店不同分店），乳酪含量約 70%、52 小時自然熟成，單入獨享 $650、自選 2 拼 $1280、4 拼 $2280，最推經典藍莓。",
+      "top_reviews": [
+        "小份獨享款很貼心，藍莓和草莓口味都好吸引人，連大理石小鏟子的包裝細節也好有儀式感🫐🍓",
+        "有小包裝的好讚😍",
+        "送人超有面子😍"
+      ],
+      "likes": 2421,
+      "comments": 45,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfjfGxhM7VT/",
+          "post_type": "reel",
+          "likes": 2421,
+          "comments": 45
+        }
+      ]
+    },
+    {
+      "id": "r162",
+      "name": "馬的深夜食堂",
+      "address": "新竹市東區民生路255號",
+      "district": "東區",
+      "city": "新竹市",
+      "lat": 24.812496,
+      "lng": 120.97501,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfZRRVSTAGs/",
+      "post_type": "reel",
+      "summary": "隱身巨城旁的關東煮與丼飯專賣店，巨無霸鴨血關東煮、湯可無限續，手臂長的巨大鮭魚壽司（可炙燒）與抽屜壽司是招牌，另有牛小排、松阪豬丼飯與明太子雞肉串。",
+      "top_reviews": [
+        "這怎麼吃😂",
+        "這不是壽司。",
+        "有人去吃過嗎🔥"
+      ],
+      "likes": 9617,
+      "comments": 80,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfZRRVSTAGs/",
+          "post_type": "reel",
+          "likes": 9617,
+          "comments": 80
+        }
+      ]
+    },
+    {
+      "id": "r163",
+      "name": "西大發",
+      "address": "新竹市北區長安街3號",
+      "district": "北區",
+      "city": "新竹市",
+      "lat": 24.804815,
+      "lng": 120.965416,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfLuUpnNhu4/",
+      "post_type": "reel",
+      "summary": "新竹城隍廟旁爆漿包子店，珍奶包鬆軟香甜、珍珠 Q 帶茶香，另推黑糖珍珠、熔岩巧克力、流沙包、芝麻包與鹹口味城隍包、剝皮辣椒包。",
+      "top_reviews": [
+        "真的超燙！",
+        "超好吃但暗示千千萬萬要注意燙到跟滴到身上",
+        "小時候很常吃他開很久了"
+      ],
+      "likes": 7703,
+      "comments": 48,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfLuUpnNhu4/",
+          "post_type": "reel",
+          "likes": 7703,
+          "comments": 48
+        }
+      ]
+    },
+    {
+      "id": "r164",
+      "name": "小巷陸伍",
+      "address": "台中市東區東信街65號",
+      "district": "東區",
+      "city": "台中市",
+      "lat": 24.135789,
+      "lng": 120.702984,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$350-380",
+      "ig_url": "https://www.instagram.com/reel/DdtB5Q_yzSP/",
+      "post_type": "reel",
+      "summary": "巷弄民宅裡的超隱藏版迷你巴斯克，六顆綜合禮盒 $350～$380，共 8 種口味，最推酒釀櫻桃大人味苦甜，另有 6 吋巴斯克 $700 起。",
+      "top_reviews": [
+        "漲價了😮",
+        "哇嗚～想買欸",
+        "在ig看過介紹，訂購ㄧ次，覺得不好吃"
+      ],
+      "likes": 5004,
+      "comments": 18,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DdtB5Q_yzSP/",
+          "post_type": "reel",
+          "likes": 5004,
+          "comments": 18
+        }
+      ]
+    },
+    {
+      "id": "r165",
+      "name": "緣味食堂",
+      "address": "桃園市桃園區中正路335號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 25.048456,
+      "lng": 121.291314,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$90",
+      "ig_url": "https://www.instagram.com/reel/DfKWIy5Trh1/",
+      "post_type": "reel",
+      "summary": "桃園宵夜食堂，爆量鹹酥雞飯一大盒 $90，鹹酥雞外酥內嫩、每天換油，內用加 $20 冰沙喝到飽。",
+      "top_reviews": [
+        "新竹見不到的那種😅",
+        "店面有蟑螂味 很不推",
+        "老闆～～～來一份👏👏"
+      ],
+      "likes": 9953,
+      "comments": 41,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfKWIy5Trh1/",
+          "post_type": "reel",
+          "likes": 9953,
+          "comments": 41
+        }
+      ]
+    },
+    {
+      "id": "r166",
+      "name": "寶桂的店",
+      "address": "新北市深坑區深坑街114號",
+      "district": "深坑區",
+      "city": "新北市",
+      "lat": 25.00136,
+      "lng": 121.613524,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfgU1eKhVVj/",
+      "post_type": "reel",
+      "summary": "深坑特色豆漿麻糬，豆漿做的 Q 彈麻糬順口可沾粉。",
+      "top_reviews": [
+        "沒錯 添加物很多😂",
+        "好ㄉㄨㄞ",
+        "很ㄉㄨㄞ"
+      ],
+      "likes": 6688,
+      "comments": 67,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfgU1eKhVVj/",
+          "post_type": "reel",
+          "likes": 6688,
+          "comments": 67
+        }
+      ]
+    },
+    {
+      "id": "r167",
+      "name": "食徒頂即鍋（永吉店）",
+      "address": "台北市信義區永吉路30巷158弄9號1樓",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.04243,
+      "lng": 121.56833,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$185起",
+      "ig_url": "https://www.instagram.com/reel/DfhBEKMiDod/",
+      "post_type": "reel",
+      "summary": "市政府站附近慢燉小火鍋專賣，最低 $185 套餐即可無限吃甜點自助吧（豆漿豆花、布丁、茶凍等）；牛尾熬煮 30 小時的湯底膠質感足，套餐附醬油拌麵，吃完招待優格冰淇淋。",
+      "top_reviews": [
+        "叫什麼店面，😂",
+        "甜點超級讚",
+        "請問影片中的是哪個火鍋？"
+      ],
+      "likes": 3219,
+      "comments": 10,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DcvsbLPTtp8/",
+          "post_type": "reel",
+          "likes": 3375,
+          "comments": 28
+        }
+      ]
+    },
+    {
+      "id": "r168",
+      "name": "菓酪格格御糬點心所",
+      "address": "台北市大同區民生西路213號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.057227,
+      "lng": 121.516336,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfdvWupzLCx/",
+      "post_type": "reel",
+      "summary": "寧夏夜市斜對面薄皮麻糬店，麻糬皮拉得薄、餡料實在，楊枝甘露、藍莓、蜜柑等口味，乳酪量可依喜好調整。",
+      "top_reviews": [
+        "從高雄特地上去吃 真的不會失望的好吃",
+        "我知道這家 我改天也要去吃",
+        "好有抖音的感覺"
+      ],
+      "likes": 1311,
+      "comments": 15,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfdvWupzLCx/",
+          "post_type": "reel",
+          "likes": 1311,
+          "comments": 15
+        }
+      ]
+    },
+    {
+      "id": "r169",
+      "name": "TOO JOY 桐喜悅半糖蛋糕",
+      "address": "台中市西屯區惠來路一段106號",
+      "district": "西屯區",
+      "city": "台中市",
+      "lat": 24.157768,
+      "lng": 120.638761,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfenWxXxFA2/",
+      "post_type": "reel",
+      "summary": "倡導半糖概念的純天然蛋糕店，使用當季水果，吃起來較無負擔。",
+      "top_reviews": [
+        "是不是只開放自取？"
+      ],
+      "likes": 609,
+      "comments": 13,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfenWxXxFA2/",
+          "post_type": "reel",
+          "likes": 609,
+          "comments": 13
+        }
+      ]
+    },
+    {
+      "id": "r170",
+      "name": "麻上好水果奶酪麻糬",
+      "address": "新北市板橋區漢生西路79巷2號",
+      "district": "板橋區",
+      "city": "新北市",
+      "lat": 25.019327,
+      "lng": 121.462649,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfCjFavzyV9/",
+      "post_type": "reel",
+      "summary": "十月中才開幕的板橋小店，近期最紅的爆餡水果奶酪麻糬。",
+      "top_reviews": [
+        "也塞太太太滿了吧",
+        "超超超多人..真的超扯的 但真的好好吃😍😍",
+        "這家好吃！不會太甜。"
+      ],
+      "likes": 8441,
+      "comments": 90,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfCjFavzyV9/",
+          "post_type": "reel",
+          "likes": 8441,
+          "comments": 90
+        }
+      ]
+    },
+    {
+      "id": "r171",
+      "name": "包盒甜點",
+      "address": "彰化縣員林市員農街45號",
+      "district": "員林市",
+      "city": "彰化縣",
+      "lat": 23.952651,
+      "lng": 120.580089,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DewJWAppbXD/",
+      "post_type": "reel",
+      "summary": "彰化員林韓國爆紅貝酪包，最推杜拜巧克力口味，爆餡鮮奶油加滿滿杜拜巧克力與巧克力餅乾，冰涼吃不甜膩；另有水果口味，週三、四公休。",
+      "top_reviews": [
+        "這家超難吃哈哈",
+        "台北、台中有没有！！😢",
+        "大概都多少錢呀"
+      ],
+      "likes": 4232,
+      "comments": 7,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DewJWAppbXD/",
+          "post_type": "reel",
+          "likes": 4232,
+          "comments": 7
+        }
+      ]
+    },
+    {
+      "id": "r172",
+      "name": "宸酌咖啡",
+      "address": "台北市信義區光復南路449-1號",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.034881,
+      "lng": 121.557794,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DfWvaehqDWq/",
+      "post_type": "reel",
+      "summary": "韓國爆紅麻糬蛋糕台北也吃得到，巴斯克包進麻糬皮，搭配無花果、藍莓、青葡萄與蜂蜜，半熟濕潤口感；虹吸式咖啡受推，建議早點去以免撲空。",
+      "top_reviews": [
+        "看起來超好吃的～好想吃",
+        "😍😍@我也要吃",
+        "太厲害❤️❤️"
+      ],
+      "likes": 5865,
+      "comments": 54,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfWvaehqDWq/",
+          "post_type": "reel",
+          "likes": 5865,
+          "comments": 54
+        }
+      ]
+    },
+    {
+      "id": "r173",
+      "name": "Mr. May 義式百匯（桃園中正店）",
+      "address": "桃園市桃園區中正路735號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 25.00767,
+      "lng": 121.30265,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Deg5-7dyVAN/",
+      "post_type": "reel",
+      "summary": "桃園吃到飽義式百匯，多達 20 種口味 Pizza，水果、甜點、炸物、飲料豐富，CP 值高。",
+      "top_reviews": [
+        "內行👏👏👏",
+        "1000誰撿走",
+        "去哪吃？"
+      ],
+      "likes": 3999,
+      "comments": 72,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Deg5-7dyVAN/",
+          "post_type": "reel",
+          "likes": 3999,
+          "comments": 72
+        }
+      ]
+    },
+    {
+      "id": "r174",
+      "name": "UNIWAWA Cake",
+      "address": "台北市信義區虎林街120巷131號",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.04221,
+      "lng": 121.57522,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DcvuDMOJRys/",
+      "post_type": "reel",
+      "summary": "客製化造型蛋糕專賣，輕盈減糖、鮮奶油入口即化，許願池蛋糕可親手倒水造景；另有桃園民安路86號、板橋英士路28號分店。",
+      "top_reviews": [
+        "蛋糕美到像藝術品，許願池蛋糕很有話題",
+        "留言問許願池蛋糕要$4480，價格不便宜",
+        "有人質疑蛋糕上的鮮花是否適合食用"
+      ],
+      "likes": 42060,
+      "comments": 145,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DcvuDMOJRys/",
+          "post_type": "reel",
+          "likes": 42060,
+          "comments": 145
+        }
+      ]
+    },
+    {
+      "id": "r175",
+      "name": "日落月出",
+      "address": "新北市淡水區公明街43號",
+      "district": "淡水區",
+      "city": "新北市",
+      "lat": 25.16891,
+      "lng": 121.44326,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/De_upPJIkQ6/",
+      "post_type": "reel",
+      "summary": "淡水老街童年甜點，勾起淡江戲院歲月的回憶，淡水人必推。",
+      "top_reviews": [
+        "淡水人童年甜點，勾起淡江戲院回憶",
+        "有人提醒不常開門，去前最好先確認"
+      ],
+      "likes": 3648,
+      "comments": 8,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/De_upPJIkQ6/",
+          "post_type": "reel",
+          "likes": 3648,
+          "comments": 8
+        }
+      ]
+    },
+    {
+      "id": "r176",
+      "name": "Là JIA BONG 来呷弁 LAB",
+      "address": "台中市西區民生路368巷4弄10號1樓",
+      "district": "西區",
+      "city": "台中市",
+      "lat": 24.14477,
+      "lng": 120.6628,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$179-359",
+      "ig_url": "https://www.instagram.com/reel/DdoaSFMT_Xh/",
+      "post_type": "reel",
+      "summary": "審計新村冰箱取餐概念店，松露肝腸飯、鹹蛋黃麵、跳跳糖炸雞；小電鍋造型碗可帶回家，要鍋$359、不要鍋$179。",
+      "top_reviews": [
+        "冰箱取餐概念很可愛，電鍋造型碗可帶回家",
+        "松露肝腸飯、鹹蛋黃麵評價很好"
+      ],
+      "likes": 46573,
+      "comments": 131,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DdoaSFMT_Xh/",
+          "post_type": "reel",
+          "likes": 46573,
+          "comments": 131
+        }
+      ]
+    },
+    {
+      "id": "r177",
+      "name": "野局咖喱",
+      "address": "桃園市桃園區中埔六街192號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 25.01897,
+      "lng": 121.29498,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/De_0jeSTlo3/",
+      "post_type": "reel",
+      "summary": "桃園巷弄高CP值日式咖哩，招牌牛肋條咖哩軟嫩帶肉汁，內用免費續飯續醬，+$20可升級炙燒起司。",
+      "top_reviews": [
+        "牛肋條咖哩加起司、淋秘製辣油很推",
+        "內用可免費續飯續醬"
+      ],
+      "likes": 6453,
+      "comments": 44,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/De_0jeSTlo3/",
+          "post_type": "reel",
+          "likes": 6453,
+          "comments": 44
+        }
+      ]
+    },
+    {
+      "id": "r178",
+      "name": "上展芋圓莊",
+      "address": "桃園市中壢區榮安一街368號",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 24.96455,
+      "lng": 121.25664,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$70",
+      "ig_url": "https://www.instagram.com/reel/De5iOTjTqJ5/",
+      "post_type": "reel",
+      "summary": "中壢人氣豆花店，$70超大一碗料多，有小芋圓；13:00-21:30、週一公休。",
+      "top_reviews": [
+        "咀嚼控最愛，料多、$70很大一碗",
+        "有人覺得沒好吃到那種程度"
+      ],
+      "likes": 1174,
+      "comments": 5,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/De5iOTjTqJ5/",
+          "post_type": "reel",
+          "likes": 1174,
+          "comments": 5
+        }
+      ]
+    },
+    {
+      "id": "r179",
+      "name": "繽色絲 Princess",
+      "address": "台中市西屯區福星路349號",
+      "district": "西屯區",
+      "city": "台中市",
+      "lat": 24.18059,
+      "lng": 120.64523,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/De3oGi8zHeA/",
+      "post_type": "reel",
+      "summary": "逢甲夜市貝殼馬卡龍，極致低糖，漂亮又美味，全年無休。",
+      "top_reviews": [],
+      "likes": 174,
+      "comments": 0,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/De3oGi8zHeA/",
+          "post_type": "reel",
+          "likes": 174,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "id": "r180",
+      "name": "捲髮奶奶｜桃園中正店",
+      "address": "桃園市桃園區北埔路87號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 25.00289,
+      "lng": 121.30653,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DevzRuzzhJQ/",
+      "post_type": "reel",
+      "summary": "捲髮造型甜甜圈，口感特別、甜而不膩，連不太愛吃甜食的人也喜歡。",
+      "top_reviews": [
+        "有人覺得很膩、偏貴，一個甜甜圈$130",
+        "也有人吃了好幾次覺得很好吃"
+      ],
+      "likes": 771,
+      "comments": 19,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DevzRuzzhJQ/",
+          "post_type": "reel",
+          "likes": 771,
+          "comments": 19
+        }
+      ]
+    },
+    {
+      "id": "r181",
+      "name": "Open 開房間桌遊餐9館",
+      "address": "台北市大安區辛亥路二段145號1樓",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.0217,
+      "lng": 121.54002,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": "$188-350",
+      "ig_url": "https://www.instagram.com/reel/Dev8mIEB15n/",
+      "post_type": "reel",
+      "summary": "桌遊餐廳，超多桌遊可挑、有包廂、還能玩Switch與PS4，平日不限時；塔香炸雞義大利麵$348、牛肉起司堡$288。",
+      "top_reviews": [
+        "桌遊多、還能玩Switch和PS4，平日不限時",
+        "餐點份量夠，適合多人分食聚會"
+      ],
+      "likes": 2354,
+      "comments": 10,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dev8mIEB15n/",
+          "post_type": "reel",
+          "likes": 2354,
+          "comments": 10
+        }
+      ]
+    },
+    {
+      "id": "r182",
+      "name": "雞老大宵夜食堂",
+      "address": "台中市南區三民西路343號",
+      "district": "南區",
+      "city": "台中市",
+      "lat": 24.12961,
+      "lng": 120.65634,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DeynE1gz9cO/",
+      "post_type": "reel",
+      "summary": "台中宵夜食堂，開到凌晨三點。",
+      "top_reviews": [
+        "開到凌晨三點的台中宵夜",
+        "有人問和18度C雞排的關係"
+      ],
+      "likes": 10883,
+      "comments": 26,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DeynE1gz9cO/",
+          "post_type": "reel",
+          "likes": 10883,
+          "comments": 26
+        }
+      ]
+    },
+    {
+      "id": "r183",
+      "name": "芝玫蛋糕｜復興店",
+      "address": "台北市大安區復興南路一段133號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.04277,
+      "lng": 121.54409,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Ddl0IACzG1h/",
+      "post_type": "reel",
+      "summary": "創立30多年的老字號蛋糕店，輕乳酪濕潤奶香濃而不甜膩，重乳酪有美式、巧克力、酒漬蔓越莓三種口味；另有天母總店、信義A11店。",
+      "top_reviews": [
+        "輕乳酪被說是吃過最濕潤的",
+        "30年老字號，天母人從小吃到大"
+      ],
+      "likes": null,
+      "comments": 54,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Ddl0IACzG1h/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 54
+        }
+      ]
+    },
+    {
+      "id": "r184",
+      "name": "日和麵包 Hiyori Bakery",
+      "address": "桃園市桃園區樹林四街159號1樓",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 24.98278,
+      "lng": 121.313,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$45-80",
+      "ig_url": "https://www.instagram.com/reel/DdiO5XExEPU/",
+      "post_type": "reel",
+      "summary": "桃園一週只開四、五、六的麵包店，塩之花奶油捲$45、和風明太子軟法$80、肉桂捲$80。",
+      "top_reviews": [
+        "一週只開四五六，容易撲空",
+        "麵包被推爆，塩之花奶油捲、明太子軟法受歡迎"
+      ],
+      "likes": 1614,
+      "comments": 52,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DdiO5XExEPU/",
+          "post_type": "reel",
+          "likes": 1614,
+          "comments": 52
+        }
+      ]
+    },
+    {
+      "id": "r185",
+      "name": "ED's Diner",
+      "address": "台北市中山區樂群二路216號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.07967,
+      "lng": 121.56008,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DdwIZ6TTSzm/",
+      "post_type": "reel",
+      "summary": "台北第一間美式BBQ老店，英國爺爺主廚以台灣龍眼木低溫慢燻6-8小時，飲料無限續杯。",
+      "top_reviews": [],
+      "likes": 26209,
+      "comments": 0,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DdwIZ6TTSzm/",
+          "post_type": "reel",
+          "likes": 26209,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "id": "r186",
+      "name": "香緹果子咖啡館",
+      "address": "台中市北區崇德路一段256巷1號",
+      "district": "北區",
+      "city": "台中市",
+      "lat": 24.16115,
+      "lng": 120.68529,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DerDZx8NeBY/",
+      "post_type": "reel",
+      "summary": "台中極濃千層專賣，杜拜巧克力千層2.0附開心果奶油淋醬、小山園抹茶千層有流心層、四季春烏龍千層新品。",
+      "top_reviews": [
+        "極濃杜拜巧克力、抹茶千層評價高",
+        "抹茶控說抹度很夠"
+      ],
+      "likes": 6272,
+      "comments": 7,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DerDZx8NeBY/",
+          "post_type": "reel",
+          "likes": 6272,
+          "comments": 7
+        }
+      ]
+    },
+    {
+      "id": "r187",
+      "name": "鉅大自助冰城",
+      "address": "桃園市平鎮區民族路105號",
+      "district": "平鎮區",
+      "city": "桃園市",
+      "lat": 24.95602,
+      "lng": 121.21264,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$50起",
+      "ig_url": "https://www.instagram.com/reel/Dd1G3HANn-l/",
+      "post_type": "reel",
+      "summary": "自助冰稱重19元/100g，幾十種配料任裝，低消$50，每年約營業到10月。",
+      "top_reviews": [
+        "自助稱重19元/100g，有人覺得划算",
+        "也有人說貴、冰太粗不好吃"
+      ],
+      "likes": 2281,
+      "comments": 9,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dd1G3HANn-l/",
+          "post_type": "reel",
+          "likes": 2281,
+          "comments": 9
+        }
+      ]
+    },
+    {
+      "id": "r188",
+      "name": "大囍豆花",
+      "address": "桃園市八德區廣興路48號",
+      "district": "八德區",
+      "city": "桃園市",
+      "lat": 24.93265,
+      "lng": 121.28458,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DbnlALeTDdO/",
+      "post_type": "reel",
+      "summary": "八德人氣圓豆花，豆花、仙草、布丁都是圓形，冰沙豆花免費續，配料八種任選不用加價，圓豆花限量。",
+      "top_reviews": [
+        "圓豆花造型可愛，冰沙豆花可免費續",
+        "生意很好，圓豆花限量要早點去"
+      ],
+      "likes": 31761,
+      "comments": 174,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DbnlALeTDdO/",
+          "post_type": "reel",
+          "likes": 31761,
+          "comments": 174
+        }
+      ]
+    },
+    {
+      "id": "r189",
+      "name": "台灣鯛魚燒 一中店",
+      "address": "台中市北區一中街231號",
+      "district": "北區",
+      "city": "台中市",
+      "lat": 24.15307,
+      "lng": 120.68651,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DerHVcapDAL/",
+      "post_type": "reel",
+      "summary": "一中街鯛魚燒，杜拜巧克力鯛魚燒加聖代，店員加料不手軟，新品每日限量50份。",
+      "top_reviews": [
+        "杜拜巧克力鯛魚燒加料不手軟",
+        "新品每日限量50份"
+      ],
+      "likes": 9292,
+      "comments": 81,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DerHVcapDAL/",
+          "post_type": "reel",
+          "likes": 9292,
+          "comments": 81
+        }
+      ]
+    },
+    {
+      "id": "r190",
+      "name": "櫻桃蛋餅",
+      "address": "桃園市中壢區福德路20號前路口",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 24.97385,
+      "lng": 121.25892,
+      "confidence": "medium",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DerAn1DtABT/",
+      "post_type": "reel",
+      "summary": "內壢在地人推薦的燙手蛋餅，福德路20號前路口攤位，6:00-10:00、週一公休；座標以福德路20號定位，實際為路口攤位。",
+      "top_reviews": [
+        "在地人推薦的燙手蛋餅，不早來吃不到",
+        "有人說不好吃，也有人說真的很好吃"
+      ],
+      "likes": 2629,
+      "comments": 26,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DerAn1DtABT/",
+          "post_type": "reel",
+          "likes": 2629,
+          "comments": 26
+        }
+      ]
+    },
+    {
+      "id": "r191",
+      "name": "HOHOS 甜點實驗室｜高雄",
+      "address": "高雄市左營區博愛二路777號B1（漢神巨蛋）",
+      "district": "左營區",
+      "city": "高雄市",
+      "lat": 22.66955,
+      "lng": 120.30316,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DejiYcuJcDP/",
+      "post_type": "reel",
+      "summary": "高雄漢神巨蛋B1甜點實驗室，生布丁燒、厚燒巴斯克為高雄限定，每日限量販售。",
+      "top_reviews": [
+        "生布丁燒、厚燒巴斯克被說是高雄限定必吃",
+        "有人看到排隊，覺得看起來很好吃"
+      ],
+      "likes": 3932,
+      "comments": 3,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DejiYcuJcDP/",
+          "post_type": "reel",
+          "likes": 3932,
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "id": "r192",
+      "name": "白楊樹糕點小舖",
+      "address": "桃園市桃園區大有路537號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 25.01469,
+      "lng": 121.3172,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DeoCFlVI8e4/",
+      "post_type": "reel",
+      "summary": "桃園芋泥甜點店，芋泥貝殼酥、芋泥可頌、芋泥千層酥芋泥量超多，平價好吃。",
+      "top_reviews": [
+        "芋泥貝殼酥、芋泥千層酥芋泥量超多",
+        "有留言抱怨店員態度"
+      ],
+      "likes": 1921,
+      "comments": 24,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DeoCFlVI8e4/",
+          "post_type": "reel",
+          "likes": 1921,
+          "comments": 24
+        }
+      ]
+    },
+    {
+      "id": "r193",
+      "name": "奇跡 Kiseki 日式可麗餅專門店",
+      "address": "台北市士林區大西路39號",
+      "district": "士林區",
+      "city": "台北市",
+      "lat": 25.09079,
+      "lng": 121.52443,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Dcn7kBOpPfQ/",
+      "post_type": "reel",
+      "summary": "士林日式可麗餅專賣，餅皮Q軟濕潤，奇跡抹茶布丁、焦糖布丁可麗餅上有整顆布丁。",
+      "top_reviews": [
+        "抹茶布丁、焦糖布丁可麗餅受歡迎",
+        "有人說餅皮沒味道、吃過不喜歡"
+      ],
+      "likes": 16203,
+      "comments": 40,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dcn7kBOpPfQ/",
+          "post_type": "reel",
+          "likes": 16203,
+          "comments": 40
+        }
+      ]
+    },
+    {
+      "id": "r194",
+      "name": "QQ田甜品工坊-桃園大園店",
+      "address": "桃園市大園區中山北路88之2號",
+      "district": "大園區",
+      "city": "桃園市",
+      "lat": 25.06585,
+      "lng": 121.1973,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Dd_Hn41pIIs/",
+      "post_type": "reel",
+      "summary": "大園人氣手作甜品店，配料天然手工製作，雪花冰細緻入口即化，嵐山系列漸層很美，內用限定炙烤豆花。",
+      "top_reviews": [
+        "雪花冰細緻入口即化，嵐山系列很美",
+        "炙烤豆花、草莓大福被推薦"
+      ],
+      "likes": 4539,
+      "comments": 106,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dd_Hn41pIIs/",
+          "post_type": "reel",
+          "likes": 4539,
+          "comments": 106
+        }
+      ]
+    },
+    {
+      "id": "r195",
+      "name": "Mr.May 義式百匯（中壢店）",
+      "address": "桃園市中壢區環中東路626號",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 24.95695,
+      "lng": 121.24757,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": "$498起",
+      "ig_url": "https://www.instagram.com/reel/DegnHMOz3Ot/",
+      "post_type": "reel",
+      "summary": "中壢人氣吃到飽，$498起享18種披薩、燉飯義大利麵、炸雞、焗烤生蠔等多種海鮮與熟食甜點。",
+      "top_reviews": [
+        "$498起吃到飽，披薩、炸雞、焗烤生蠔選擇多",
+        "生意很好，人潮多"
+      ],
+      "likes": null,
+      "comments": 20,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DegnHMOz3Ot/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 20
+        }
+      ]
+    },
+    {
+      "id": "r196",
+      "name": "Muciou 暮丘－流心巴斯克專賣",
+      "address": "台中市南區和平街23號",
+      "district": "南區",
+      "city": "台中市",
+      "lat": 24.13313,
+      "lng": 120.68307,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$250",
+      "ig_url": "https://www.instagram.com/reel/DasCuaIJcqu/",
+      "post_type": "reel",
+      "summary": "第三市場裡的流心巴斯克專賣，4吋$250，原味、抹茶、巧克力三種，退冰後真的會流心，抹茶口味最推。",
+      "top_reviews": [
+        "退冰後會流心的巴斯克，抹茶口味最推",
+        "4吋$250，六吋常賣完"
+      ],
+      "likes": 18026,
+      "comments": 39,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DasCuaIJcqu/",
+          "post_type": "reel",
+          "likes": 18026,
+          "comments": 39
+        }
+      ]
+    },
+    {
+      "id": "r197",
+      "name": "和牛方程式 WAGYU FORMULA",
+      "address": "台北市松山區慶城街1號2樓",
+      "district": "松山區",
+      "city": "台北市",
+      "lat": 25.05276,
+      "lng": 121.54463,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$299起",
+      "ig_url": "https://www.instagram.com/reel/DeG7vnmMf9T/",
+      "post_type": "reel",
+      "summary": "小巨蛋附近和牛專賣店，和牛天婦羅炸蝦丼$299、和牛清湯拉麵$359，個人定食上班族友善。",
+      "top_reviews": [
+        "$299和牛天婦羅炸蝦丼CP值高",
+        "飲料喝到飽、近小巨蛋很方便"
+      ],
+      "likes": 5398,
+      "comments": 14,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DeG7vnmMf9T/",
+          "post_type": "reel",
+          "likes": 5398,
+          "comments": 14
+        }
+      ]
+    },
+    {
+      "id": "r198",
+      "name": "咕咕咕嚕 韓式銅盤烤肉—南港店",
+      "address": "台北市南港區研究院路一段117號",
+      "district": "南港區",
+      "city": "台北市",
+      "lat": 25.05153,
+      "lng": 121.61602,
+      "confidence": "high",
+      "types": [
+        "韓式",
+        "火鍋"
+      ],
+      "price": "$349起",
+      "ig_url": "https://www.instagram.com/reel/DZC1DBcJYE0/",
+      "post_type": "reel",
+      "summary": "南港銅盤烤肉、火鍋、壽喜燒吃到飽，平日午餐$349起，肉為原塊肉非組合肉，自助吧無限供應，有布偶貓陪吃。",
+      "top_reviews": [
+        "平日午餐$349起吃到飽，肉是原塊肉",
+        "有布偶貓陪吃，壽喜燒、銅盤烤肉都可吃到飽"
+      ],
+      "likes": 38178,
+      "comments": 127,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DZC1DBcJYE0/",
+          "post_type": "reel",
+          "likes": 38178,
+          "comments": 127
+        }
+      ]
+    },
+    {
+      "id": "r199",
+      "name": "食。光機",
+      "address": "桃園市中壢區大華路93號",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 24.97917,
+      "lng": 121.25886,
+      "confidence": "high",
+      "types": [
+        "其他"
+      ],
+      "price": "$200起",
+      "ig_url": "https://www.instagram.com/reel/DXEZOtBD0Kv/",
+      "post_type": "reel",
+      "summary": "中壢寵物友善餐廳，8隻大型店狗（伯恩山犬、薩摩耶、巨型貴賓、邊境牧羊犬等），每人低消$200，建議預約。",
+      "top_reviews": [
+        "8隻大型店狗包圍，薩摩耶、伯恩山犬很親人",
+        "每人低消$200，建議先預約"
+      ],
+      "likes": 21180,
+      "comments": 111,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DXEZOtBD0Kv/",
+          "post_type": "reel",
+          "likes": 21180,
+          "comments": 111
+        }
+      ]
+    },
+    {
+      "id": "r200",
+      "name": "飴棠",
+      "address": "新竹市東區光復路一段453號",
+      "district": "東區",
+      "city": "新竹市",
+      "lat": 24.78398,
+      "lng": 121.01533,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡",
+        "手搖飲/飲料"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DXd6-JiyWbb/",
+      "post_type": "reel",
+      "summary": "新竹甜品專賣店，卡皮巴拉三兄弟造型甜品，配料15種以上，招牌鮮奶凍、3Q豆花、抹茶麻糬；另有西大路99號、竹北博愛街371號、頭份建國路189號分店。",
+      "top_reviews": [
+        "卡皮巴拉造型布丁、仙草、鮮奶凍很可愛",
+        "鮮奶凍搭泰奶、3Q豆花被推薦；有人說料少偏貴"
+      ],
+      "likes": 5150,
+      "comments": 22,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DXd6-JiyWbb/",
+          "post_type": "reel",
+          "likes": 5150,
+          "comments": 22
+        }
+      ]
+    },
+    {
+      "id": "r201",
+      "name": "漠憩 match",
+      "address": "高雄市左營區安吉街409號",
+      "district": "左營區",
+      "city": "高雄市",
+      "lat": 22.66493,
+      "lng": 120.30606,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡",
+        "義式/西式"
+      ],
+      "price": "$195起",
+      "ig_url": "https://www.instagram.com/reel/DXJp0whyAgZ/",
+      "post_type": "reel",
+      "summary": "巨蛋附近現做舒芙蕾專賣，淋奶茶醬加珍珠，鬆軟入口即化；另有燒烤牛肉漢堡$195、蒜味乳酪蛤蜊豬肉鍋$315。",
+      "top_reviews": [
+        "現做舒芙蕾淋奶茶醬加珍珠很受歡迎",
+        "燒烤牛肉漢堡、蒜味乳酪鍋也有人推；有人說Google評論有雷"
+      ],
+      "likes": 22135,
+      "comments": 29,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DXJp0whyAgZ/",
+          "post_type": "reel",
+          "likes": 22135,
+          "comments": 29
+        }
+      ]
+    },
+    {
+      "id": "r202",
+      "name": "泰成水果店",
+      "address": "台南市中西區正興街80號",
+      "district": "中西區",
+      "city": "台南市",
+      "lat": 22.99445,
+      "lng": 120.1972,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DY4HcvWRoSH/",
+      "post_type": "reel",
+      "summary": "台南正興街水果冰店，直接用半顆哈密瓜上面加冰，又甜又消暑。",
+      "top_reviews": [
+        "半顆哈密瓜加冰很消暑、很甜",
+        "有人說一次店"
+      ],
+      "likes": 11652,
+      "comments": 22,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DY4HcvWRoSH/",
+          "post_type": "reel",
+          "likes": 11652,
+          "comments": 22
+        }
+      ]
+    },
+    {
+      "id": "r203",
+      "name": "鴉片粉圓",
+      "address": "台北市中正區羅斯福路四段52巷16弄4號",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.01446,
+      "lng": 121.53364,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$55",
+      "ig_url": "https://www.instagram.com/reel/DCJ6ZOySwRG/",
+      "post_type": "reel",
+      "summary": "公館宵夜粉圓冰，粉圓Q彈不甜，平均$55，捷運公館站附近。",
+      "top_reviews": [
+        "粉圓Q彈不甜，公館宵夜好選擇",
+        "有人問營業時間不固定"
+      ],
+      "likes": 6340,
+      "comments": 35,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DCJ6ZOySwRG/",
+          "post_type": "reel",
+          "likes": 6340,
+          "comments": 35
+        }
+      ]
+    },
+    {
+      "id": "r204",
+      "name": "肉的長谷川（誠品南西店）",
+      "address": "台北市中山區南京西路14號B1",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.05243,
+      "lng": 121.52066,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DXjF3i_iXGg/",
+      "post_type": "reel",
+      "summary": "誠品南西B1日本鐵板漢堡排，100%純牛漢堡排肉香足保有肉汁，可加洋蔥醬、蓄熱石自調熟度。",
+      "top_reviews": [
+        "100%純牛漢堡排、可用蓄熱石調熟度",
+        "有人說肉沒那麼厚、普通不用特地去"
+      ],
+      "likes": 5121,
+      "comments": 45,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DXjF3i_iXGg/",
+          "post_type": "reel",
+          "likes": 5121,
+          "comments": 45
+        }
+      ]
+    },
+    {
+      "id": "r205",
+      "name": "咖啡瑪榭（中山店）",
+      "address": "台北市中山區中山北路二段16巷15號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.05319,
+      "lng": 121.52126,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$290",
+      "ig_url": "https://www.instagram.com/reel/DIYh9V4Sakq/",
+      "post_type": "reel",
+      "summary": "中山站咖啡廳，會開花的抹茶狂想曲$290，內是抹茶蛋糕搭抹茶淋醬與白巧克力，需預約才吃得到。",
+      "top_reviews": [
+        "會開花的抹茶狂想曲很療癒，要預約",
+        "吃過的人說還不錯"
+      ],
+      "likes": 29084,
+      "comments": 84,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DIYh9V4Sakq/",
+          "post_type": "reel",
+          "likes": 29084,
+          "comments": 84
+        }
+      ]
+    },
+    {
+      "id": "r206",
+      "name": "小小麥台北南西店",
+      "address": "台北市大同區南京西路338號1樓",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05382,
+      "lng": 121.51243,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$199起",
+      "ig_url": "https://www.instagram.com/reel/DXWpwumCaaH/",
+      "post_type": "reel",
+      "summary": "台北南西日式小餐館，招牌麻奶明太子烏龍麵$199、蒜奶蝦蝦烏龍拌麵、烤串、昭和布丁。",
+      "top_reviews": [
+        "麻奶明太子烏龍麵是招牌，烤串也受好評",
+        "有人說普又貴又吵，也有人說不好吃"
+      ],
+      "likes": 94269,
+      "comments": 143,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DXWpwumCaaH/",
+          "post_type": "reel",
+          "likes": 94269,
+          "comments": 143
+        }
+      ]
+    },
+    {
+      "id": "r207",
+      "name": "新丼",
+      "address": "台北市大同區長安西路66號1F",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05021,
+      "lng": 121.51964,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DXL9QcAE7bN/",
+      "post_type": "reel",
+      "summary": "中山站浮誇平價丼飯，火山起司熔岩丼、韓美新丼、巧克力豬排丼，內用白飯湯品飲料無限供應。",
+      "top_reviews": [
+        "火山起司熔岩丼、巧克力豬排丼很浮誇",
+        "內用白飯湯品飲料無限供應"
+      ],
+      "likes": 10734,
+      "comments": 115,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DXL9QcAE7bN/",
+          "post_type": "reel",
+          "likes": 10734,
+          "comments": 115
+        }
+      ]
+    },
+    {
+      "id": "r208",
+      "name": "青沐（中山店）",
+      "address": "台北市大同區南京西路18巷6弄",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05204,
+      "lng": 121.51979,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DYHcE3OyLcr/",
+      "post_type": "reel",
+      "summary": "青沐中山店，中山站1號出口走路三分鐘；南洋檸檬海鮮麵、日式那不勒斯雞肉麵、煙燻鮭魚酪梨沙拉、焦糖烤布丁受好評。",
+      "top_reviews": [
+        "南洋檸檬海鮮麵、濃湯、焦糖烤布丁受好評",
+        "中山站1號出口走路三分鐘很方便"
+      ],
+      "likes": 24187,
+      "comments": 51,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DYHcE3OyLcr/",
+          "post_type": "reel",
+          "likes": 24187,
+          "comments": 51
+        }
+      ]
+    },
+    {
+      "id": "r209",
+      "name": "GLÖ FROYO 自助式優格冰淇淋（中山店）",
+      "address": "台北市大同區南京西路16號B1",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.0525,
+      "lng": 121.52033,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$0.8/克",
+      "ig_url": "https://www.instagram.com/reel/DX9CA8DSWn0/",
+      "post_type": "reel",
+      "summary": "中山站自助式優格冰淇淋，5種口味、30多種配料自己加，秤重0.8元/克。",
+      "top_reviews": [
+        "秤重計價0.8元/克，配料30多種",
+        "有人說好吃但好貴"
+      ],
+      "likes": 13289,
+      "comments": 59,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DX9CA8DSWn0/",
+          "post_type": "reel",
+          "likes": 13289,
+          "comments": 59
+        }
+      ]
+    },
+    {
+      "id": "r210",
+      "name": "蕨咖啡",
+      "address": "台北市中山區合江街83巷12號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.05907,
+      "lng": 121.53985,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$140-200",
+      "ig_url": "https://www.instagram.com/reel/DYCAyY3Trni/",
+      "post_type": "reel",
+      "summary": "藏在花店裡的咖啡廳，有薩摩耶店狗可撸；橙汁美式$160、拿鐵$140、布丁$150，奶油香菇雞肉餐包受推，低消$200須含飲料。",
+      "top_reviews": [
+        "藏在花店裡的咖啡廳，薩摩耶店狗可撸",
+        "布丁有蛋香、奶油香菇雞肉餐包受推"
+      ],
+      "likes": 12337,
+      "comments": 51,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DYCAyY3Trni/",
+          "post_type": "reel",
+          "likes": 12337,
+          "comments": 51
+        }
+      ]
+    },
+    {
+      "id": "r211",
+      "name": "大稻埕貴賓",
+      "address": "台北市大同區迪化街一段302號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.06151,
+      "lng": 121.50919,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$200起",
+      "ig_url": "https://www.instagram.com/reel/DVTDaNdkQC4/",
+      "post_type": "reel",
+      "summary": "大稻埕咖啡廳，兩隻大貴賓店長超親人，老闆會幫忙調位置拍照；義大利麵和茶不錯，平日低消$200、假日$300。",
+      "top_reviews": [
+        "兩隻大貴賓店長超親人",
+        "義大利麵和茶不錯，低消平日$200"
+      ],
+      "likes": 21087,
+      "comments": 46,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DVTDaNdkQC4/",
+          "post_type": "reel",
+          "likes": 21087,
+          "comments": 46
+        }
+      ]
+    },
+    {
+      "id": "r212",
+      "name": "晒渡咖啡 saiducafe",
+      "address": "新北市新店區北新路二段121巷17號1樓",
+      "district": "新店區",
+      "city": "新北市",
+      "lat": 24.97467,
+      "lng": 121.54208,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$130-150",
+      "ig_url": "https://www.instagram.com/reel/DEmz_wpBcZX/",
+      "post_type": "reel",
+      "summary": "新店貓咪咖啡廳，3隻布偶貓在獨立空間，怕貓也能去；黑糖拿鐵$130、焙茶巴斯克$150，不限時、寵物友善。",
+      "top_reviews": [
+        "3隻布偶貓在獨立空間，怕貓也能去",
+        "黑糖拿鐵、焙茶巴斯克好吃；假日甜點很快賣完"
+      ],
+      "likes": 16708,
+      "comments": 38,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DEmz_wpBcZX/",
+          "post_type": "reel",
+          "likes": 16708,
+          "comments": 38
+        }
+      ]
+    },
+    {
+      "id": "r213",
+      "name": "海蛤蝦蝦海（三創店）",
+      "address": "台北市中正區八德路一段35號（三創店）",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.04415,
+      "lng": 121.53152,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$699起",
+      "ig_url": "https://www.threads.com/@martinispig/post/DYwbRnIkrQ6",
+      "post_type": "post",
+      "summary": "火鍋加生魚片吃到飽$699起，三創店；Threads分享，未查到留言數。",
+      "top_reviews": [],
+      "likes": null,
+      "comments": null,
+      "sources": [
+        {
+          "ig_url": "https://www.threads.com/@martinispig/post/DYwbRnIkrQ6",
+          "post_type": "post",
+          "likes": null,
+          "comments": null
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "u001",
+      "linked_restaurant_id": "r020",
+      "name": "必勝客",
+      "is_unnamed": false,
+      "reason": "無確切地址可定位（多家分店，未指明分店）",
+      "city": null,
+      "district": null,
+      "ig_url": "https://www.instagram.com/p/DbIAqugE_pb/",
+      "summary": "必勝客限時優惠，大比薩特價199元，加價69元可升級芝心餅皮。",
+      "default_query": "必勝客 台灣"
+    },
+    {
+      "id": "u002",
+      "linked_restaurant_id": null,
+      "name": "無名三重爆餡甜甜圈",
+      "is_unnamed": true,
+      "reason": "無店名（僅知三重新北市爆餡甜甜圈，需線上預訂）",
+      "city": "新北市",
+      "district": "三重區",
+      "ig_url": "https://www.instagram.com/reel/DL2VyUtzQMp/",
+      "summary": "三重爆餡甜甜圈店，十種口味可線上預訂免排隊，開心果與榴槤口味受矚目。",
+      "default_query": "新北市三重區 爆餡甜甜圈"
+    }
+  ]
+}
