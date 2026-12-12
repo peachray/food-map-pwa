@@ -100,11 +100,66 @@ export default function NavigationPanel({
   onTabChange,
 }: NavigationPanelProps) {
   const [internalTab, setInternalTab] = useState<NavTabKey>("steps");
+  // Issue #1：沿途／終點附近餐廳分類篩選
+  const [categoryFilter, setCategoryFilter] = useState<string>("全部");
+  const alongCategories = Array.from(
+    new Set(radarRestaurants.flatMap(({ restaurant }) => restaurant.types))
+  );
+  const destCategories = Array.from(
+    new Set(destRadarRestaurants.flatMap(({ restaurant }) => restaurant.types))
+  );
+  const filteredRadarRestaurants =
+    categoryFilter === "全部"
+      ? radarRestaurants
+      : radarRestaurants.filter(({ restaurant }) => restaurant.types.includes(categoryFilter));
+  const filteredDestRadarRestaurants =
+    categoryFilter === "全部"
+      ? destRadarRestaurants
+      : destRadarRestaurants.filter(({ restaurant }) => restaurant.types.includes(categoryFilter));
   const activeTab = controlledTab ?? internalTab;
   const setTab = (tab: NavTabKey) => {
     setInternalTab(tab);
     onTabChange?.(tab);
   };
+
+  const renderCategoryFilter = (categories: string[], accent: "amber" | "emerald") =>
+    categories.length > 1 ? (
+      <div className="flex gap-1 overflow-x-auto pb-0.5 no-scrollbar" aria-label="餐廳分類篩選">
+        {["全部", ...categories].map((cat) => (
+          <button
+            key={cat}
+            type="button"
+            onClick={() => setCategoryFilter(cat)}
+            className={`shrink-0 rounded-full px-2.5 py-1 text-[11px] font-bold transition ${
+              categoryFilter === cat
+                ? accent === "amber"
+                  ? "bg-orange-600 text-white"
+                  : "bg-emerald-600 text-white"
+                : "bg-white text-stone-600 border border-stone-200 hover:bg-stone-50"
+            }`}
+          >
+            {cat}
+          </button>
+        ))}
+      </div>
+    ) : null;
+
+  const renderCategoryChips = (restaurant: Restaurant, accent: "amber" | "emerald") => (
+    <div className="mt-1 flex flex-wrap gap-1">
+      {restaurant.types.map((type) => (
+        <span
+          key={type}
+          className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
+            accent === "amber"
+              ? "bg-orange-100 text-orange-800"
+              : "bg-emerald-100 text-emerald-800"
+          }`}
+        >
+          {type}
+        </span>
+      ))}
+    </div>
+  );
 
   const externalGmapsUrl = buildGoogleMapsNavUrl(
     origin,
@@ -421,16 +476,17 @@ export default function NavigationPanel({
           <div className="space-y-2">
             <div className="flex items-center gap-1.5 text-xs font-bold text-amber-950">
               <Radar className="h-4 w-4 text-orange-600" />
-              沿途順路美食（路線 1 公里內 · {radarRestaurants.length} 間）
+              沿途順路美食（路線 1 公里內 · {filteredRadarRestaurants.length} / {radarRestaurants.length} 間）
             </div>
+            {renderCategoryFilter(alongCategories, "amber")}
 
-            {radarRestaurants.length === 0 ? (
+            {filteredRadarRestaurants.length === 0 ? (
               <div className="rounded-xl border border-stone-200 bg-stone-50 p-4 text-center text-xs text-stone-500">
-                目前這條路線 1 公里內沒有你儲存過的餐廳。
+                {categoryFilter === "全部" ? "目前這條路線 1 公里內沒有你儲存過的餐廳。" : `沿途沒有「${categoryFilter}」分類的餐廳，換個分類看看。`}
               </div>
             ) : (
               <div className="space-y-1.5">
-                {radarRestaurants.map(({ restaurant, distanceToRouteMeters }) => (
+                {filteredRadarRestaurants.map(({ restaurant, distanceToRouteMeters }) => (
                   <div
                     key={restaurant.id}
                     className="flex items-center justify-between gap-2 rounded-xl border border-amber-200 bg-amber-50/50 px-3 py-2 text-xs"
@@ -442,9 +498,10 @@ export default function NavigationPanel({
                     >
                       <div className="truncate font-bold text-stone-900">{restaurant.name}</div>
                       <div className="text-[11px] text-stone-600">
-                        距路線 {formatDistance(distanceToRouteMeters)} · {restaurant.types.join(" / ")}
+                        距路線 {formatDistance(distanceToRouteMeters)}
                         {restaurant.price ? ` · ${restaurant.price}` : ""}
                       </div>
+                      {renderCategoryChips(restaurant, "amber")}
                     </button>
                     {mode !== "transit" && (
                       <button
@@ -468,16 +525,17 @@ export default function NavigationPanel({
           <div className="space-y-2">
             <div className="flex items-center gap-1.5 text-xs font-bold text-emerald-950">
               <Compass className="h-4 w-4 text-emerald-600" />
-              終點附近美食（距「{destination.label}」1.5 公里內 · {destRadarRestaurants.length} 間）
+              終點附近美食（距「{destination.label}」1.5 公里內 · {filteredDestRadarRestaurants.length} / {destRadarRestaurants.length} 間）
             </div>
+            {renderCategoryFilter(destCategories, "emerald")}
 
-            {destRadarRestaurants.length === 0 ? (
+            {filteredDestRadarRestaurants.length === 0 ? (
               <div className="rounded-xl border border-stone-200 bg-stone-50 p-4 text-center text-xs text-stone-500">
-                終點「{destination.label}」周邊 1.5 公里內沒有你儲存過的餐廳。
+                {categoryFilter === "全部" ? `終點「${destination.label}」周邊 1.5 公里內沒有你儲存過的餐廳。` : `終點附近沒有「${categoryFilter}」分類的餐廳，換個分類看看。`}
               </div>
             ) : (
               <div className="space-y-1.5">
-                {destRadarRestaurants.map(({ restaurant, distanceToDestMeters }) => (
+                {filteredDestRadarRestaurants.map(({ restaurant, distanceToDestMeters }) => (
                   <div
                     key={restaurant.id}
                     className="flex items-center justify-between gap-2 rounded-xl border border-emerald-200 bg-emerald-50/40 px-3 py-2 text-xs"
@@ -489,9 +547,10 @@ export default function NavigationPanel({
                     >
                       <div className="truncate font-bold text-stone-900">{restaurant.name}</div>
                       <div className="text-[11px] text-stone-600">
-                        距終點 {formatDistance(distanceToDestMeters)} · {restaurant.types.join(" / ")}
+                        距終點 {formatDistance(distanceToDestMeters)}
                         {restaurant.price ? ` · ${restaurant.price}` : ""}
                       </div>
+                      {renderCategoryChips(restaurant, "emerald")}
                       {restaurant.summary && (
                         <div className="mt-0.5 line-clamp-1 text-[11px] text-stone-500">
                           {restaurant.summary}
