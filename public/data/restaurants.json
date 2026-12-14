@@ -1,6 +1,6 @@
 {
   "version": "v17-native-pwa",
-  "total": 217,
+  "total": 216,
   "restaurants": [
     {
       "id": "r001",
@@ -255,11 +255,14 @@
       "types": [
         "甜點/咖啡"
       ],
-      "price": null,
+      "price": "$75-85",
       "ig_url": "https://www.instagram.com/p/Df3h9i-ohf6/",
       "post_type": "post",
-      "summary": "蛋塔專賣店推出快閃新品芝芝奶蓋蜂蜜麻吉蛋塔，並提供外送與當日預留服務。",
-      "top_reviews": [],
+      "summary": "中山站蛋塔專賣，9種口味當日現做，杜拜抹茶聖誕蛋塔$85、草莓起司$75、紅絲絨香草奶蓋$80；有座位區低消$100不限時，寵物友善。也曾推出芝芝奶蓋蜂蜜麻吉蛋塔快閃新品，可外送與當日預留。",
+      "top_reviews": [
+        "這家超好吃、真的很紅",
+        "塔皮感覺很酥，草莓起司受推"
+      ],
       "likes": 2856,
       "comments": 3,
       "sources": [
@@ -268,6 +271,12 @@
           "post_type": "post",
           "likes": 2856,
           "comments": 3
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DgzXGupMYSD/",
+          "post_type": "reel",
+          "likes": 5534,
+          "comments": 11
         }
       ]
     },
@@ -6625,37 +6634,6 @@
           "post_type": "post",
           "likes": null,
           "comments": null
-        }
-      ]
-    },
-    {
-      "id": "r214",
-      "name": "Tart Club 蛋塔俱樂部",
-      "address": "台北市大同區承德路二段53巷13號",
-      "district": "大同區",
-      "city": "台北市",
-      "lat": 25.05536,
-      "lng": 121.51895,
-      "confidence": "high",
-      "types": [
-        "甜點/咖啡"
-      ],
-      "price": "$75-85",
-      "ig_url": "https://www.instagram.com/reel/DgzXGupMYSD/",
-      "post_type": "reel",
-      "summary": "中山站蛋塔專賣，9種口味當日現做，杜拜抹茶聖誕蛋塔$85、草莓起司$75、紅絲絨香草奶蓋$80；有座位區低消$100不限時，寵物友善。",
-      "top_reviews": [
-        "這家超好吃、真的很紅",
-        "塔皮感覺很酥，草莓起司受推"
-      ],
-      "likes": 5534,
-      "comments": 11,
-      "sources": [
-        {
-          "ig_url": "https://www.instagram.com/reel/DgzXGupMYSD/",
-          "post_type": "reel",
-          "likes": 5534,
-          "comments": 11
         }
       ]
     },
