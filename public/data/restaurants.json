@@ -1,6 +1,6 @@
 {
   "version": "v17-native-pwa",
-  "total": 213,
+  "total": 217,
   "restaurants": [
     {
       "id": "r001",
@@ -3146,7 +3146,7 @@
         "燒肉/牛排"
       ],
       "price": "$296",
-      "ig_url": "https://www.threads.com/@mei613mei/post/DgaskzjgMec",
+      "ig_url": "https://www.threads.com/t/DgaskzjgMec",
       "post_type": "post",
       "summary": "平日午296晚359燒肉吃到飽",
       "top_reviews": [
@@ -3158,7 +3158,7 @@
       "comments": null,
       "sources": [
         {
-          "ig_url": "https://www.threads.com/@mei613mei/post/DgaskzjgMec",
+          "ig_url": "https://www.threads.com/t/DgaskzjgMec",
           "post_type": "post",
           "likes": 219,
           "comments": null
@@ -6613,7 +6613,7 @@
         "火鍋"
       ],
       "price": "$699起",
-      "ig_url": "https://www.threads.com/@martinispig/post/DYwbRnIkrQ6",
+      "ig_url": "https://www.threads.com/t/DYwbRnIkrQ6",
       "post_type": "post",
       "summary": "火鍋加生魚片吃到飽$699起，三創店；Threads分享，未查到留言數。",
       "top_reviews": [],
@@ -6621,10 +6621,135 @@
       "comments": null,
       "sources": [
         {
-          "ig_url": "https://www.threads.com/@martinispig/post/DYwbRnIkrQ6",
+          "ig_url": "https://www.threads.com/t/DYwbRnIkrQ6",
           "post_type": "post",
           "likes": null,
           "comments": null
+        }
+      ]
+    },
+    {
+      "id": "r214",
+      "name": "Tart Club 蛋塔俱樂部",
+      "address": "台北市大同區承德路二段53巷13號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05536,
+      "lng": 121.51895,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$75-85",
+      "ig_url": "https://www.instagram.com/reel/DgzXGupMYSD/",
+      "post_type": "reel",
+      "summary": "中山站蛋塔專賣，9種口味當日現做，杜拜抹茶聖誕蛋塔$85、草莓起司$75、紅絲絨香草奶蓋$80；有座位區低消$100不限時，寵物友善。",
+      "top_reviews": [
+        "這家超好吃、真的很紅",
+        "塔皮感覺很酥，草莓起司受推"
+      ],
+      "likes": 5534,
+      "comments": 11,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgzXGupMYSD/",
+          "post_type": "reel",
+          "likes": 5534,
+          "comments": 11
+        }
+      ]
+    },
+    {
+      "id": "r215",
+      "name": "炒湘湘（微風信義店）",
+      "address": "臺北市信義區忠孝東路五段68號4樓",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.03856,
+      "lng": 121.56735,
+      "confidence": "high",
+      "types": [
+        "其他"
+      ],
+      "price": "$98甜點吃到飽加購",
+      "ig_url": "https://www.instagram.com/reel/Dgy0MR4NDJY/",
+      "post_type": "reel",
+      "summary": "湖南湘菜，18秒爆炒鮮牛肉、炒糖紅燒肉、牛二哥蜜汁富貴雙方；微風信義店內用加$98享地瓜米飯與雪花冰、豆花、燒麻糬無限續。",
+      "top_reviews": [
+        "湘菜後甜品無限續很吸引，想嗑三碗飯再續冰",
+        "生意很好，應該擠爆"
+      ],
+      "likes": 3197,
+      "comments": 68,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dgy0MR4NDJY/",
+          "post_type": "reel",
+          "likes": 3197,
+          "comments": 68
+        }
+      ]
+    },
+    {
+      "id": "r216",
+      "name": "打爆豬韓式燒肉吃到飽（桃園中壢店）",
+      "address": "桃園市中壢區正義里中山東路一段332-8號",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 24.95451,
+      "lng": 121.23597,
+      "confidence": "high",
+      "types": [
+        "韓式",
+        "火鍋"
+      ],
+      "price": "$399起",
+      "ig_url": "https://www.instagram.com/reel/Dg48juBP7Cj/",
+      "post_type": "reel",
+      "summary": "韓式燒肉火鍋兩吃吃到飽，十幾種肉品與自助吧無限取用，平日午餐$399+10%、晚餐與假日$439+10%，用餐100分鐘。",
+      "top_reviews": [
+        "食材還ok，用具清潔要加強"
+      ],
+      "likes": 1279,
+      "comments": 3,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dg48juBP7Cj/",
+          "post_type": "reel",
+          "likes": 1279,
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "id": "r217",
+      "name": "嵐山熟成牛かつ專売（北屯昌平店）",
+      "address": "台中市北屯區昌平路二段12-15巷60號",
+      "district": "北屯區",
+      "city": "台中市",
+      "lat": 24.19203,
+      "lng": 120.68304,
+      "confidence": "high",
+      "types": [
+        "日式",
+        "燒肉/牛排"
+      ],
+      "price": "$399起",
+      "ig_url": "https://www.instagram.com/reel/DguRKz4qsX5/",
+      "post_type": "reel",
+      "summary": "日式炸牛排，平日商業午餐$399（原價$580）三選一，白飯、味噌湯、高麗菜絲無限續；招牌炸霜降紐約客與嵐山燒肉盛合。其他分店：西區健行、西屯青海、南屯大墩。",
+      "top_reviews": [
+        "商午很可以，肉量堆成一座小山",
+        "愛店、好久沒回訪"
+      ],
+      "likes": 921,
+      "comments": 21,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DguRKz4qsX5/",
+          "post_type": "reel",
+          "likes": 921,
+          "comments": 21
         }
       ]
     }
@@ -6653,6 +6778,42 @@
       "ig_url": "https://www.instagram.com/reel/DL2VyUtzQMp/",
       "summary": "三重爆餡甜甜圈店，十種口味可線上預訂免排隊，開心果與榴槤口味受矚目。",
       "default_query": "新北市三重區 爆餡甜甜圈"
+    },
+    {
+      "id": "u003",
+      "linked_restaurant_id": null,
+      "name": "林口龜山吃到飽（店名未確認）",
+      "is_unnamed": false,
+      "reason": "脆文未寫店名，僅知林口龜山一帶，無法定位",
+      "city": null,
+      "district": null,
+      "ig_url": "https://www.threads.com/t/DgzBE7SkqOd",
+      "summary": "肉類吃到飽，加價$100哈根達斯無限吃；留言多負評：送餐慢、肉質普通、用餐90分鐘很趕。",
+      "default_query": "林口龜山吃到飽（店名未確認）"
+    },
+    {
+      "id": "u004",
+      "linked_restaurant_id": null,
+      "name": "圓圓古早味蛋糕",
+      "is_unnamed": false,
+      "reason": "脆文未指明分店（淡水、板橋國慶、館前等多家），無法確認是哪間",
+      "city": null,
+      "district": null,
+      "ig_url": "https://www.threads.com/t/Dg2KCtYEpW1",
+      "summary": "古早味蛋糕，巧克力爆漿、起司加巧克力雙拼受推；留言說巧克力要等、假日才有特殊口味。",
+      "default_query": "圓圓古早味蛋糕"
+    },
+    {
+      "id": "u005",
+      "linked_restaurant_id": null,
+      "name": "未確認店名的85元酥皮甜點",
+      "is_unnamed": false,
+      "reason": "脆文未寫店名與地點，無法定位",
+      "city": null,
+      "district": null,
+      "ig_url": "https://www.threads.com/t/Dg2ZApxk9hu",
+      "summary": "外皮脆脆微苦、內餡不會很甜，一個$85，熱的更好吃。",
+      "default_query": "未確認店名的85元酥皮甜點"
     }
   ]
 }
