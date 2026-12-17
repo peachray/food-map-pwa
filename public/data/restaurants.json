@@ -1,6 +1,6 @@
 {
   "version": "v17-native-pwa",
-  "total": 216,
+  "total": 232,
   "restaurants": [
     {
       "id": "r001",
@@ -6730,6 +6730,503 @@
           "comments": 21
         }
       ]
+    },
+    {
+      "id": "r218",
+      "name": "尚雯早午餐",
+      "address": "台北市大同區長安西路231號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05209,
+      "lng": 121.51219,
+      "confidence": "high",
+      "types": [
+        "早午餐",
+        "台式/小吃"
+      ],
+      "price": "$90",
+      "ig_url": "https://www.instagram.com/reel/Dg5IEGrsh4F/",
+      "post_type": "reel",
+      "summary": "巨無霸三人份日式炒麵只要90元，台式加日式鹹甜口味，肉片、海鮮、蔬菜與太陽蛋份量澎湃；北門站／台北車站之間。",
+      "top_reviews": [
+        "90元三人份太划算",
+        "吃過份量多超飽，醬偏甜、加辣椒好吃"
+      ],
+      "likes": 6465,
+      "comments": 47,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dg5IEGrsh4F/",
+          "post_type": "reel",
+          "likes": 6465,
+          "comments": 47
+        }
+      ]
+    },
+    {
+      "id": "r219",
+      "name": "椒心苑麻辣鍋",
+      "address": "台北市中山區南京東路三段22號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.05178,
+      "lng": 121.53777,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$798+10%起",
+      "ig_url": "https://www.threads.com/t/Dg9DwlrDmNN",
+      "post_type": "threads",
+      "summary": "南京復興麻辣鍋吃到飽，14種肉品輪流涮、鴨血無限續；平日午餐$798+10%、晚餐與假日$898+10%。",
+      "top_reviews": [
+        "一上桌整桌鋪滿，14種肉輪流涮"
+      ],
+      "likes": 29,
+      "comments": 2,
+      "sources": [
+        {
+          "ig_url": "https://www.threads.com/t/Dg9DwlrDmNN",
+          "post_type": "threads",
+          "likes": 29,
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "id": "r220",
+      "name": "茄子咖哩（南港店）",
+      "address": "臺北市南港區忠孝東路七段369號C棟9樓",
+      "district": "南港區",
+      "city": "台北市",
+      "lat": 25.05268,
+      "lng": 121.60723,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$310起",
+      "ig_url": "https://www.instagram.com/reel/Dg9DJJGSSeN/",
+      "post_type": "reel",
+      "summary": "開了30年的日式歐風咖哩，奶油飯可續、辣度1～5級；牛肉咖哩$310、藍帶豬排咖哩$320，加蛋包$70。",
+      "top_reviews": [
+        "台北最愛的咖哩，吃了26年",
+        "能屹立30年一定有厲害之處"
+      ],
+      "likes": 216,
+      "comments": 17,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dg9DJJGSSeN/",
+          "post_type": "reel",
+          "likes": 216,
+          "comments": 17
+        }
+      ]
+    },
+    {
+      "id": "r221",
+      "name": "好咖 Thai",
+      "address": "桃園市中壢區中北路19號",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 24.95594,
+      "lng": 121.23605,
+      "confidence": "high",
+      "types": [
+        "其他",
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Dg-Lgems827/",
+      "post_type": "reel",
+      "summary": "中壢泰式料理，泰銷魂主廚饗宴雙人餐一次吃8道招牌，必點巨大烤河蝦、Siam咖哩蟹肉飯與草莓布丁冰酥；中午常客滿。",
+      "top_reviews": [
+        "這家超好吃",
+        "草莓冰酥好想吃"
+      ],
+      "likes": null,
+      "comments": 10,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dg-Lgems827/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 10
+        }
+      ]
+    },
+    {
+      "id": "r222",
+      "name": "玉門關以西 − 新疆手工奶皮優格",
+      "address": "臺北市大同區迪化街一段316號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.06184,
+      "lng": 121.50916,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$110",
+      "ig_url": "https://www.threads.com/t/Dg_yju0kUis",
+      "post_type": "threads",
+      "summary": "新疆手工奶皮優格，優格乳酪麵包$110/個，內餡是綿密微甜的乾噎優格而非奶油。",
+      "top_reviews": [
+        "奶皮優格超爆好吃",
+        "滿滿的優格，驚為天人"
+      ],
+      "likes": 1657,
+      "comments": 47,
+      "sources": [
+        {
+          "ig_url": "https://www.threads.com/t/Dg_yju0kUis",
+          "post_type": "threads",
+          "likes": 1657,
+          "comments": 47
+        }
+      ]
+    },
+    {
+      "id": "r223",
+      "name": "老吳商行（青埔店）",
+      "address": "桃園市大園區領航北路三段213號",
+      "district": "大園區",
+      "city": "桃園市",
+      "lat": 25.01776,
+      "lng": 121.21273,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$369起",
+      "ig_url": "https://www.instagram.com/reel/DhAPwp9RCTQ/",
+      "post_type": "reel",
+      "summary": "火鍋最低$369起，熱炒等級自助吧吃到飽；加$29有兩大塊紅燒肉飯，平日商業午餐肉盤免費升級。另有桃園店。",
+      "top_reviews": [
+        "369還有熱炒自助吧，CP值太扯",
+        "超便宜"
+      ],
+      "likes": null,
+      "comments": 8,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhAPwp9RCTQ/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 8
+        }
+      ]
+    },
+    {
+      "id": "r224",
+      "name": "老吳商行（桃園店）",
+      "address": "桃園市桃園區藝文一街80號2樓",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 25.01596,
+      "lng": 121.30063,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$369起",
+      "ig_url": "https://www.instagram.com/reel/DhAPwp9RCTQ/",
+      "post_type": "reel",
+      "summary": "火鍋最低$369起，熱炒等級自助吧吃到飽；加$29有兩大塊紅燒肉飯，平日商業午餐肉盤免費升級。另有青埔店。",
+      "top_reviews": [
+        "369還有熱炒自助吧，CP值太扯",
+        "超便宜"
+      ],
+      "likes": null,
+      "comments": 8,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhAPwp9RCTQ/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 8
+        }
+      ]
+    },
+    {
+      "id": "r225",
+      "name": "很牛炭燒牛排（台北東興店）",
+      "address": "臺北市松山區東興路18號",
+      "district": "松山區",
+      "city": "台北市",
+      "lat": 25.0493,
+      "lng": 121.56534,
+      "confidence": "high",
+      "types": [
+        "燒肉/牛排"
+      ],
+      "price": "$499起",
+      "ig_url": "https://www.instagram.com/reel/DhATtp-xvEW/",
+      "post_type": "reel",
+      "summary": "炭燒牛排$499起，內用湯品、飲料、冰淇淋、麵包無限吃；安格斯丹佛牛排$699、熟齡肋眼$1099。",
+      "top_reviews": [
+        "499元起炭燒牛排加自助吧無限吃太划算",
+        "肉好厚、湯料很多"
+      ],
+      "likes": 100,
+      "comments": 24,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhATtp-xvEW/",
+          "post_type": "reel",
+          "likes": 100,
+          "comments": 24
+        }
+      ]
+    },
+    {
+      "id": "r226",
+      "name": "SHUU Dessert（微風信義快閃店）",
+      "address": "臺北市信義區忠孝東路五段68號B1",
+      "district": "信義區",
+      "city": "台北市",
+      "lat": 25.03856,
+      "lng": 121.56735,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Dg_qMVxAS9H/",
+      "post_type": "reel",
+      "summary": "永和美式甜點SHUU在微風信義B1快閃三個月（2026-12-17掃描時進行中），厚切紐約起司蛋糕、胡蘿蔔蛋糕與烤箱造型禮盒；消費滿$500可體驗匹克球遊戲。",
+      "top_reviews": [
+        "他們家好吃，巧克力蛋糕跟軟餅乾很讚",
+        "胡蘿蔔蛋糕好特別"
+      ],
+      "likes": 204,
+      "comments": 24,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dg_qMVxAS9H/",
+          "post_type": "reel",
+          "likes": 204,
+          "comments": 24
+        }
+      ]
+    },
+    {
+      "id": "r227",
+      "name": "饗板平價鐵板燒",
+      "address": "新北市新莊區民安西路260號1樓",
+      "district": "新莊區",
+      "city": "新北市",
+      "lat": 25.01345,
+      "lng": 121.42585,
+      "confidence": "medium",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$439起",
+      "ig_url": "https://www.instagram.com/reel/DguOSufopo8/",
+      "post_type": "reel",
+      "summary": "新莊鐵板燒吃到飽，輕量版$439、豪華版$639，板腱牛、雞腿排、鮭魚等任吃，限時90分鐘；必點雞腿排與鱈魚。留言評價兩極。",
+      "top_reviews": [
+        "老闆很佛心",
+        "有留言說老闆態度差、東西難吃，評價兩極"
+      ],
+      "likes": 1515,
+      "comments": 26,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DguOSufopo8/",
+          "post_type": "reel",
+          "likes": 1515,
+          "comments": 26
+        }
+      ]
+    },
+    {
+      "id": "r228",
+      "name": "布泥黑糖粉粿剉冰",
+      "address": "新北市新莊區四維路152巷4號",
+      "district": "新莊區",
+      "city": "新北市",
+      "lat": 25.02299,
+      "lng": 121.42268,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡",
+        "台式/小吃"
+      ],
+      "price": "$60起",
+      "ig_url": "https://www.instagram.com/reel/De3wbVlAKCr/",
+      "post_type": "reel",
+      "summary": "新莊四維市場旁、無極天宮旁的冰店，招牌豆花冰山$70、古早味綜合冰$60、哈密瓜雪花冰$100，配料手工製作。",
+      "top_reviews": [
+        "自製黑糖超香濃，黑糖粉粿手工製作每次必點",
+        "可續冰續糖水"
+      ],
+      "likes": 957,
+      "comments": 14,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/De3wbVlAKCr/",
+          "post_type": "reel",
+          "likes": 957,
+          "comments": 14
+        }
+      ]
+    },
+    {
+      "id": "r229",
+      "name": "腩朋友·極品牛腩（新莊店）",
+      "address": "新北市新莊區中和街214號",
+      "district": "新莊區",
+      "city": "新北市",
+      "lat": 25.05084,
+      "lng": 121.44805,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$140起",
+      "ig_url": "https://www.instagram.com/reel/DhARxbOAICz/",
+      "post_type": "reel",
+      "summary": "新莊榮富國小旁牛腩專賣，牛腩飯套餐$250、香辣牛腩拌麵$140、牛腩湯麵$160，營業至凌晨2點；留言對肉量與軟嫩度評價不一。",
+      "top_reviews": [
+        "牛腩拌麵很喜歡，肉很入味",
+        "有留言說肉偏硬、肉量不如影片"
+      ],
+      "likes": 1509,
+      "comments": 84,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhARxbOAICz/",
+          "post_type": "reel",
+          "likes": 1509,
+          "comments": 84
+        }
+      ]
+    },
+    {
+      "id": "r230",
+      "name": "DOUBLE SINGLE 2（西門街頭店）",
+      "address": "臺北市萬華區漢口街二段20巷5號",
+      "district": "萬華區",
+      "city": "台北市",
+      "lat": 25.04509,
+      "lng": 121.50807,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": "$170起",
+      "ig_url": "https://www.instagram.com/reel/DgeJvk4yiix/",
+      "post_type": "reel",
+      "summary": "中山人氣美式餐廳西門二店，獲500盤的優格酸奶炸雞$260、手工寬扁麵義大利麵、二店限定10吋雙拼Pizza$320；低消不限飲料，建議訂位。",
+      "top_reviews": [
+        "炸雞很好吃、多汁",
+        "這家超級好吃，義大利麵也好吃"
+      ],
+      "likes": 420,
+      "comments": 30,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgeJvk4yiix/",
+          "post_type": "reel",
+          "likes": 420,
+          "comments": 30
+        }
+      ]
+    },
+    {
+      "id": "r231",
+      "name": "三塊鬆餅 SA DAY",
+      "address": "臺中市西屯區漢成六街51號",
+      "district": "西屯區",
+      "city": "台中市",
+      "lat": 24.17148,
+      "lng": 120.6648,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$85起",
+      "ig_url": "https://www.instagram.com/reel/DgwJ-0JBzuk/",
+      "post_type": "reel",
+      "summary": "台中舒芙蕾，原味鬆餅3塊$85、綠葡萄乳酪舒芙蕾$220、荷蘭醬培根蛋舒芙蕾$240；週二休。",
+      "top_reviews": [
+        "舒芙蕾價格很可以、超療癒",
+        "很好吃，也很喜歡這一間"
+      ],
+      "likes": 1765,
+      "comments": 24,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgwJ-0JBzuk/",
+          "post_type": "reel",
+          "likes": 1765,
+          "comments": 24
+        }
+      ]
+    },
+    {
+      "id": "r232",
+      "name": "香雞城（西門店）",
+      "address": "臺北市萬華區漢口街二段54-33號",
+      "district": "萬華區",
+      "city": "台北市",
+      "lat": 25.04581,
+      "lng": 121.50584,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DhBKC9hAc9D/",
+      "post_type": "reel",
+      "summary": "西門町炸雞飯，影片介紹約3公斤巨大化炸雞飯挑戰（50分鐘，失敗$1000、成功招待，活動至2027/1/10，依官方公告為準）。",
+      "top_reviews": [
+        "吃完有獎勵、吃不完有懲罰"
+      ],
+      "likes": 436,
+      "comments": 5,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhBKC9hAc9D/",
+          "post_type": "reel",
+          "likes": 436,
+          "comments": 5
+        }
+      ]
+    },
+    {
+      "id": "r233",
+      "name": "悦。市集",
+      "address": "新北市板橋區民權路88號2樓",
+      "district": "板橋區",
+      "city": "新北市",
+      "lat": 25.0113,
+      "lng": 121.46242,
+      "confidence": "high",
+      "types": [
+        "其他",
+        "燒肉/牛排"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DgeOq7-Tblh/",
+      "post_type": "reel",
+      "summary": "板橋希爾頓飯店2樓自助餐，爐烤牛排吃到飽。",
+      "top_reviews": [
+        "有留言質疑好吃程度，建議有信用卡優惠再去"
+      ],
+      "likes": 3931,
+      "comments": 7,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgeOq7-Tblh/",
+          "post_type": "reel",
+          "likes": 3931,
+          "comments": 7
+        }
+      ]
     }
   ],
   "unresolved": [
@@ -6792,6 +7289,30 @@
       "ig_url": "https://www.threads.com/t/Dg2ZApxk9hu",
       "summary": "外皮脆脆微苦、內餡不會很甜，一個$85，熱的更好吃。",
       "default_query": "未確認店名的85元酥皮甜點"
+    },
+    {
+      "id": "u006",
+      "linked_restaurant_id": null,
+      "name": "新莊深夜拉麵（店名未確認）",
+      "is_unnamed": false,
+      "reason": "脆文未寫店名，僅知新莊、只賣22:30-02:00，無法定位",
+      "city": "新北市",
+      "district": "新莊區",
+      "ig_url": "https://www.threads.com/t/Dg-atcKGExa",
+      "summary": "深夜辛口拉麵，每碗$200含飲料吧。",
+      "default_query": "新北市 新莊區 新莊深夜拉麵（店名未確認）"
+    },
+    {
+      "id": "u007",
+      "linked_restaurant_id": null,
+      "name": "達克炸雞",
+      "is_unnamed": false,
+      "reason": "貼文未指明分店（西門、板橋湳雅、樹林等多家），無法確認是哪間",
+      "city": null,
+      "district": null,
+      "ig_url": "https://www.instagram.com/reel/DhAOvQbS6Fl/",
+      "summary": "現炸炸雞配起司火雞麵，鱗片酥脆外皮、雞腿多汁，脆雞米花也是人氣必點。",
+      "default_query": "達克炸雞"
     }
   ]
 }
