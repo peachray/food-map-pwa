@@ -1,6 +1,6 @@
 {
   "version": "v17-native-pwa",
-  "total": 232,
+  "total": 239,
   "restaurants": [
     {
       "id": "r001",
@@ -3235,6 +3235,12 @@
           "post_type": "reel",
           "likes": 7349,
           "comments": 42
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/Dd59EDUpT1E/",
+          "post_type": "reel",
+          "likes": 26023,
+          "comments": 88
         }
       ]
     },
@@ -6076,6 +6082,12 @@
           "post_type": "reel",
           "likes": null,
           "comments": 20
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DhDOpYQR6As/",
+          "post_type": "reel",
+          "likes": 2198,
+          "comments": 32
         }
       ]
     },
@@ -7225,6 +7237,219 @@
           "post_type": "reel",
           "likes": 3931,
           "comments": 7
+        }
+      ]
+    },
+    {
+      "id": "r234",
+      "name": "姥姥燉肉懷舊餐盒",
+      "address": "高雄市苓雅區福德三路60號",
+      "district": "苓雅區",
+      "city": "高雄市",
+      "lat": 22.620293,
+      "lng": 120.328186,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/p/Dghw7-Qs_cc/",
+      "post_type": "post",
+      "summary": "苓雅區中式眷村菜小店，主打外帶也有內用；招牌姥姥燉肉盒餐以20多種中藥材燉煮、膠質豐富，爆汁豆乾與豉汁排骨拌麵也受推，手工蔥油餅非天天有；週四公休。",
+      "top_reviews": [
+        "留言評價保留：量不多偏貴、口味還行，CP值不高"
+      ],
+      "likes": 1616,
+      "comments": 2,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/p/Dghw7-Qs_cc/",
+          "post_type": "post",
+          "likes": 1616,
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "id": "r235",
+      "name": "熾焰美式炭烤牛排",
+      "address": "桃園市中壢區三民路一段423號",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 24.963002,
+      "lng": 121.201321,
+      "confidence": "high",
+      "types": [
+        "燒肉/牛排"
+      ],
+      "price": "$530起",
+      "ig_url": "https://www.instagram.com/reel/DhCw_ThCotR/",
+      "post_type": "reel",
+      "summary": "中壢美式原肉炭烤牛排，寵物友善可落地；21oz炭火肩胛牛排$530，老饕板腱軟嫩牛排$1.35/1g（通常300-350g），炸物拼盤$190、爆酥麵包$50。",
+      "top_reviews": [
+        "留言評價兩極，有人說很普通、夏天爆熱、好吃要碰運氣"
+      ],
+      "likes": 2326,
+      "comments": 20,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhCw_ThCotR/",
+          "post_type": "reel",
+          "likes": 2326,
+          "comments": 20
+        }
+      ]
+    },
+    {
+      "id": "r236",
+      "name": "陶花園輔大豬排",
+      "address": "新北市新莊區中正路514巷7號",
+      "district": "新莊區",
+      "city": "新北市",
+      "lat": 25.032771,
+      "lng": 121.433183,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DhIE2ZIh3It/",
+      "post_type": "reel",
+      "summary": "新莊輔大一帶豬排飯，三倍厚切比臉大豬排附三種配菜，白飯續加、紅茶喝到飽；店名由地址與電話對照地點資料確認。",
+      "top_reviews": [],
+      "likes": 152,
+      "comments": 0,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhIE2ZIh3It/",
+          "post_type": "reel",
+          "likes": 152,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "id": "r237",
+      "name": "爸媽睡了復古電玩喫茶",
+      "address": "臺北市大同區赤峰街49巷18號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.055686,
+      "lng": 121.520188,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "低消$200",
+      "ig_url": "https://www.instagram.com/reel/DcuwKL8ADh4/",
+      "post_type": "reel",
+      "summary": "中山站赤峰街復古電玩喫茶，邊吃邊打懷舊電玩；低消一人$200，餐點約$80-130，適合約會或朋友聚會。",
+      "top_reviews": [
+        "好懷舊復古、好愛",
+        "古早味點心是外面買得到的那種"
+      ],
+      "likes": 42953,
+      "comments": 40,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DcuwKL8ADh4/",
+          "post_type": "reel",
+          "likes": 42953,
+          "comments": 40
+        }
+      ]
+    },
+    {
+      "id": "r238",
+      "name": "大師兄銷魂麵舖（新莊宏匯PLUS店）",
+      "address": "新北市新莊區新北大道四段3號7樓",
+      "district": "新莊區",
+      "city": "新北市",
+      "lat": 25.059881,
+      "lng": 121.449559,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DhIepXnByUR/",
+      "post_type": "reel",
+      "summary": "新莊宏匯廣場7樓PLUS店，冬季限定青花椒海帶芽清燉半菜半肉湯（售完為止、湯可續），招牌銷魂麵Q彈；自助吧有炸物、鴨血與芋圓等甜點吃到飽，品項依現場供應。",
+      "top_reviews": [
+        "麵一如既往好吃",
+        "有留言覺得價格偏高、自助吧與肉品評價不一"
+      ],
+      "likes": 6810,
+      "comments": 30,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhIepXnByUR/",
+          "post_type": "reel",
+          "likes": 6810,
+          "comments": 30
+        }
+      ]
+    },
+    {
+      "id": "r239",
+      "name": "Paws Cafe寵物友善餐廳",
+      "address": "新北市新莊區頭前路127號",
+      "district": "新莊區",
+      "city": "新北市",
+      "lat": 25.052207,
+      "lng": 121.461889,
+      "confidence": "high",
+      "types": [
+        "早午餐",
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/De6WpyOzOMZ/",
+      "post_type": "reel",
+      "summary": "新莊頭前運動公園旁寵物友善早午餐，有貓狗店長陪吃；推爆餡炸蝦蛋沙拉可頌、辣奶油鮮蝦干貝義大利麵、松露薯條與焦糖烤布蕾。",
+      "top_reviews": [
+        "蛋沙拉量給很多",
+        "有毛孩就給讚"
+      ],
+      "likes": 20418,
+      "comments": 86,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/De6WpyOzOMZ/",
+          "post_type": "reel",
+          "likes": 20418,
+          "comments": 86
+        }
+      ]
+    },
+    {
+      "id": "r240",
+      "name": "鳥貴族（新光三越台北南西店）",
+      "address": "臺北市中山區南京西路12號5樓",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.052362,
+      "lng": 121.521366,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$899吃到飽",
+      "ig_url": "https://www.instagram.com/reel/DhC3FSrKWQM/",
+      "post_type": "reel",
+      "summary": "中山站新光三越台北南西一館5樓日式串燒，影片介紹$899/人吃到飽：串燒30多種，另有前菜、特色料理、釜飯、雜炊、甜點與30種酒類飲料；招牌貴族燒醬燒最受推，冬季限定相撲鍋。",
+      "top_reviews": [
+        "竟然有吃到飽方案",
+        "覺得比單點划算很多"
+      ],
+      "likes": 906,
+      "comments": 29,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhC3FSrKWQM/",
+          "post_type": "reel",
+          "likes": 906,
+          "comments": 29
         }
       ]
     }
