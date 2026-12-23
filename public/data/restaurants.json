@@ -1,6 +1,6 @@
 {
   "version": "v17-native-pwa",
-  "total": 239,
+  "total": 242,
   "restaurants": [
     {
       "id": "r001",
@@ -277,6 +277,18 @@
           "post_type": "reel",
           "likes": 5534,
           "comments": 11
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DhMmdxeBCu_/",
+          "post_type": "reel",
+          "likes": 1668,
+          "comments": 29
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/Dg89hQyIN9-/",
+          "post_type": "reel",
+          "likes": 1285,
+          "comments": 17
         }
       ]
     },
@@ -5215,6 +5227,12 @@
           "post_type": "reel",
           "likes": 3375,
           "comments": 28
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/Dg9omR_JprK/",
+          "post_type": "reel",
+          "likes": 1090,
+          "comments": 12
         }
       ]
     },
@@ -5247,6 +5265,12 @@
           "post_type": "reel",
           "likes": 1311,
           "comments": 15
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DhK4yBLB1wH/",
+          "post_type": "reel",
+          "likes": 1875,
+          "comments": 11
         }
       ]
     },
@@ -6958,6 +6982,12 @@
           "post_type": "reel",
           "likes": null,
           "comments": 8
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DfrtxGGTJz3/",
+          "post_type": "reel",
+          "likes": 3236,
+          "comments": 25
         }
       ]
     },
@@ -7452,6 +7482,97 @@
           "comments": 29
         }
       ]
+    },
+    {
+      "id": "r241",
+      "name": "臺電勵進餐廳",
+      "address": "臺北市大安區和平東路一段75巷17號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.02799,
+      "lng": 121.52521,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$600吃到飽",
+      "ig_url": "https://www.instagram.com/reel/DhKoPKQPYpT/",
+      "post_type": "reel",
+      "summary": "古亭站附近60年老字號酸菜白肉鍋吃到飽，一人$600，酸白菜、帶皮白肉、牛肉、羊肉、凍豆腐、鴨血、蔬菜與蔥油餅無限續；湯頭越煮越甘甜，週日公休。",
+      "top_reviews": [
+        "留言評價兩極：有人每年去三四次、覺得便宜，也有人說變貴、湯頭偏淡、越來越難吃"
+      ],
+      "likes": null,
+      "comments": 74,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhKoPKQPYpT/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 74
+        }
+      ]
+    },
+    {
+      "id": "r242",
+      "name": "Compas Pasta House 康帕斯義麵屋",
+      "address": "台北市松山區八德路三段106巷69號",
+      "district": "松山區",
+      "city": "台北市",
+      "lat": 25.04469,
+      "lng": 121.55446,
+      "confidence": "high",
+      "types": [
+        "義式/西式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Dg44uuOSHZg/",
+      "post_type": "reel",
+      "summary": "市民大道轉角玻璃屋手工義大利麵，四種自製麵體可選；推番茄松阪豬火炬麵、南洋咖喱葉奶香鮮蝦麵、雲朵瑞可達普切塔與巴薩米可醋炒菇菇，週一週二公休。",
+      "top_reviews": [
+        "留言一致好評：全部都好吃、真的非常好吃"
+      ],
+      "likes": 1036,
+      "comments": 7,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dg44uuOSHZg/",
+          "post_type": "reel",
+          "likes": 1036,
+          "comments": 7
+        }
+      ]
+    },
+    {
+      "id": "r243",
+      "name": "Dai Nonni帕羅娜手桿義大利麵",
+      "address": "高雄市左營區埤子頭街1號",
+      "district": "左營區",
+      "city": "高雄市",
+      "lat": 22.68209,
+      "lng": 120.29141,
+      "confidence": "high",
+      "types": [
+        "義式/西式",
+        "夜市/街邊"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DhNIGByxOiM/",
+      "post_type": "reel",
+      "summary": "義大利老闆一人作業的左營路邊攤手桿義大利麵，松露與波隆那兩種口味濃郁有嚼勁，生意很好；16:30-21:00，週五公休。",
+      "top_reviews": [
+        "留言多在討論拍攝方式，食物本身有人說感覺好讚、想再去一次"
+      ],
+      "likes": 3907,
+      "comments": 42,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhNIGByxOiM/",
+          "post_type": "reel",
+          "likes": 3907,
+          "comments": 42
+        }
+      ]
     }
   ],
   "unresolved": [
@@ -7538,6 +7659,30 @@
       "ig_url": "https://www.instagram.com/reel/DhAOvQbS6Fl/",
       "summary": "現炸炸雞配起司火雞麵，鱗片酥脆外皮、雞腿多汁，脆雞米花也是人氣必點。",
       "default_query": "達克炸雞"
+    },
+    {
+      "id": "u008",
+      "linked_restaurant_id": null,
+      "name": "武鶴 Mini（桃園中路特區）",
+      "is_unnamed": false,
+      "reason": "影片只寫桃園中路特區，未給地址，無法確認精確位置",
+      "city": "桃園市",
+      "district": "桃園區",
+      "ig_url": "https://www.instagram.com/reel/DhMkiFYmXR9/",
+      "summary": "和牛貿易商直營火鍋吃到飽，$880澳洲蜜糖和牛加$60生魚片吃到飽；留言多負評：蜜糖和牛活動未開始、價格與生魚片等級與影片不符。",
+      "default_query": "桃園市 桃園區 武鶴 Mini（桃園中路特區）"
+    },
+    {
+      "id": "u009",
+      "linked_restaurant_id": null,
+      "name": "東港鮭魚生魚片（店名未確認）",
+      "is_unnamed": false,
+      "reason": "脆文與留言未寫店名，僅知東港、鮭魚一片$10，無法定位",
+      "city": "屏東縣",
+      "district": "東港鎮",
+      "ig_url": "https://www.threads.com/t/DhQTBfRI7qH",
+      "summary": "四個人吃生魚片不到一千元；留言補充鮭魚一片$10、100元15片，學校簽約系會再送5片。",
+      "default_query": "屏東縣 東港鎮 東港鮭魚生魚片（店名未確認）"
     }
   ]
 }
