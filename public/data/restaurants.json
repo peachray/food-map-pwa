@@ -1,6 +1,6 @@
 {
   "version": "v17-native-pwa",
-  "total": 242,
+  "total": 243,
   "restaurants": [
     {
       "id": "r001",
@@ -7573,6 +7573,43 @@
           "comments": 42
         }
       ]
+    },
+    {
+      "id": "r244",
+      "name": "延香炭食-高雄岡山店",
+      "address": "高雄市岡山區阿公店路二段35之1號",
+      "district": "岡山區",
+      "city": "高雄市",
+      "lat": 22.7849877,
+      "lng": 120.2982858,
+      "confidence": "high",
+      "types": [
+        "燒肉/牛排"
+      ],
+      "price": "$488吃到飽",
+      "ig_url": "https://www.threads.com/t/DhUOZ7kH_9B",
+      "post_type": "post",
+      "summary": "高雄岡山燒烤餐廳，脆文主打燒肉吃到飽一人只要$488；留言補充488元是平日午餐價，作者回覆肥油很好吃，店家連結由脆文附的Google Maps連結確認。",
+      "top_reviews": [
+        "留言多在問店名與位置，作者以Google Maps連結回覆",
+        "有人提醒488元是平日午餐才有的價格"
+      ],
+      "likes": 734,
+      "comments": 57,
+      "sources": [
+        {
+          "ig_url": "https://www.threads.com/t/DhUOZ7kH_9B",
+          "post_type": "post",
+          "likes": 734,
+          "comments": 57
+        },
+        {
+          "ig_url": "https://www.threads.com/t/DhV3KAJny1Z",
+          "post_type": "post",
+          "likes": 23,
+          "comments": 0
+        }
+      ]
     }
   ],
   "unresolved": [
@@ -7683,6 +7720,18 @@
       "ig_url": "https://www.threads.com/t/DhQTBfRI7qH",
       "summary": "四個人吃生魚片不到一千元；留言補充鮭魚一片$10、100元15片，學校簽約系會再送5片。",
       "default_query": "屏東縣 東港鎮 東港鮭魚生魚片（店名未確認）"
+    },
+    {
+      "id": "u010",
+      "linked_restaurant_id": null,
+      "name": "逢甲牛排麵（店名未確認）",
+      "is_unnamed": false,
+      "reason": "脆文與留言未寫店名與地址，僅知逢甲一帶大份量牛排麵，無法定位",
+      "city": "台中市",
+      "district": "西屯區",
+      "ig_url": "https://www.threads.com/t/DhQX9KXH1em",
+      "summary": "逢甲大份量牛排麵，肉肉控大滿足；留言評價兩極：有人說好吃，也有人說味道普通、價錢不便宜且要等很久。",
+      "default_query": "台中市 西屯區 逢甲牛排麵（店名未確認）"
     }
   ]
 }
