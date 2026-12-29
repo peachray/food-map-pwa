@@ -1,6 +1,6 @@
 {
   "version": "v17-native-pwa",
-  "total": 243,
+  "total": 249,
   "restaurants": [
     {
       "id": "r001",
@@ -4306,6 +4306,12 @@
           "post_type": "reel",
           "likes": 18231,
           "comments": 63
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/Dhc5hj2NMza/",
+          "post_type": "reel",
+          "likes": 18087,
+          "comments": 43
         }
       ]
     },
@@ -6920,6 +6926,12 @@
           "post_type": "threads",
           "likes": 1657,
           "comments": 47
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DhdNOWBsNAR/",
+          "post_type": "reel",
+          "likes": 1100,
+          "comments": 4
         }
       ]
     },
@@ -6988,6 +7000,12 @@
           "post_type": "reel",
           "likes": 3236,
           "comments": 25
+        },
+        {
+          "ig_url": "https://www.instagram.com/reel/DhfPZBnSBmR/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 48
         }
       ]
     },
@@ -7608,6 +7626,192 @@
           "post_type": "post",
           "likes": 23,
           "comments": 0
+        }
+      ]
+    },
+    {
+      "id": "r245",
+      "name": "JupJup 精釀生啤餐酒館",
+      "address": "臺北市中正區忠孝西路一段72-26號",
+      "district": "中正區",
+      "city": "台北市",
+      "lat": 25.04674,
+      "lng": 121.51411,
+      "confidence": "high",
+      "types": [
+        "其他"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DhUwZDEBY-E/",
+      "post_type": "reel",
+      "summary": "台北精釀生啤餐酒館，主打超爆汁酥脆炸雞腿，作者稱水準是心中第二名；豬腳Q彈，還有多種稀有啤酒。店名地址由置頂留言確認。",
+      "top_reviews": [
+        "留言多稱炸雞多汁好吃、雞汁誇張",
+        "有人提醒餐點偏貴，連可樂、雪碧都要$120，建議幾個人分攤"
+      ],
+      "likes": 1513,
+      "comments": 48,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhUwZDEBY-E/",
+          "post_type": "reel",
+          "likes": 1513,
+          "comments": 48
+        }
+      ]
+    },
+    {
+      "id": "r246",
+      "name": "旺吉屋",
+      "address": "桃園市桃園區中正路176號",
+      "district": "桃園區",
+      "city": "桃園市",
+      "lat": 24.9945153,
+      "lng": 121.31119083,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DhdDDgIzll5/",
+      "post_type": "reel",
+      "summary": "桃園大廟前人氣車輪餅，桃園火車站步行約10分鐘，不預約容易撲空；必點三倍起司車輪餅，奶油濃郁，限定辣雞口味帶花椒香。",
+      "top_reviews": [
+        "留言稱裡面起司、外面也起司，餅皮像餡",
+        "留言多為讚嘆反應"
+      ],
+      "likes": 1758,
+      "comments": 3,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhdDDgIzll5/",
+          "post_type": "reel",
+          "likes": 1758,
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "id": "r247",
+      "name": "宵夜牛肉麵大王",
+      "address": "臺北市大安區大安路一段52巷7號",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.04323,
+      "lng": 121.54578,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": "$380",
+      "ig_url": "https://www.instagram.com/reel/DfWx1qLPWJ0/",
+      "post_type": "reel",
+      "summary": "台北大安深夜牛肉麵，紅燒湯頭反覆微調，影片稱一開店便拿下台北牛肉麵節金牌獎，深夜仍亮著燈。",
+      "top_reviews": [
+        "留言評價兩極，有人推薦、也有人嫌$380一碗不親民",
+        "有人表示不用宣傳就會有人推薦，也有人直言味道普通"
+      ],
+      "likes": 22444,
+      "comments": 154,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DfWx1qLPWJ0/",
+          "post_type": "reel",
+          "likes": 22444,
+          "comments": 154
+        }
+      ]
+    },
+    {
+      "id": "r248",
+      "name": "咖芳工作室",
+      "address": "台北市大同區迪化街二段296巷9號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.07139,
+      "lng": 121.51161,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DhUTIdrIEdw/",
+      "post_type": "reel",
+      "summary": "台北大同開了30年的水果大福老店，草莓、甜柿、奇異果、哈密瓜、鳳梨口味，內餡是細緻低糖綠豆餡，外皮軟Q輕盈。",
+      "top_reviews": [
+        "留言多稱超好吃、是寶藏店，擔心曝光後更難買",
+        "有人分享現場小排一下但蠻快"
+      ],
+      "likes": 3562,
+      "comments": 84,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhUTIdrIEdw/",
+          "post_type": "reel",
+          "likes": 3562,
+          "comments": 84
+        }
+      ]
+    },
+    {
+      "id": "r249",
+      "name": "朝炭",
+      "address": "臺北市松山區富錦街448號1樓",
+      "district": "松山區",
+      "city": "台北市",
+      "lat": 25.06071,
+      "lng": 121.56174,
+      "confidence": "high",
+      "types": [
+        "日式"
+      ],
+      "price": "$780-$1080",
+      "ig_url": "https://www.instagram.com/reel/DhU679kRkqJ/",
+      "post_type": "reel",
+      "summary": "民生社區日式烤魚套餐，套餐$780-$1080依魚種與做法而異，白飯與味噌湯可續，推薦加點滑嫩布丁配蕎麥。",
+      "top_reviews": [
+        "留言評價兩極，有人覺得套餐偏貴、也有人維護品質",
+        "有人建議先看Google評論再決定"
+      ],
+      "likes": 6353,
+      "comments": 68,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhU679kRkqJ/",
+          "post_type": "reel",
+          "likes": 6353,
+          "comments": 68
+        }
+      ]
+    },
+    {
+      "id": "r250",
+      "name": "念十六鍋物",
+      "address": "台中市烏日區光德路309號",
+      "district": "烏日區",
+      "city": "台中市",
+      "lat": 24.10684193,
+      "lng": 120.64175683,
+      "confidence": "high",
+      "types": [
+        "火鍋"
+      ],
+      "price": "$368平日午餐吃到飽",
+      "ig_url": "https://www.threads.com/t/DhfgmUFI49d",
+      "post_type": "post",
+      "summary": "台中烏日兩人小店鍋物吃到飽，脆文主打花368元、不收服務費吃好飽；留言店家回覆平日午餐368元、蔬食與肉品無限吃到飽，地址經地點資料確認。",
+      "top_reviews": [
+        "留言多稱便宜、性價比高",
+        "有人問重組肉與假日價格；店家提醒烏日舊市區附近難停車，只能找路邊停車"
+      ],
+      "likes": 548,
+      "comments": null,
+      "sources": [
+        {
+          "ig_url": "https://www.threads.com/t/DhfgmUFI49d",
+          "post_type": "post",
+          "likes": 548,
+          "comments": null
         }
       ]
     }
