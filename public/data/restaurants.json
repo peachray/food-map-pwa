@@ -1,6 +1,6 @@
 {
   "version": "v17-native-pwa",
-  "total": 249,
+  "total": 259,
   "restaurants": [
     {
       "id": "r001",
@@ -7812,6 +7812,317 @@
           "post_type": "post",
           "likes": 548,
           "comments": null
+        }
+      ]
+    },
+    {
+      "id": "r251",
+      "name": "就饗鐵板燒（台北長安東店）",
+      "address": "台北市中山區長安東路二段78之2號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.04833,
+      "lng": 121.534,
+      "confidence": "high",
+      "types": [
+        "其他"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DgzzBa4BfB4/",
+      "post_type": "reel",
+      "summary": "松江南京輕奢鐵板燒，自助吧湯品、飲料、冰淇淋無限供應，現炒高麗菜可無限續；推薦法蘭克牛排、韓辣起司雞腿排與金沙海鮮豆腐煲。",
+      "top_reviews": [
+        "留言多稱這家好吃、口感很棒",
+        "有人說中價位是好選擇，無限續很讚"
+      ],
+      "likes": 584,
+      "comments": 23,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgzzBa4BfB4/",
+          "post_type": "reel",
+          "likes": 584,
+          "comments": 23
+        }
+      ]
+    },
+    {
+      "id": "r252",
+      "name": "扯厚腿",
+      "address": "桃園市中壢區大仁四街13號",
+      "district": "中壢區",
+      "city": "桃園市",
+      "lat": 24.95581,
+      "lng": 121.24081,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DgmbrR7pkGV/",
+      "post_type": "reel",
+      "summary": "中壢超浮誇雞腿排，大份足足兩塊、紙盒放滿滿，調味多款可選，影片提醒人很多、想吃要提早排隊。",
+      "top_reviews": [
+        "留言稱好吃又親民、份量有誠意",
+        "也有人說都買不到，要提早去排"
+      ],
+      "likes": 9165,
+      "comments": 28,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DgmbrR7pkGV/",
+          "post_type": "reel",
+          "likes": 9165,
+          "comments": 28
+        }
+      ]
+    },
+    {
+      "id": "r253",
+      "name": "謝寓 HSIEH",
+      "address": "新北市板橋區永豐街77號",
+      "district": "板橋區",
+      "city": "新北市",
+      "lat": 25.01882,
+      "lng": 121.47359,
+      "confidence": "high",
+      "types": [
+        "火鍋",
+        "甜點/咖啡"
+      ],
+      "price": "$160-$180小火鍋",
+      "ig_url": "https://www.instagram.com/reel/DhXGvQaumAb/",
+      "post_type": "reel",
+      "summary": "板橋被火鍋耽誤的蛋糕店，個人小火鍋份量剛好，還能點有水準的現做蛋糕，草莓季限定草莓瀑布蛋糕$140；店名由影片招牌確認、地址經地點資料確認。",
+      "top_reviews": [
+        "留言幾乎都在問地址、喊想吃",
+        "影片稱蛋糕奶油不甜膩，可以為了甜點來"
+      ],
+      "likes": 1779,
+      "comments": 205,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhXGvQaumAb/",
+          "post_type": "reel",
+          "likes": 1779,
+          "comments": 205
+        }
+      ]
+    },
+    {
+      "id": "r254",
+      "name": "饌堂-黑金滷肉飯（雙連店）",
+      "address": "台北市大同區雙連街55號1樓",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05929,
+      "lng": 121.51899,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DhC75gFSomG/",
+      "post_type": "reel",
+      "summary": "會黏嘴的黑金滷肉飯，焢肉一碗給四大塊，還有膠質豬腳、招牌滷排骨與布丁；同一來源另列赤峰街地址，已另拆一筆。",
+      "top_reviews": [
+        "留言評價兩極，有人稱愛店、真的很好吃，也有人說吃過一次店",
+        "有人問地址在哪裡"
+      ],
+      "likes": 2230,
+      "comments": 43,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhC75gFSomG/",
+          "post_type": "reel",
+          "likes": 2230,
+          "comments": 43
+        }
+      ]
+    },
+    {
+      "id": "r255",
+      "name": "饌堂-黑金滷肉飯（赤峰街）",
+      "address": "台北市大同區赤峰街33巷12號1樓",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05409,
+      "lng": 121.51986,
+      "confidence": "high",
+      "types": [
+        "台式/小吃"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DhC75gFSomG/",
+      "post_type": "reel",
+      "summary": "會黏嘴的黑金滷肉飯，焢肉一碗給四大塊，還有膠質豬腳、招牌滷排骨與布丁；此為同一來源文案列出的第二個地址。",
+      "top_reviews": [
+        "留言評價兩極，有人稱愛店、真的很好吃，也有人說吃過一次店",
+        "有人問地址在哪裡"
+      ],
+      "likes": 2230,
+      "comments": 43,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DhC75gFSomG/",
+          "post_type": "reel",
+          "likes": 2230,
+          "comments": 43
+        }
+      ]
+    },
+    {
+      "id": "r256",
+      "name": "本家選手村",
+      "address": "台北市松山區慶城街1號2樓",
+      "district": "松山區",
+      "city": "台北市",
+      "lat": 25.05271,
+      "lng": 121.54458,
+      "confidence": "high",
+      "types": [
+        "韓式"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/DggzZCJqVhK/",
+      "post_type": "reel",
+      "summary": "南京復興韓國烤肉，新品辣燉奶油牛肋條主打首爾風味、每桌限量一份，韓式辛香慢燉配奶油辣醬；店名由留言確認、地址經地點資料確認。",
+      "top_reviews": [
+        "留言有人吃過驚為天人，說願意再去好幾次",
+        "也有人問在哪裡、店名是什麼"
+      ],
+      "likes": 5215,
+      "comments": 14,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DggzZCJqVhK/",
+          "post_type": "reel",
+          "likes": 5215,
+          "comments": 14
+        }
+      ]
+    },
+    {
+      "id": "r257",
+      "name": "Melt by MICASA",
+      "address": "台北市大安區四維路44巷15之1號1樓",
+      "district": "大安區",
+      "city": "台北市",
+      "lat": 25.03567,
+      "lng": 121.547,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Dhhuunrs41B/",
+      "post_type": "reel",
+      "summary": "台北大安半熟流心蜂蜜蛋糕，一撥開就爆漿，融合泰國百花蜜與台灣龍眼蜜，另有苦甜巧克力口味；分4寸與6寸，建議提前預訂、當天吃流心最誇張。",
+      "top_reviews": [
+        "留言多稱太流心、好想吃，也有人愛巧克力口味",
+        "少數留言質疑半熟口感與食安、覺得是互推"
+      ],
+      "likes": null,
+      "comments": 36,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dhhuunrs41B/",
+          "post_type": "reel",
+          "likes": null,
+          "comments": 36
+        }
+      ]
+    },
+    {
+      "id": "r258",
+      "name": "阿鎮現榨果汁",
+      "address": "台中市西區府後街33號",
+      "district": "西區",
+      "city": "台中市",
+      "lat": 24.13742,
+      "lng": 120.67622,
+      "confidence": "high",
+      "types": [
+        "手搖飲/飲料"
+      ],
+      "price": null,
+      "ig_url": "https://www.instagram.com/reel/Dhho04Ht-ZP/",
+      "post_type": "reel",
+      "summary": "台中現榨果汁店，不加水不加糖，招牌綜合果汁濃郁好喝，學生免費加波霸。",
+      "top_reviews": [
+        "留言多稱這家很讚、超愛，免費加波霸很佛",
+        "有人說每次經過都會停下來買"
+      ],
+      "likes": 4036,
+      "comments": 32,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dhho04Ht-ZP/",
+          "post_type": "reel",
+          "likes": 4036,
+          "comments": 32
+        }
+      ]
+    },
+    {
+      "id": "r259",
+      "name": "宜可頌",
+      "address": "台北市中山區錦州街404號",
+      "district": "中山區",
+      "city": "台北市",
+      "lat": 25.06011,
+      "lng": 121.54159,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$75起",
+      "ig_url": "https://www.instagram.com/reel/Dhc8m7GvpBp/",
+      "post_type": "reel",
+      "summary": "中山區可頌愛店，推薦開心果生乳可頌$75、牛軋蝴蝶酥、金沙芋泥千層蛋塔與千層丹麥棒，鹹甜口味多。",
+      "top_reviews": [
+        "留言稱蛋塔跟蝴蝶酥都很好吃、是愛店",
+        "有人說每次都買一大袋"
+      ],
+      "likes": 512,
+      "comments": 15,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/Dhc8m7GvpBp/",
+          "post_type": "reel",
+          "likes": 512,
+          "comments": 15
+        }
+      ]
+    },
+    {
+      "id": "r260",
+      "name": "PuffuMomo餅乾泡芙",
+      "address": "台北市大同區迪化街一段48號",
+      "district": "大同區",
+      "city": "台北市",
+      "lat": 25.05504,
+      "lng": 121.50978,
+      "confidence": "high",
+      "types": [
+        "甜點/咖啡"
+      ],
+      "price": "$60起",
+      "ig_url": "https://www.instagram.com/reel/DemGAcXt7Uf/",
+      "post_type": "reel",
+      "summary": "迪化街巨型餅乾泡芙，每週四到日限定出爐，大泡芙$60起、多款風味輪替，酥脆外殼配日法原料內餡。",
+      "top_reviews": [
+        "留言評價兩極，有人讚超脆、卡士達很讚，也有人說沒那麼好吃、餡不多",
+        "有人問放久是否還脆"
+      ],
+      "likes": 13852,
+      "comments": 45,
+      "sources": [
+        {
+          "ig_url": "https://www.instagram.com/reel/DemGAcXt7Uf/",
+          "post_type": "reel",
+          "likes": 13852,
+          "comments": 45
         }
       ]
     }
